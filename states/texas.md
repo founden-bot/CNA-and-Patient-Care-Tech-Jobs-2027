@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Texas (2027)"
-description: "1,043 open CNA and patient care technician jobs in Texas, at CHRISTUS Health, PACS Group, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
+description: "1,043 open CNA and patient care technician jobs in Texas, at CHRISTUS Health, Methodist Health System (Dallas), PACS Group and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Texas (2027)

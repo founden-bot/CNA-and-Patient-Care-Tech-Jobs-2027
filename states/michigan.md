@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Michigan (2027)"
-description: "531 open CNA and patient care technician jobs in Michigan, at Henry Ford Health, Corewell Health, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
+description: "531 open CNA and patient care technician jobs in Michigan, at Henry Ford Health, Corewell Health, Trinity Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Michigan (2027)

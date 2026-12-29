@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Kansas (2027)"
-description: "265 open CNA and patient care technician jobs in Kansas, at The University of Kansas Health System, AdventHealth, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
+description: "265 open CNA and patient care technician jobs in Kansas, at The University of Kansas Health System, AdventHealth, Stormont Vail Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Kansas (2027)

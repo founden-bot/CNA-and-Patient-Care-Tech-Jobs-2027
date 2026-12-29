@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Wisconsin (2027)"
-description: "389 open CNA and patient care technician jobs in Wisconsin, at Sanford Health, Supplemental Health Care, Triage Staffing and others, with the pay each posting states. Updated every day."
+description: "389 open CNA and patient care technician jobs in Wisconsin, at Sanford Health, Supplemental Health Care, United Pioneer Home and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Wisconsin (2027)
