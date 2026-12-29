@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Ohio (2027)"
-description: "686 open CNA and patient care technician jobs in Ohio, at Cleveland Clinic, Mercy Health (Ohio and Kentucky), Premier Health and others, with the pay each posting states. Updated every day."
+description: "686 open CNA and patient care technician jobs in Ohio, at Cleveland Clinic, Mercy Health (Ohio and Kentucky), Bridge Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Ohio (2027)

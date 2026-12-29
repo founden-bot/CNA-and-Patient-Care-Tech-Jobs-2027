@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Rhode Island (2027)"
-description: "96 open CNA and patient care technician jobs in Rhode Island, at Brown University Health, Care New England, GreenTree Healthcare Management and others, with the pay each posting states. Updated every day."
+description: "96 open CNA and patient care technician jobs in Rhode Island, at Brown University Health, Brookdale Senior Living, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Rhode Island (2027)

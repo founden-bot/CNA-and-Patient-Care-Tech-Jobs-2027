@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Missouri (2027)"
-description: "545 open CNA and patient care technician jobs in Missouri, at Life Care Centers of America, Bethesda Health Group, MU Health Care and others, with the pay each posting states. Updated every day."
+description: "545 open CNA and patient care technician jobs in Missouri, at Bethesda Health Group, Phoenix Home Care and Hospice, University Health (Kansas City) and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Missouri (2027)

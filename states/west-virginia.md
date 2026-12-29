@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in West Virginia (2027)"
-description: "210 open CNA and patient care technician jobs in West Virginia, at Marshall Health Network, ScionHealth, WVU Medicine and others, with the pay each posting states. Updated every day."
+description: "210 open CNA and patient care technician jobs in West Virginia, at WVU Medicine, ScionHealth, Marshall Health Network and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in West Virginia (2027)

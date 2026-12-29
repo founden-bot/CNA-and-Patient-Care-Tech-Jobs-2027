@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Florida (2027)"
-description: "1,540 open CNA and patient care technician jobs in Florida, at Brookdale Senior Living, Touching Hearts of Sarasota & Charlotte County, AdventHealth and others, with the pay each posting states. Updated every day."
+description: "1,540 open CNA and patient care technician jobs in Florida, at Brookdale Senior Living, Tampa General Hospital, Baptist Health (Jacksonville) and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Florida (2027)

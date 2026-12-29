@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Louisiana (2027)"
-description: "155 open CNA and patient care technician jobs in Louisiana, at CHRISTUS Health, Lake Charles Memorial Health System, FMOL Health and others, with the pay each posting states. Updated every day."
+description: "155 open CNA and patient care technician jobs in Louisiana, at CHRISTUS Health, Lake Charles Memorial Health System, Ochsner Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Louisiana (2027)
