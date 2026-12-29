@@ -1,0 +1,28 @@
+---
+title: "CNA and Patient Care Tech Jobs in Tucson, AZ (2027)"
+description: "13 open CNA and patient care technician jobs in Tucson, Arizona, with the pay each posting states. Updated every day."
+---
+
+# CNA and Patient Care Tech Jobs in Tucson, AZ (2027)
+
+**13 open CNA and patient care technician jobs in Tucson, AZ, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Arizona, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/arizona?utm_source=github&utm_medium=cna-jobs-list).
+
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[This list in Arizona](../states/arizona.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=AZ&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $20.36 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-20-36-per-hour?utm_source=github&utm_medium=cna-jobs-list) | $20.36/hr | Dec 28 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $21.30 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-21-30-per-hour?utm_source=github&utm_medium=cna-jobs-list) | $21.3/hr | Dec 28 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $21.63 per hour - Tucson, AZ](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-21-63-per-hour?utm_source=github&utm_medium=cna-jobs-list) | $21.63/hr | Dec 28 |
+| Cogir Management, USA | [Care Partner](https://nursingjobs.now/jobs/cogir-management-usa/care-partner?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 26 |
+| AdvisaCare | [Home Health Certified Nursing Assistant](https://nursingjobs.now/jobs/advisacare/home-health-certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 23 |
+| BAYADA Home Health Care | [DCW/ Direct Care Worker and CNA/ Certified Nursing Assistant](https://nursingjobs.now/jobs/bayada/dcw-direct-care-worker-and-cna-certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | $16.50/hr | Dec 23 |
+| Nutex Health | [Patient Care Technician](https://nursingjobs.now/jobs/nutex-health/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 23 |
+| Senior Helpers | [Certified Nursing Assistant](https://nursingjobs.now/jobs/senior-helpers/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 21 |
+| Community Bridges | [Patient Care Technician](https://nursingjobs.now/jobs/community-bridges/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 16 |
+| CHS (Community Health Systems) | [Patient Care Technician- FT days](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician-ft-days?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 15 |
+| Tucson Medical Center | [Patient Care Tech II - Peds - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/patient-care-tech-ii-peds-tucson-az?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 11 |
+| Tucson Medical Center | [Patient Care Tech II - TMC Rincon - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/patient-care-tech-ii-tmc-rincon-tucson-az?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 10 |
+| Tucson Medical Center | [Patient Care Tech II- TMC Rincon ED - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/patient-care-tech-ii-tmc-rincon-ed-tucson-az?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 10 |

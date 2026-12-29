@@ -1,0 +1,107 @@
+---
+title: "CNA and Patient Care Tech Jobs in Kentucky (2027)"
+description: "213 open CNA and patient care technician jobs in Kentucky, at Baptist Health (Kentucky), Ephraim McDowell Health, St. Elizabeth Healthcare and others, with the pay each posting states. Updated every day."
+---
+
+# CNA and Patient Care Tech Jobs in Kentucky (2027)
+
+Jobs whose page takes you straight to the application come first, then the newest.
+
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[New CNA and patient care technician jobs in Kentucky by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=KY&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Louisville](../cities/louisville-ky.md) (12), [Elizabethtown](../cities/elizabethtown-ky.md) (7), [Lexington](../cities/lexington-ky.md) (6), [Paducah](../cities/paducah-ky.md) (6), [Danville](../cities/danville-ky.md) (5), [Owensboro](../cities/owensboro-ky.md) (5)
+
+## Certified nursing assistants
+
+**143 open in Kentucky. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $16.38 and $19.13, with $17.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/kentucky?utm_source=github&utm_medium=cna-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | La Center and Paducah, KY |  | Dec 29 |
+| Pulse Healthcare Services | [Certified Nursing Assistant, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-rehab?utm_source=github&utm_medium=cna-jobs-list) | Elizabethtown, KY |  | Dec 28 |
+| Village Caregiving | [Caregiver/CNA](https://nursingjobs.now/jobs/village-caregiving/caregiver-cna?utm_source=github&utm_medium=cna-jobs-list) | Leitchfield, Brandenburg and 10 more, KY |  | Dec 28 |
+| Owensboro Health | [Certified Nursing Assistant - Behavioral Health](https://nursingjobs.now/jobs/owensboro-health/certified-nursing-assistant-behavioral-health?utm_source=github&utm_medium=cna-jobs-list) | Owensboro, KY |  | Dec 28 |
+| PACS Group | [CMT / CNA - Medication Aide](https://nursingjobs.now/jobs/pacs-group/cmt-cna-medication-aide?utm_source=github&utm_medium=cna-jobs-list) | Louisville, KY |  | Dec 28 |
+| PACS Group | [CNA](https://nursingjobs.now/jobs/pacs-group/cna?utm_source=github&utm_medium=cna-jobs-list) | Warsaw, KY |  | Dec 28 |
+| PACS Group | [CNA / SRNA Part-Time / PRN](https://nursingjobs.now/jobs/pacs-group/cna-srna-part-time-prn?utm_source=github&utm_medium=cna-jobs-list) | La Grange, KY |  | Dec 28 |
+| St. Elizabeth Healthcare | [CNA/SNAP Systemwide Float Pool](https://nursingjobs.now/jobs/st-elizabeth-healthcare/cna-snap-systemwide-float-pool?utm_source=github&utm_medium=cna-jobs-list) | Florence, KY |  | Dec 24 |
+| Supplemental Health Care | [Travel Certified Nursing Assistant (CNA) - Rehab Setting - Elizabethtown, KY](https://nursingjobs.now/jobs/supplemental-healthcare/travel-certified-nursing-assistant-cna-rehab-setting-elizabethtown-ky?utm_source=github&utm_medium=cna-jobs-list) | Elizabethtown, KY | $787-$839/wk | Dec 23 |
+| Cedarhurst | [Certified Medication Technician (CMT)](https://nursingjobs.now/jobs/cedarhurst/certified-medication-technician-cmt?utm_source=github&utm_medium=cna-jobs-list) | Lexington and Louisville, KY |  | Dec 23 |
+| OneStaff Medical | [Travel Certified Nursing Assistant CNA Skilled Nursing - Elizabethtown, KY](https://nursingjobs.now/jobs/onestaff-medical/travel-certified-nursing-assistant-cna-skilled-nursing-elizabethtown-ky?utm_source=github&utm_medium=cna-jobs-list) | Elizabethtown, KY | $424.49/wk | Dec 23 |
+| Ephraim McDowell Health | [Certified Medical Assistant/Kentucky Medication Aide - McDowell Place of Danville - Full Time - 6A - 6P](https://nursingjobs.now/jobs/ephraim-mcdowell-health/certified-medical-assistant-kentucky-medication-aide-mcdowell-place-of-danville-full-time?utm_source=github&utm_medium=cna-jobs-list) | Danville, KY |  | Dec 23 |
+| Life Care Centers of America | [Certified Medication Aide (CMA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-medication-aide-cma?utm_source=github&utm_medium=cna-jobs-list) | Paducah, KY |  | Dec 22 |
+| Baptist Health (Kentucky) | [Certified Nursing Assistant (CNA/PCT) Telemetry - SRNA Certification Required](https://nursingjobs.now/jobs/baptist-health-kentucky/certified-nursing-assistant-cna-pct-telemetry-srna-certification-required?utm_source=github&utm_medium=cna-jobs-list) | Richmond, KY |  | Dec 22 |
+| Baptist Health (Kentucky) | [CNA](https://nursingjobs.now/jobs/baptist-health-kentucky/cna?utm_source=github&utm_medium=cna-jobs-list) | Corbin, KY |  | Dec 22 |
+| Baptist Health (Kentucky) | [Nursing Assistant](https://nursingjobs.now/jobs/baptist-health-kentucky/nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Elizabethtown, Corbin and 1 more, KY |  | Dec 22 |
+| Charter Senior Living | [Caregiver or CNA](https://nursingjobs.now/jobs/charter-senior-living/caregiver-or-cna?utm_source=github&utm_medium=cna-jobs-list) | Paducah, KY | $12.75-$19/hr | Dec 22 |
+| St. Elizabeth Healthcare | [Certified Nurse Assistant Clerical Assistant - MICU](https://nursingjobs.now/jobs/st-elizabeth-healthcare/certified-nurse-assistant-clerical-assistant-micu?utm_source=github&utm_medium=cna-jobs-list) | Edgewood, KY |  | Dec 22 |
+| St. Elizabeth Healthcare | [Certified Nurse Assistant (CNA) - Home Hospice](https://nursingjobs.now/jobs/st-elizabeth-healthcare/certified-nurse-assistant-cna-home-hospice?utm_source=github&utm_medium=cna-jobs-list) | Edgewood, KY |  | Dec 22 |
+| Charter Senior Living | [Senior Living Caregiver CNA](https://nursingjobs.now/jobs/charter-senior-living/senior-living-caregiver-cna?utm_source=github&utm_medium=cna-jobs-list) | Owensboro, KY | $14.50-$19/hr | Dec 21 |
+| Triage Staffing | [Travel Certified Nursing Assistant CNA - Carrollton, KY](https://nursingjobs.now/jobs/triage-staffing/travel-certified-nursing-assistant-cna-carrollton-ky?utm_source=github&utm_medium=cna-jobs-list) | Carrollton, KY |  | Dec 19 |
+| Triage Staffing | [Travel Certified Nursing Assistant CNA - Lawrenceburg, KY](https://nursingjobs.now/jobs/triage-staffing/travel-certified-nursing-assistant-cna-lawrenceburg-ky?utm_source=github&utm_medium=cna-jobs-list) | Lawrenceburg, KY |  | Dec 19 |
+| Triage Staffing | [Travel Certified Nursing Assistant CNA - Liberty, KY](https://nursingjobs.now/jobs/triage-staffing/travel-certified-nursing-assistant-cna-liberty-ky?utm_source=github&utm_medium=cna-jobs-list) | Liberty, KY |  | Dec 18 |
+| Malone Healthcare | [Certified Nursing Assistant - 4539 (Night)](https://nursingjobs.now/jobs/malone-healthcare/certified-nursing-assistant-4539-night?utm_source=github&utm_medium=cna-jobs-list) | Fort Thomas, KY | $689.23 per week | Dec 18 |
+| Malone Healthcare | [LTC CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-cna?utm_source=github&utm_medium=cna-jobs-list) | Glasgow, KY |  | Dec 18 |
+| Caring Senior Service | [CNAs and Caregivers](https://nursingjobs.now/jobs/caring-senior-service/cnas-and-caregivers?utm_source=github&utm_medium=cna-jobs-list) | Louisville, KY | $14-$18/hr | Dec 18 |
+| Cedarhurst | [Certified Nursing Assistant](https://nursingjobs.now/jobs/cedarhurst/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Lexington and Nicholasville, KY |  | Dec 18 |
+| Brookdale Senior Living | [Certified Medication Technician](https://nursingjobs.now/jobs/brookdale-senior-living/certified-medication-technician?utm_source=github&utm_medium=cna-jobs-list) | Louisville, KY |  | Dec 18 |
+| Malone Healthcare | [acute care - CNA](https://nursingjobs.now/jobs/malone-healthcare/acute-care-cna?utm_source=github&utm_medium=cna-jobs-list) | Elizabethtown, KY |  | Dec 18 |
+| Atrium Centers | [CNA Day and Night Shifts $2500 Bonus](https://nursingjobs.now/jobs/atrium-centers/cna-day-and-night-shifts-2500-bonus?utm_source=github&utm_medium=cna-jobs-list) | Marion, KY |  | Dec 18 |
+| Giving Home Health Care | [Home Health Aide (HHA) or Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/giving-home-health-care/home-health-aide-hha-or-certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Wickliffe, KY | $14-$20/hr | Dec 17 |
+| The Kidz Club | [SRNA / CNA](https://nursingjobs.now/jobs/the-kidz-club/srna-cna?utm_source=github&utm_medium=cna-jobs-list) | Louisville, KY |  | Dec 17 |
+| Park Grove Nursing & Rehabilitation Center | [State Registered Nurse Aide (SRNA/CNA) Night shift](https://nursingjobs.now/jobs/park-grove-nursing-and-rehabilitation-center/state-registered-nurse-aide-srna-cna-night-shift?utm_source=github&utm_medium=cna-jobs-list) | Madisonville, KY |  | Dec 17 |
+| Maple Health and Rehabilitation | [Kentucky Medication Aide (KMA)](https://nursingjobs.now/jobs/maple-health-and-rehabilitation/kentucky-medication-aide-kma?utm_source=github&utm_medium=cna-jobs-list) | Greenville, KY |  | Dec 17 |
+| Cedarhurst | [Kentucky Medication Aide (KMA)](https://nursingjobs.now/jobs/cedarhurst/kentucky-medication-aide-kma?utm_source=github&utm_medium=cna-jobs-list) | Owensboro and Nicholasville, KY | $20-$22/hr | Dec 17 |
+| Creekwood Nursing and Rehabilitation | [Certified Medication Technician (CMT/CMA)](https://nursingjobs.now/jobs/creekwood-nursing-and-rehabilitation/certified-medication-technician-cmt-cma?utm_source=github&utm_medium=cna-jobs-list) | Russellville, KY |  | Dec 17 |
+| Charter Senior Living | [Assisted Living Medication Technician](https://nursingjobs.now/jobs/charter-senior-living/assisted-living-medication-technician?utm_source=github&utm_medium=cna-jobs-list) | Owensboro, KY | $18-$20/hr | Dec 17 |
+| Chautauqua Health and Rehabilitation | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/chautauqua-health-and-rehabilitation/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Owensboro, KY |  | Dec 17 |
+| Encompass Health | [Nursing Assistant](https://nursingjobs.now/jobs/encompass-health/nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Edgewood, Lexington and 1 more, KY |  | Dec 17 |
+| Goodworks Unlimited | [Resident Care Assistant/CNA](https://nursingjobs.now/jobs/goodworks-unlimited/resident-care-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Louisville, KY |  | Dec 17 |
+
+## Patient care technicians
+
+**70 open in Kentucky. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $12.63 and $14.72, with $14.44 in the middle. The 38 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/kentucky?utm_source=github&utm_medium=cna-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| Deaconess Health System | [Patient Care Technician DSS - Med Surg (PCT) - Henderson](https://nursingjobs.now/jobs/deaconess-health-system/patient-care-technician-dss-med-surg-pct-henderson?utm_source=github&utm_medium=cna-jobs-list) | Henderson, KY |  | Dec 28 |
+| Deaconess Health System | [Patient Care Technician - Med/Surg (PCT)](https://nursingjobs.now/jobs/deaconess-health-system/patient-care-technician-med-surg-pct?utm_source=github&utm_medium=cna-jobs-list) | Hopkinsville, KY |  | Dec 28 |
+| Deaconess Health System | [Patient Care Technician - Surgery (PCT) - Henderson](https://nursingjobs.now/jobs/deaconess-health-system/patient-care-technician-surgery-pct-henderson?utm_source=github&utm_medium=cna-jobs-list) | Henderson, KY |  | Dec 28 |
+| DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Louisville, Williamstown and 3 more, KY |  | Dec 28 |
+| UK King's Daughters | [Patient Care Technician I](https://nursingjobs.now/jobs/uk-kings-daughters/patient-care-technician-i?utm_source=github&utm_medium=cna-jobs-list) | Morehead and Ukkd, KY |  | Dec 28 |
+| UofL Health | [Patient Care Assistant, Jewish Hospital, Float Pool, 7p-7a - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/patient-care-assistant-jewish-hospital-float-pool-7p-7a-louisville-ky?utm_source=github&utm_medium=cna-jobs-list) | Louisville, KY |  | Dec 27 |
+| Right at Home Lexington | [PCA](https://nursingjobs.now/jobs/right-at-home-lexington/pca?utm_source=github&utm_medium=cna-jobs-list) | Lexington, KY | $14-$16/hr | Dec 25 |
+| Fresenius Medical Care | [Patient Care Technician - PCT - Hazard, KY](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-hazard-ky?utm_source=github&utm_medium=cna-jobs-list) | Hazard, KY |  | Dec 24 |
+| Fresenius Medical Care | [Patient Care Technician - PCT - Kuttawa, KY](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-kuttawa-ky?utm_source=github&utm_medium=cna-jobs-list) | Kuttawa, KY |  | Dec 24 |
+| Fresenius Medical Care | [Patient Care Technician - Mayfield, KY](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-mayfield-ky?utm_source=github&utm_medium=cna-jobs-list) | Mayfield, KY |  | Dec 24 |
+| Ephraim McDowell Health | [PCT - 3T - Part Time - 7a-7p](https://nursingjobs.now/jobs/ephraim-mcdowell-health/pct-3t-part-time-7a-7p?utm_source=github&utm_medium=cna-jobs-list) | Danville, KY |  | Dec 24 |
+| UofL Health | [Patient Care Assistant, UofL Hospital, Float Pool, 7p-7a - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/patient-care-assistant-uofl-hospital-float-pool-7p-7a-louisville-ky?utm_source=github&utm_medium=cna-jobs-list) | Louisville, KY |  | Dec 24 |
+| UofL Health | [Patient Care Assistant, UofL Hospital, Float Pool, Part-time, 7a-7p - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/patient-care-assistant-uofl-hospital-float-pool-part-time-7a-7p-louisville-ky?utm_source=github&utm_medium=cna-jobs-list) | Louisville, KY |  | Dec 24 |
+| Ephraim McDowell Health | [PCT - 3T Med Surg - Part Time - 7p-7a](https://nursingjobs.now/jobs/ephraim-mcdowell-health/pct-3t-med-surg-part-time-7p-7a?utm_source=github&utm_medium=cna-jobs-list) | Danville, KY |  | Dec 23 |
+| Ephraim McDowell Health | [PCT - 5T - Flex - 7a-7p](https://nursingjobs.now/jobs/ephraim-mcdowell-health/pct-5t-flex-7a-7p?utm_source=github&utm_medium=cna-jobs-list) | Danville, KY |  | Dec 23 |
+| Med Center Health | [Patient Care Assistant](https://nursingjobs.now/jobs/med-center-health/patient-care-assistant?utm_source=github&utm_medium=cna-jobs-list) | Horse Cave, KY | $10.1-$15.15/hr | Dec 23 |
+| Med Center Health | [Resident Care Partner](https://nursingjobs.now/jobs/med-center-health/resident-care-partner?utm_source=github&utm_medium=cna-jobs-list) | Scottsville, KY | $11.55-$17.32/hr | Dec 23 |
+| Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - 5th floor - Ortho/Neuro - Lourdes Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-5th-floor-ortho-neuro-lourdes-hospital?utm_source=github&utm_medium=cna-jobs-list) | Paducah, KY |  | Dec 23 |
+| Active Day | [PCA Aides - PCA](https://nursingjobs.now/jobs/active-day/pca-aides-pca?utm_source=github&utm_medium=cna-jobs-list) | Louisville, Fort Thomas and 12 more, KY |  | Dec 22 |
+| Baptist Health (Kentucky) | [Patient Care Tech Behavioral Health Clinic](https://nursingjobs.now/jobs/baptist-health-kentucky/patient-care-tech-behavioral-health-clinic?utm_source=github&utm_medium=cna-jobs-list) | Elizabethtown, KY |  | Dec 18 |
+| St. Elizabeth Healthcare | [Patient Care Assistant Clerical Assistant (PCA/CA) - SICU](https://nursingjobs.now/jobs/st-elizabeth-healthcare/patient-care-assistant-clerical-assistant-pca-ca-sicu?utm_source=github&utm_medium=cna-jobs-list) | Edgewood, KY |  | Dec 18 |
+| LifePoint Health | [Patient Care Assistant (PCA), PRN - Med Surg](https://nursingjobs.now/jobs/lifepoint-health/patient-care-assistant-pca-prn-med-surg?utm_source=github&utm_medium=cna-jobs-list) | Mayfield, KY |  | Dec 17 |
+| Fast Pace Health | [Clinical Tech. (Medical Assistant)](https://nursingjobs.now/jobs/fast-pace-health/clinical-tech-medical-assistant?utm_source=github&utm_medium=cna-jobs-list) | Paris, Leitchfield and 2 more, KY |  | Dec 17 |
+| Med Center Health | [Resident Care Partner-LTC](https://nursingjobs.now/jobs/med-center-health/resident-care-partner-ltc?utm_source=github&utm_medium=cna-jobs-list) | Scottsville, KY | $11.55-$17.32/hr | Dec 16 |
+| UK St. Claire | [Patient Care Technician I](https://nursingjobs.now/jobs/uk-st-claire/patient-care-technician-i?utm_source=github&utm_medium=cna-jobs-list) | Morehead, KY |  | Dec 15 |
+| Fast Pace Health | [PRN - Clinical Tech. (Medical Assistant)](https://nursingjobs.now/jobs/fast-pace-health/prn-clinical-tech-medical-assistant?utm_source=github&utm_medium=cna-jobs-list) | Danville, Lawrenceburg and 5 more, KY |  | Dec 11 |
+| Baptist Health (Kentucky) | [Patient Care Technician Float](https://nursingjobs.now/jobs/baptist-health-kentucky/patient-care-technician-float?utm_source=github&utm_medium=cna-jobs-list) | Lexington, Paris and 10 more, KY |  | Dec 11 |
+| Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - 3rd Floor Renal/Vascular - Lourdes Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-3rd-floor-renal-vascular-lourdes-hospital?utm_source=github&utm_medium=cna-jobs-list) | Paducah, KY |  | Dec 10 |
+| Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - 3rd Floor Renal/Vascular - Lourdes Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-3rd-floor-renal-vascular-lourdes-hospital-prn?utm_source=github&utm_medium=cna-jobs-list) | Paducah, KY |  | Dec 10 |
+| Pacifica Senior Living | [PCA/Med tech (Full-time/Part-time) - Florence, KY](https://nursingjobs.now/jobs/pacifica-senior-living/pca-med-tech-full-time-part-time-florence-ky?utm_source=github&utm_medium=cna-jobs-list) | Florence, KY |  | Dec 9 |
+| UK St. Claire | [Patient Care Associate](https://nursingjobs.now/jobs/uk-st-claire/patient-care-associate?utm_source=github&utm_medium=cna-jobs-list) | Morehead, KY |  | Dec 8 |
+| Baptist Health (Kentucky) | [Patient Care Tech](https://nursingjobs.now/jobs/baptist-health-kentucky/patient-care-tech?utm_source=github&utm_medium=cna-jobs-list) | Elizabethtown and Louisville, KY |  | Dec 7 |
+| Active Day | [Weekend PCA Aides - PCA](https://nursingjobs.now/jobs/active-day/weekend-pca-aides-pca?utm_source=github&utm_medium=cna-jobs-list) | Somerset and Monticello, KY |  | Dec 6 |
+| Fast Pace Health | [Part-Time Clinical Tech. (Medical Assistant)](https://nursingjobs.now/jobs/fast-pace-health/part-time-clinical-tech-medical-assistant?utm_source=github&utm_medium=cna-jobs-list) | Hopkinsville, KY |  | Nov 17 |
+| UK King's Daughters | [Patient Care Technician](https://nursingjobs.now/jobs/uk-kings-daughters/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Ukkd, KY |  | Sep 17 |
+| Preferred Care at Home | [PCA](https://nursingjobs.now/jobs/preferred-care-at-home/pca?utm_source=github&utm_medium=cna-jobs-list) | Lexington, KY | $15-$17/hr | Jun 22 |
+| UK King's Daughters | [Patient Care Technician I (PRN)](https://nursingjobs.now/jobs/uk-kings-daughters/patient-care-technician-i-prn?utm_source=github&utm_medium=cna-jobs-list) | Ukkd, KY |  | Apr 3 |
+| Harmony Senior Services | [Resident Assistant / PCA](https://nursingjobs.now/jobs/harmony-senior-services/resident-assistant-pca?utm_source=github&utm_medium=cna-jobs-list) | Harmony at Tucker Station, KY |  | Feb 23, 2026 |
+

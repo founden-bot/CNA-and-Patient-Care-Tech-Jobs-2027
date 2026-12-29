@@ -1,0 +1,11 @@
+title: "CNA and Patient Care Technician Jobs by State, 2027"
+description: "CNA jobs and patient care technician (PCT) jobs in every US state, 2027: hospitals, nursing homes, hospice and home care, with the pay each posting states. Updated every day."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /CNA-and-Patient-Care-Tech-Jobs-2027
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - update.py

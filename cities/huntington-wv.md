@@ -1,0 +1,24 @@
+---
+title: "CNA and Patient Care Tech Jobs in Huntington, WV (2027)"
+description: "9 open CNA and patient care technician jobs in Huntington, West Virginia, with the pay each posting states. Updated every day."
+---
+
+# CNA and Patient Care Tech Jobs in Huntington, WV (2027)
+
+**9 open CNA and patient care technician jobs in Huntington, WV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in West Virginia, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/west-virginia?utm_source=github&utm_medium=cna-jobs-list).
+
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[This list in West Virginia](../states/west-virginia.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=WV&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| Marshall Health Network | [Patient Care Assistant - 4 North](https://nursingjobs.now/jobs/marshall-health-network/patient-care-assistant-4-north?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 29 |
+| SYNERGY HomeCare (Barboursville, WV) | [Certified Nursing Assistant, CNA](https://nursingjobs.now/jobs/synergy-homecare-barboursville-wv/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | $16-$20/hr | Dec 19 |
+| SYNERGY HomeCare (Barboursville, WV) | [Overnight Certified Nursing Assistant, CNA](https://nursingjobs.now/jobs/synergy-homecare-barboursville-wv/overnight-certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | $16-$18/hr | Dec 18 |
+| Marshall Health Network | [Nurse Aide - Clinical Decision Unit (Part Time) - 6232](https://nursingjobs.now/jobs/marshall-health-network/nurse-aide-clinical-decision-unit-part-time-6232?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 17 |
+| Marshall Health Network | [Patient Care Assistant](https://nursingjobs.now/jobs/marshall-health-network/patient-care-assistant?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 17 |
+| Marshall Health Network | [Patient Care Assistant - 4 South Med Surg](https://nursingjobs.now/jobs/marshall-health-network/patient-care-assistant-4-south-med-surg?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 17 |
+| ScionHealth | [Nursing Assistant PRN Nights](https://nursingjobs.now/jobs/scionhealth/nursing-assistant-prn-nights?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 8 |
+| ScionHealth | [Nursing Assistant - PRN Days](https://nursingjobs.now/jobs/scionhealth/nursing-assistant-prn-days?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 4 |
+| ScionHealth | [Nursing Assistant, Full-time Days](https://nursingjobs.now/jobs/scionhealth/nursing-assistant-full-time-days?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 3 |
