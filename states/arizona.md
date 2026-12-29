@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Arizona (2027)"
-description: "296 open CNA and patient care technician jobs in Arizona, at Cogir Management, USA, The Goodman Group, Banner Health and others, with the pay each posting states. Updated every day."
+description: "296 open CNA and patient care technician jobs in Arizona, at Cogir Management, USA, The Goodman Group, Kingman Regional Medical Center and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Arizona (2027)

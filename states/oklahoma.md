@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Oklahoma (2027)"
-description: "232 open CNA and patient care technician jobs in Oklahoma, at SYNERGY HomeCare (Oklahoma City, OK), Right at Home Norman, Mercy and others, with the pay each posting states. Updated every day."
+description: "232 open CNA and patient care technician jobs in Oklahoma, at SYNERGY HomeCare (Oklahoma City, OK), Ardent Health, Oklahoma Surgical Hospital and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Oklahoma (2027)

@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Idaho (2027)"
-description: "103 open CNA and patient care technician jobs in Idaho, at Trinity Health, ScionHealth, Family Health Services and others, with the pay each posting states. Updated every day."
+description: "103 open CNA and patient care technician jobs in Idaho, at ScionHealth, Family Health Services, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Idaho (2027)

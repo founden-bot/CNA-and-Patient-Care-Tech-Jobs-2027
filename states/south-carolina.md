@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in South Carolina (2027)"
-description: "435 open CNA and patient care technician jobs in South Carolina, at MUSC Health, Presbyterian Communities of South Carolina, Spartanburg Regional Healthcare System and others, with the pay each posting states. Updated every day."
+description: "435 open CNA and patient care technician jobs in South Carolina, at MUSC Health, Presbyterian Communities of South Carolina, Always Best Care Greenville and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in South Carolina (2027)

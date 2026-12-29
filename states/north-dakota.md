@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in North Dakota (2027)"
-description: "182 open CNA and patient care technician jobs in North Dakota, at Sanford Health, Essentia Health, Altru Health System and others, with the pay each posting states. Updated every day."
+description: "182 open CNA and patient care technician jobs in North Dakota, at Sanford Health, Altru Health System, CommonSpirit Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in North Dakota (2027)

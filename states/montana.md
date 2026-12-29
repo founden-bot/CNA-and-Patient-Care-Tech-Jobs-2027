@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Montana (2027)"
-description: "124 open CNA and patient care technician jobs in Montana, at Benefis Health System, Providence, Bitterroot Health and others, with the pay each posting states. Updated every day."
+description: "124 open CNA and patient care technician jobs in Montana, at Intermountain Health, Benefis Health System, Bitterroot Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Montana (2027)
