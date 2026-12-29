@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Maine (2027)"
-description: "153 open CNA and patient care technician jobs in Maine, at Covenant Health (New England), MaineGeneral Health, Nursa and others, with the pay each posting states. Updated every day."
+description: "153 open CNA and patient care technician jobs in Maine, at MaineGeneral Health, Triage Staffing, Malone Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Maine (2027)

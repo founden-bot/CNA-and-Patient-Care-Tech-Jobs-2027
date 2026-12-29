@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Arkansas (2027)"
-description: "179 open CNA and patient care technician jobs in Arkansas, at LifePoint Health, Saint Bernards Medical Center, Baptist Health (Arkansas) and others, with the pay each posting states. Updated every day."
+description: "179 open CNA and patient care technician jobs in Arkansas, at Saint Bernards Medical Center, LifePoint Health, Baptist Health (Arkansas) and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Arkansas (2027)

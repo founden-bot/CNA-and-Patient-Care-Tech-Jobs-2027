@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Alaska (2027)"
-description: "59 open CNA and patient care technician jobs in Alaska, at Alaska Native Tribal Health Consortium, Providence, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "59 open CNA and patient care technician jobs in Alaska, at Alaska Native Tribal Health Consortium, Providence, OneStaff Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Alaska (2027)

@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in New Mexico (2027)"
-description: "116 open CNA and patient care technician jobs in New Mexico, at CHRISTUS Health, Presbyterian Healthcare Services, Cogir Management, USA and others, with the pay each posting states. Updated every day."
+description: "116 open CNA and patient care technician jobs in New Mexico, at CHRISTUS Health, Cogir Management, USA, Presbyterian Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in New Mexico (2027)

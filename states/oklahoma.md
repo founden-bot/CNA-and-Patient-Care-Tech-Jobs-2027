@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Oklahoma (2027)"
-description: "232 open CNA and patient care technician jobs in Oklahoma, at Saint Francis Health System, Oklahoma Surgical Hospital, Universal Health Services and others, with the pay each posting states. Updated every day."
+description: "232 open CNA and patient care technician jobs in Oklahoma, at Mercy, Ardent Health, INTEGRIS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Oklahoma (2027)
