@@ -13,8 +13,8 @@ description: "5 open CNA and patient care technician jobs in Fort Smith, Arkansa
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Mercy | [Nurse Technician- Facility Float Pool (PRN)](https://nursingjobs.now/jobs/mercy/nurse-technician-facility-float-pool-prn?utm_source=github&utm_medium=cna-jobs-list) | $18.00/hr | Dec 28 |
 | LifePoint Health | [Certified Nurse Aide CNA](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 28 |
+| Mercy | [Nurse Technician- Facility Float Pool (PRN)](https://nursingjobs.now/jobs/mercy/nurse-technician-facility-float-pool-prn?utm_source=github&utm_medium=cna-jobs-list) | $18.00/hr | Dec 28 |
 | Mercy | [Patient Care Associate- Facility Float Pool](https://nursingjobs.now/jobs/mercy/patient-care-associate-facility-float-pool?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 28 |
 | Mercy | [Patient Care Tech - Surgical ICU (Nights)](https://nursingjobs.now/jobs/mercy/patient-care-tech-surgical-icu-nights?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 28 |
 | Encompass Health | [Nursing Assistant](https://nursingjobs.now/jobs/encompass-health/nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 17 |

@@ -106,6 +106,7 @@ The counts are of the jobs on this list whose title names the work.
 - [LPN and LVN Jobs by State](https://github.com/founden-bot/LPN-LVN-Jobs-2027)
 - [New grad nurse jobs and residencies](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
 - [Nurse externships and student nurse jobs](https://github.com/founden-bot/Summer-2027-Nurse-Externships)
+- [Paid RN training programs (Periop 101, ICU, ER)](https://github.com/founden-bot/RN-Specialty-Training-Programs-2027)
 - [Paid CNA training](https://github.com/founden-bot/Paid-CNA-Training-by-State-2027)
 - [Remote nursing jobs](https://github.com/founden-bot/Remote-Nursing-Jobs)
 - [Nurse hiring events and job fairs](https://github.com/founden-bot/Nurse-Hiring-Events)
@@ -154,11 +155,11 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Brookdale Senior Living | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/brookdale-senior-living/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Little Rock, AR |  | Dec 28 |
-| Mercy | [Nurse Technician- Facility Float Pool (PRN)](https://nursingjobs.now/jobs/mercy/nurse-technician-facility-float-pool-prn?utm_source=github&utm_medium=cna-jobs-list) | Fort Smith, AR | $18.00/hr | Dec 28 |
-| LifePoint Health | [Certified Nurse Aide CNA](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna?utm_source=github&utm_medium=cna-jobs-list) | Fort Smith, AR |  | Dec 28 |
-| StoneBridge Senior Living | [Certified Nursing Asst- Night Shift](https://nursingjobs.now/jobs/stonebridge-senior-living/certified-nursing-asst-night-shift?utm_source=github&utm_medium=cna-jobs-list) | Pocahontas, AR |  | Dec 28 |
+| LifePoint Health | [Nurse Technician](https://nursingjobs.now/jobs/lifepoint-health/nurse-technician?utm_source=github&utm_medium=cna-jobs-list) | Russellville, AR |  | Dec 28 |
 | Baptist Health (Arkansas) | [Patient Care Tech I](https://nursingjobs.now/jobs/baptist-health-arkansas/patient-care-tech-i?utm_source=github&utm_medium=cna-jobs-list) | Conway, North Little Rock and 1 more, AR |  | Dec 28 |
+| StoneBridge Senior Living | [Certified Nursing Asst- Night Shift](https://nursingjobs.now/jobs/stonebridge-senior-living/certified-nursing-asst-night-shift?utm_source=github&utm_medium=cna-jobs-list) | Pocahontas, AR |  | Dec 28 |
 | DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Bentonville, Mountain Home and 6 more, AR |  | Dec 28 |
+| Mercy | [Nurse Technician- Facility Float Pool (PRN)](https://nursingjobs.now/jobs/mercy/nurse-technician-facility-float-pool-prn?utm_source=github&utm_medium=cna-jobs-list) | Fort Smith, AR | $18.00/hr | Dec 28 |
 
 ### California
 

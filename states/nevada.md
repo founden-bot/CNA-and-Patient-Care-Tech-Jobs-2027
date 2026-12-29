@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Nevada (2027)"
-description: "116 open CNA and patient care technician jobs in Nevada, at Nursa, Universal Health Services, PACS Group and others, with the pay each posting states. Updated every day."
+description: "116 open CNA and patient care technician jobs in Nevada, at Universal Health Services, PACS Group, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Nevada (2027)

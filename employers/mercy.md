@@ -13,8 +13,8 @@ description: "Open CNA and patient care technician jobs at Mercy, with the pay e
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Nurse Technician- Facility Float Pool (PRN)](https://nursingjobs.now/jobs/mercy/nurse-technician-facility-float-pool-prn?utm_source=github&utm_medium=cna-jobs-list) | Fort Smith, AR | $18.00/hr | Dec 28 |
 | [Nurse Technician - CVPCU, PRN](https://nursingjobs.now/jobs/mercy/nurse-technician-cvpcu-prn?utm_source=github&utm_medium=cna-jobs-list) | St. Louis, MO |  | Dec 28 |
+| [Nurse Technician- Facility Float Pool (PRN)](https://nursingjobs.now/jobs/mercy/nurse-technician-facility-float-pool-prn?utm_source=github&utm_medium=cna-jobs-list) | Fort Smith, AR | $18.00/hr | Dec 28 |
 | [Patient Care Associate- Facility Float Pool](https://nursingjobs.now/jobs/mercy/patient-care-associate-facility-float-pool?utm_source=github&utm_medium=cna-jobs-list) | Fort Smith, AR |  | Dec 28 |
 | [Patient Care Associate-Full Time- Patient care Associate- Oncology/ Neuro](https://nursingjobs.now/jobs/mercy/patient-care-associate-full-time-patient-care-associate-oncology-neuro?utm_source=github&utm_medium=cna-jobs-list) | Oklahoma City, OK |  | Dec 28 |
 | [Patient Care Associate-Part Time Nights- Mother Baby 5A](https://nursingjobs.now/jobs/mercy/patient-care-associate-part-time-nights-mother-baby-5a?utm_source=github&utm_medium=cna-jobs-list) | Springfield, MO |  | Dec 28 |

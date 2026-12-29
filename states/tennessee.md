@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Tennessee (2027)"
-description: "335 open CNA and patient care technician jobs in Tennessee, at CHS (Community Health Systems), LifePoint Health, Life Care Centers of America and others, with the pay each posting states. Updated every day."
+description: "335 open CNA and patient care technician jobs in Tennessee, at CHS (Community Health Systems), LifePoint Health, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Tennessee (2027)

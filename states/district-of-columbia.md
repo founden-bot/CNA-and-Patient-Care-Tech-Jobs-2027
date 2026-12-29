@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in District of Columbia (2027)"
-description: "13 open CNA and patient care technician jobs in District of Columbia, at Children's National Hospital, DaVita, Universal Health Services and others, with the pay each posting states. Updated every day."
+description: "13 open CNA and patient care technician jobs in District of Columbia, at Children's National Hospital, DaVita, Innovative Renal Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in District of Columbia (2027)

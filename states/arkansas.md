@@ -66,10 +66,10 @@ By city: [Jonesboro](../cities/jonesboro-ar.md) (9), [Little Rock](../cities/lit
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Mercy | [Nurse Technician- Facility Float Pool (PRN)](https://nursingjobs.now/jobs/mercy/nurse-technician-facility-float-pool-prn?utm_source=github&utm_medium=cna-jobs-list) | Fort Smith, AR | $18.00/hr | Dec 28 |
 | LifePoint Health | [Nurse Technician](https://nursingjobs.now/jobs/lifepoint-health/nurse-technician?utm_source=github&utm_medium=cna-jobs-list) | Russellville, AR |  | Dec 28 |
 | Baptist Health (Arkansas) | [Patient Care Tech I](https://nursingjobs.now/jobs/baptist-health-arkansas/patient-care-tech-i?utm_source=github&utm_medium=cna-jobs-list) | Conway, North Little Rock and 1 more, AR |  | Dec 28 |
 | DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Bentonville, Mountain Home and 6 more, AR |  | Dec 28 |
+| Mercy | [Nurse Technician- Facility Float Pool (PRN)](https://nursingjobs.now/jobs/mercy/nurse-technician-facility-float-pool-prn?utm_source=github&utm_medium=cna-jobs-list) | Fort Smith, AR | $18.00/hr | Dec 28 |
 | Mercy | [Patient Care Associate- Facility Float Pool](https://nursingjobs.now/jobs/mercy/patient-care-associate-facility-float-pool?utm_source=github&utm_medium=cna-jobs-list) | Fort Smith, AR |  | Dec 28 |
 | Mercy | [Patient Care Tech - Surgical ICU (Nights)](https://nursingjobs.now/jobs/mercy/patient-care-tech-surgical-icu-nights?utm_source=github&utm_medium=cna-jobs-list) | Fort Smith, AR |  | Dec 28 |
 | Jefferson Regional | [Patient Care Technician II - 2nw Women's Center - PDN](https://nursingjobs.now/jobs/jefferson-regional/patient-care-technician-ii-2nw-women-s-center-pdn?utm_source=github&utm_medium=cna-jobs-list) | Arkansas |  | Dec 23 |

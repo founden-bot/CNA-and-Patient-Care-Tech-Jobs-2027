@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Washington (2027)"
-description: "500 open CNA and patient care technician jobs in Washington, at Providence, MultiCare Health System, Brookdale Senior Living and others, with the pay each posting states. Updated every day."
+description: "500 open CNA and patient care technician jobs in Washington, at MultiCare Health System, Providence, Brookdale Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Washington (2027)
