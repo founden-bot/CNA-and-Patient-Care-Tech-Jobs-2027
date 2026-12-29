@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Maine (2027)"
-description: "153 open CNA and patient care technician jobs in Maine, at Northern Light Health, Malone Healthcare, Triage Staffing and others, with the pay each posting states. Updated every day."
+description: "153 open CNA and patient care technician jobs in Maine, at MaineTouch, Nursa, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Maine (2027)

@@ -89,6 +89,7 @@ The counts are of the jobs on this list whose title names the work.
 ## Before you apply
 
 - [What nursing assistants earn, state by state](https://nursingjobs.now/salaries/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list)
+- [No certificate yet? Employers that train you and pay you meanwhile](https://nursingjobs.now/paid-training-healthcare-jobs/nursing-assistants?utm_source=github&utm_medium=cna-jobs-list)
 - [Hospitals that hire nursing assistants](https://nursingjobs.now/hospitals-hiring-cnas?utm_source=github&utm_medium=cna-jobs-list)
 - [How to get your CNA certificate, state by state](https://nursingjobs.now/cna-certification-by-state?utm_source=github&utm_medium=cna-jobs-list)
 - [Free CNA practice test, with answers](https://nursingjobs.now/cna-practice-test?utm_source=github&utm_medium=cna-jobs-list)
