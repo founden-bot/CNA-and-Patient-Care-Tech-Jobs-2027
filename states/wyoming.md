@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Wyoming (2027)"
-description: "44 open CNA and patient care technician jobs in Wyoming, at OneStaff Medical, Village Caregiving, Cheyenne Regional Medical Center and others, with the pay each posting states. Updated every day."
+description: "44 open CNA and patient care technician jobs in Wyoming, at OneStaff Medical, Banner Health, Village Caregiving and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Wyoming (2027)

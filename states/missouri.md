@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Missouri (2027)"
-description: "545 open CNA and patient care technician jobs in Missouri, at CHS (Community Health Systems), StoneBridge Senior Living, University Health (Kansas City) and others, with the pay each posting states. Updated every day."
+description: "545 open CNA and patient care technician jobs in Missouri, at Mercy, Pulse Healthcare Services, Freeman Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Missouri (2027)

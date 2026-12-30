@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in New Hampshire (2027)"
-description: "236 open CNA and patient care technician jobs in New Hampshire, at Whole Hearted Home Care, Tact Medical Staffing, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
+description: "236 open CNA and patient care technician jobs in New Hampshire, at Whole Hearted Home Care, Alice Peck Day Memorial Hospital, Tact Medical Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in New Hampshire (2027)

@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Delaware (2027)"
-description: "71 open CNA and patient care technician jobs in Delaware, at Bayhealth, Nemours Children's Health, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
+description: "71 open CNA and patient care technician jobs in Delaware, at Bayhealth, Fresenius Medical Care, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Delaware (2027)

@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Oklahoma (2027)"
-description: "232 open CNA and patient care technician jobs in Oklahoma, at INTEGRIS Health, Cell Staff, Ardent Health and others, with the pay each posting states. Updated every day."
+description: "232 open CNA and patient care technician jobs in Oklahoma, at Mercy, SYNERGY HomeCare (Oklahoma City, OK), Right at Home Edmond and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Oklahoma (2027)

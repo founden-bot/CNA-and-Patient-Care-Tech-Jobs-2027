@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Rhode Island (2027)"
-description: "96 open CNA and patient care technician jobs in Rhode Island, at Brown University Health, Right at Home Warwick, Assured Quality Homecare - Rhode Island and others, with the pay each posting states. Updated every day."
+description: "96 open CNA and patient care technician jobs in Rhode Island, at Brown University Health, Senior Helpers, Assured Quality Homecare - Rhode Island and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Rhode Island (2027)

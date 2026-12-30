@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Michigan (2027)"
-description: "531 open CNA and patient care technician jobs in Michigan, at Henry Ford Health, Corewell Health, Optimal Care Evergreen and others, with the pay each posting states. Updated every day."
+description: "531 open CNA and patient care technician jobs in Michigan, at Corewell Health, Henry Ford Health, Beacon Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Michigan (2027)

@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Pennsylvania (2027)"
-description: "923 open CNA and patient care technician jobs in Pennsylvania, at Visiting Angels - Carlisle, PA, UPMC, Pleasant View Retirement Community and others, with the pay each posting states. Updated every day."
+description: "923 open CNA and patient care technician jobs in Pennsylvania, at Pleasant View Retirement Community, Visiting Angels - Carlisle, PA, UPMC and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Pennsylvania (2027)

@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Nebraska (2027)"
-description: "283 open CNA and patient care technician jobs in Nebraska, at Avera Health, Nebraska Medicine, Vetter Senior Living and others, with the pay each posting states. Updated every day."
+description: "283 open CNA and patient care technician jobs in Nebraska, at Avera Health, Nebraska Medicine, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Nebraska (2027)

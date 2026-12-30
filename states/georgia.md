@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Georgia (2027)"
-description: "523 open CNA and patient care technician jobs in Georgia, at Northeast Georgia Health System, Synergy HomeCare (Alpharetta, GA), Empire Care Centers. and others, with the pay each posting states. Updated every day."
+description: "523 open CNA and patient care technician jobs in Georgia, at Northeast Georgia Health System, Synergy HomeCare (Alpharetta, GA), PruittHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Georgia (2027)
