@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Indiana (2027)"
-description: "632 open CNA and patient care technician jobs in Indiana, at Parkview Health, Theracare, IU Health and others, with the pay each posting states. Updated every day."
+description: "632 open CNA and patient care technician jobs in Indiana, at Parkview Health, IU Health, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Indiana (2027)

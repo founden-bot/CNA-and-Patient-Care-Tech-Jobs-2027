@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Idaho (2027)"
-description: "103 open CNA and patient care technician jobs in Idaho, at Fresenius Medical Care, Family Health Services, Nursa and others, with the pay each posting states. Updated every day."
+description: "103 open CNA and patient care technician jobs in Idaho, at Family Health Services, Nursa, ScionHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Idaho (2027)

@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in New York (2027)"
-description: "830 open CNA and patient care technician jobs in New York, at NYU Langone Health, NewYork-Presbyterian, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "830 open CNA and patient care technician jobs in New York, at NYU Langone Health, NewYork-Presbyterian, Malone Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in New York (2027)
