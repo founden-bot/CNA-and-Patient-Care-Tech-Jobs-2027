@@ -5,7 +5,7 @@ description: "7 open CNA and patient care technician jobs in Washington, Distric
 
 # CNA and Patient Care Tech Jobs in Washington, DC (2027)
 
-**7 open CNA and patient care technician jobs in Washington, DC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in District of Columbia, with filters](https://nursingjobs.now/occupations/patient-care-technician/district-of-columbia?utm_source=github&utm_medium=cna-jobs-list).
+**7 open CNA and patient care technician jobs in Washington, DC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 88 CNA and patient care technician jobs in the Washington, DC area](https://nursingjobs.now/occupations/patient-care-technician/in/washington-dc?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Illinois (2027)"
-description: "788 open CNA and patient care technician jobs in Illinois, at Northwestern Medicine, UW Health, Ascension and others, with the pay each posting states. Updated every day."
+description: "788 open CNA and patient care technician jobs in Illinois, at Northwestern Medicine, Ascension, UW Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Illinois (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Chicago](../cities/chicago-il.md) (11), [Rockford](../cities/rockford-il.md) (6), [Naperville](../cities/naperville-il.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Chicago, IL](https://nursingjobs.now/occupations/certified-nursing-assistant/in/chicago-il?utm_source=github&utm_medium=cna-jobs-list) (405), [St. Louis, MO](https://nursingjobs.now/occupations/certified-nursing-assistant/in/st-louis-mo?utm_source=github&utm_medium=cna-jobs-list) (192), [Peoria, IL](https://nursingjobs.now/occupations/certified-nursing-assistant/in/peoria-il?utm_source=github&utm_medium=cna-jobs-list) (37), [Davenport, IA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/davenport-ia?utm_source=github&utm_medium=cna-jobs-list) (16), [Rockford, IL](https://nursingjobs.now/occupations/certified-nursing-assistant/in/rockford-il?utm_source=github&utm_medium=cna-jobs-list) (13), [Paducah, KY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/paducah-ky?utm_source=github&utm_medium=cna-jobs-list) (11), [Cape Girardeau, MO](https://nursingjobs.now/occupations/certified-nursing-assistant/in/cape-girardeau-mo?utm_source=github&utm_medium=cna-jobs-list) (9), [Bloomington, IL](https://nursingjobs.now/occupations/certified-nursing-assistant/in/bloomington-il?utm_source=github&utm_medium=cna-jobs-list) (7), [Springfield, IL](https://nursingjobs.now/occupations/certified-nursing-assistant/in/springfield-il?utm_source=github&utm_medium=cna-jobs-list) (7).
 
 **537 open in Illinois. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.39 and $22.80, with $21.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/illinois?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -61,6 +63,8 @@ By city: [Chicago](../cities/chicago-il.md) (11), [Rockford](../cities/rockford-
 | Pearl of Fox River Valley | [Certified Nurse Assistant (CNA)](https://nursingjobs.now/jobs/pearl-of-fox-river-valley/certified-nurse-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Elgin, IL | $18-$24.5/hr | Dec 24 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Chicago, IL](https://nursingjobs.now/occupations/patient-care-technician/in/chicago-il?utm_source=github&utm_medium=cna-jobs-list) (217), [St. Louis, MO](https://nursingjobs.now/occupations/patient-care-technician/in/st-louis-mo?utm_source=github&utm_medium=cna-jobs-list) (98), [Paducah, KY](https://nursingjobs.now/occupations/patient-care-technician/in/paducah-ky?utm_source=github&utm_medium=cna-jobs-list) (9), [Davenport, IA](https://nursingjobs.now/occupations/patient-care-technician/in/davenport-ia?utm_source=github&utm_medium=cna-jobs-list) (8).
 
 **251 open in Illinois. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $22.00 and $24.15, with $22.53 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/illinois?utm_source=github&utm_medium=cna-jobs-list).
 

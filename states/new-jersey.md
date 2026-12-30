@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in New Jersey (2027)"
-description: "466 open CNA and patient care technician jobs in New Jersey, at Sunrise Senior Living, Atlantic Health, Ardent Health and others, with the pay each posting states. Updated every day."
+description: "466 open CNA and patient care technician jobs in New Jersey, at Sunrise Senior Living, Atlantic Health, Virtua Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in New Jersey (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Morristown](../cities/morristown-nj.md) (7), [Westwood](../cities/westwood-nj.md) (6), [Eatontown](../cities/eatontown-nj.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [New York, NY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/new-york-ny?utm_source=github&utm_medium=cna-jobs-list) (338), [Philadelphia, PA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/philadelphia-pa?utm_source=github&utm_medium=cna-jobs-list) (266), [Allentown, PA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/allentown-pa?utm_source=github&utm_medium=cna-jobs-list) (48), [Atlantic City, NJ](https://nursingjobs.now/occupations/certified-nursing-assistant/in/atlantic-city-nj?utm_source=github&utm_medium=cna-jobs-list) (19), [Trenton, NJ](https://nursingjobs.now/occupations/certified-nursing-assistant/in/trenton-nj?utm_source=github&utm_medium=cna-jobs-list) (16), [Vineland, NJ](https://nursingjobs.now/occupations/certified-nursing-assistant/in/vineland-nj?utm_source=github&utm_medium=cna-jobs-list) (7).
 
 **301 open in New Jersey. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $21.50 and $23.69, with $22.50 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/new-jersey?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -66,6 +68,8 @@ By city: [Morristown](../cities/morristown-nj.md) (7), [Westwood](../cities/west
 | Erickson Senior Living | [Certified Nursing Assistant](https://nursingjobs.now/jobs/erickson-senior-living/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Pompton Plains, NJ | $18-$25.97/hr | Dec 21 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [New York, NY](https://nursingjobs.now/occupations/patient-care-technician/in/new-york-ny?utm_source=github&utm_medium=cna-jobs-list) (282), [Philadelphia, PA](https://nursingjobs.now/occupations/patient-care-technician/in/philadelphia-pa?utm_source=github&utm_medium=cna-jobs-list) (113), [Atlantic City, NJ](https://nursingjobs.now/occupations/patient-care-technician/in/atlantic-city-nj?utm_source=github&utm_medium=cna-jobs-list) (22), [Allentown, PA](https://nursingjobs.now/occupations/patient-care-technician/in/allentown-pa?utm_source=github&utm_medium=cna-jobs-list) (20).
 
 **165 open in New Jersey. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $21.80 and $24.64, with $23.29 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/new-jersey?utm_source=github&utm_medium=cna-jobs-list).
 

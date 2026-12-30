@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Oklahoma (2027)"
-description: "232 open CNA and patient care technician jobs in Oklahoma, at SYNERGY HomeCare (Oklahoma City, OK), Ardent Health, Oklahoma Surgical Hospital and others, with the pay each posting states. Updated every day."
+description: "232 open CNA and patient care technician jobs in Oklahoma, at Universal Health Services, Fresenius Medical Care, Right at Home Stillwater and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Oklahoma (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (15), [Tulsa](../cities/tulsa-ok.md) (13), [Norman](../cities/norman-ok.md) (6), [Edmond](../cities/edmond-ok.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Oklahoma City, OK](https://nursingjobs.now/occupations/certified-nursing-assistant/in/oklahoma-city-ok?utm_source=github&utm_medium=cna-jobs-list) (63), [Tulsa, OK](https://nursingjobs.now/occupations/certified-nursing-assistant/in/tulsa-ok?utm_source=github&utm_medium=cna-jobs-list) (46), [Enid, OK](https://nursingjobs.now/occupations/certified-nursing-assistant/in/enid-ok?utm_source=github&utm_medium=cna-jobs-list) (7), [Lawton, OK](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lawton-ok?utm_source=github&utm_medium=cna-jobs-list) (5).
 
 **137 open in Oklahoma. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $16.25 and $17.96, with $17.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/oklahoma?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -61,6 +63,8 @@ By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (15), [Tulsa](../cities/
 | SYNERGY HomeCare (Oklahoma City, OK) | [Weekend Certified Nurse Assistant CNA](https://nursingjobs.now/jobs/synergy-homecare-oklahoma-city-ok/weekend-certified-nurse-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Norman, OK | $16-$18/wk | Dec 17 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Tulsa, OK](https://nursingjobs.now/occupations/patient-care-technician/in/tulsa-ok?utm_source=github&utm_medium=cna-jobs-list) (47), [Oklahoma City, OK](https://nursingjobs.now/occupations/patient-care-technician/in/oklahoma-city-ok?utm_source=github&utm_medium=cna-jobs-list) (19), [Enid, OK](https://nursingjobs.now/occupations/patient-care-technician/in/enid-ok?utm_source=github&utm_medium=cna-jobs-list) (15).
 
 **95 open in Oklahoma. Updated Dec 29, 2026.** The 28 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/oklahoma?utm_source=github&utm_medium=cna-jobs-list).
 

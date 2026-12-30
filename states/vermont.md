@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Vermont (2027)"
-description: "41 open CNA and patient care technician jobs in Vermont, at Benchmark Senior Living, Porter Medical Center, Central Vermont Medical Center and others, with the pay each posting states. Updated every day."
+description: "41 open CNA and patient care technician jobs in Vermont, at Porter Medical Center, Central Vermont Medical Center, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Vermont (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New CNA and patient care technician jobs in Vermont by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=VT&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Middlebury](../cities/middlebury-vt.md) (6), [Burlington](../cities/burlington-vt.md) (5), [Rutland](../cities/rutland-vt.md) (5)
+
+Every open job by city area, with pay and employers: [Burlington, VT](https://nursingjobs.now/occupations/certified-nursing-assistant/in/burlington-vt?utm_source=github&utm_medium=cna-jobs-list) (12).
 
 **41 open in Vermont. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $26.11 and $28.60, with $27.15 in the middle. The 34 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/vermont?utm_source=github&utm_medium=cna-jobs-list).
 

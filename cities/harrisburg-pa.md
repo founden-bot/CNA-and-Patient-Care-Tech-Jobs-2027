@@ -5,7 +5,7 @@ description: "5 open CNA and patient care technician jobs in Harrisburg, Pennsyl
 
 # CNA and Patient Care Tech Jobs in Harrisburg, PA (2027)
 
-**5 open CNA and patient care technician jobs in Harrisburg, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Pennsylvania, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/pennsylvania?utm_source=github&utm_medium=cna-jobs-list).
+**5 open CNA and patient care technician jobs in Harrisburg, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 47 certified nursing assistant jobs in the Harrisburg, PA area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/harrisburg-pa?utm_source=github&utm_medium=cna-jobs-list) and [all 47 patient care technician jobs in the Harrisburg, PA area](https://nursingjobs.now/occupations/patient-care-technician/in/harrisburg-pa?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

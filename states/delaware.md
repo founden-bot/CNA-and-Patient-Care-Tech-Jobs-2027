@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Delaware (2027)"
-description: "71 open CNA and patient care technician jobs in Delaware, at Bayhealth, Harmony Senior Services, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
+description: "71 open CNA and patient care technician jobs in Delaware, at Bayhealth, Fresenius Medical Care, BAYADA Home Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Delaware (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Wilmington](../cities/wilmington-de.md) (13), [Dover](../cities/dover-de.md) (12), [Newark](../cities/newark-de.md) (8)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/philadelphia-pa?utm_source=github&utm_medium=cna-jobs-list) (266), [Dover, DE](https://nursingjobs.now/occupations/certified-nursing-assistant/in/dover-de?utm_source=github&utm_medium=cna-jobs-list) (23).
 
 **59 open in Delaware. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $18.50 and $21.50, with $19.50 in the middle. The 35 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/delaware?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -56,6 +58,8 @@ By city: [Wilmington](../cities/wilmington-de.md) (13), [Dover](../cities/dover-
 | Interim Delaware | [Certified Nursing Assistant (CNA) Home Health Care](https://nursingjobs.now/jobs/interim-delaware/certified-nursing-assistant-cna-home-health-care?utm_source=github&utm_medium=cna-jobs-list) | Millsboro, Smyrna and 1 more, DE |  | Mar 16, 2022 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/patient-care-technician/in/philadelphia-pa?utm_source=github&utm_medium=cna-jobs-list) (113).
 
 **12 open in Delaware. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $19.50 and $22.63, with $22.00 in the middle. The 10 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/delaware?utm_source=github&utm_medium=cna-jobs-list).
 

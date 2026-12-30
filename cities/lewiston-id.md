@@ -5,7 +5,7 @@ description: "8 open CNA and patient care technician jobs in Lewiston, Idaho, wi
 
 # CNA and Patient Care Tech Jobs in Lewiston, ID (2027)
 
-**8 open CNA and patient care technician jobs in Lewiston, ID, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Idaho, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/idaho?utm_source=github&utm_medium=cna-jobs-list).
+**8 open CNA and patient care technician jobs in Lewiston, ID, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 32 certified nursing assistant jobs in the Lewiston, ID area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lewiston-id?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

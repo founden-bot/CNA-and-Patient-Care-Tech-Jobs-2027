@@ -15,6 +15,8 @@ By city: [Topeka](../cities/topeka-ks.md) (8), [Great Bend](../cities/great-bend
 
 ## Certified nursing assistants
 
+Every open job by city area, with pay and employers: [Kansas City, MO](https://nursingjobs.now/occupations/certified-nursing-assistant/in/kansas-city-mo?utm_source=github&utm_medium=cna-jobs-list) (140), [Wichita, KS](https://nursingjobs.now/occupations/certified-nursing-assistant/in/wichita-ks?utm_source=github&utm_medium=cna-jobs-list) (43), [Topeka, KS](https://nursingjobs.now/occupations/certified-nursing-assistant/in/topeka-ks?utm_source=github&utm_medium=cna-jobs-list) (15), [Lawrence, KS](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lawrence-ks?utm_source=github&utm_medium=cna-jobs-list) (6), [Joplin, MO](https://nursingjobs.now/occupations/certified-nursing-assistant/in/joplin-mo?utm_source=github&utm_medium=cna-jobs-list) (5), [Manhattan, KS](https://nursingjobs.now/occupations/certified-nursing-assistant/in/manhattan-ks?utm_source=github&utm_medium=cna-jobs-list) (5).
+
 **221 open in Kansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $17.50 and $21.35, with $19.75 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/kansas?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
@@ -61,6 +63,8 @@ By city: [Topeka](../cities/topeka-ks.md) (8), [Great Bend](../cities/great-bend
 | AdventHealth | [Nursing Assistant CNA Part Time Float Pool Day Shift](https://nursingjobs.now/jobs/adventhealth/nursing-assistant-cna-part-time-float-pool-day-shift?utm_source=github&utm_medium=cna-jobs-list) | Shawnee Mission, KS | $16.42 - $26.28/hour | Dec 19 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Kansas City, MO](https://nursingjobs.now/occupations/patient-care-technician/in/kansas-city-mo?utm_source=github&utm_medium=cna-jobs-list) (23), [Joplin, MO](https://nursingjobs.now/occupations/patient-care-technician/in/joplin-mo?utm_source=github&utm_medium=cna-jobs-list) (16), [Topeka, KS](https://nursingjobs.now/occupations/patient-care-technician/in/topeka-ks?utm_source=github&utm_medium=cna-jobs-list) (12).
 
 **44 open in Kansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.43 and $21.35, with $21.35 in the middle. The 24 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/kansas?utm_source=github&utm_medium=cna-jobs-list).
 

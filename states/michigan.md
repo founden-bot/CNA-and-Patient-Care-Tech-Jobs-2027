@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Michigan (2027)"
-description: "531 open CNA and patient care technician jobs in Michigan, at Corewell Health, Henry Ford Health, Bronson Healthcare and others, with the pay each posting states. Updated every day."
+description: "531 open CNA and patient care technician jobs in Michigan, at Henry Ford Health, Corewell Health, University Living and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Michigan (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Ann Arbor](../cities/ann-arbor-mi.md) (7), [Kalamazoo](../cities/kalamazoo-mi.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Detroit, MI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/detroit-mi?utm_source=github&utm_medium=cna-jobs-list) (151), [Grand Rapids, MI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/grand-rapids-mi?utm_source=github&utm_medium=cna-jobs-list) (52), [Traverse City, MI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/traverse-city-mi?utm_source=github&utm_medium=cna-jobs-list) (44), [South Bend, IN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/south-bend-in?utm_source=github&utm_medium=cna-jobs-list) (32), [Lansing, MI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lansing-mi?utm_source=github&utm_medium=cna-jobs-list) (11), [Jackson, MI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/jackson-mi?utm_source=github&utm_medium=cna-jobs-list) (10), [Ann Arbor, MI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/ann-arbor-mi?utm_source=github&utm_medium=cna-jobs-list) (8), [Flint, MI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/flint-mi?utm_source=github&utm_medium=cna-jobs-list) (8), [Muskegon, MI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/muskegon-mi?utm_source=github&utm_medium=cna-jobs-list) (8).
 
 **347 open in Michigan. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $16.50 and $22.00, with $19.52 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/michigan?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -61,6 +63,8 @@ By city: [Ann Arbor](../cities/ann-arbor-mi.md) (7), [Kalamazoo](../cities/kalam
 | Avenue at Holland | [Certified Nursing Assistant](https://nursingjobs.now/jobs/avenue-at-holland/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Holland, MI |  | Dec 22 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Grand Rapids, MI](https://nursingjobs.now/occupations/patient-care-technician/in/grand-rapids-mi?utm_source=github&utm_medium=cna-jobs-list) (60), [Ann Arbor, MI](https://nursingjobs.now/occupations/patient-care-technician/in/ann-arbor-mi?utm_source=github&utm_medium=cna-jobs-list) (29), [Detroit, MI](https://nursingjobs.now/occupations/patient-care-technician/in/detroit-mi?utm_source=github&utm_medium=cna-jobs-list) (27), [Muskegon, MI](https://nursingjobs.now/occupations/patient-care-technician/in/muskegon-mi?utm_source=github&utm_medium=cna-jobs-list) (11), [Kalamazoo, MI](https://nursingjobs.now/occupations/patient-care-technician/in/kalamazoo-mi?utm_source=github&utm_medium=cna-jobs-list) (8), [Niles, MI](https://nursingjobs.now/occupations/patient-care-technician/in/niles-mi?utm_source=github&utm_medium=cna-jobs-list) (7), [South Bend, IN](https://nursingjobs.now/occupations/patient-care-technician/in/south-bend-in?utm_source=github&utm_medium=cna-jobs-list) (6).
 
 **184 open in Michigan. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $19.26 and $19.50, with $19.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/michigan?utm_source=github&utm_medium=cna-jobs-list).
 

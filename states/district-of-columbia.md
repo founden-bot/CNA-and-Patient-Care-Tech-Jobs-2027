@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in District of Columbia (2027)"
-description: "13 open CNA and patient care technician jobs in District of Columbia, at Children's National Hospital, DaVita, Universal Health Services and others, with the pay each posting states. Updated every day."
+description: "13 open CNA and patient care technician jobs in District of Columbia, at Children's National Hospital, DaVita, Innovative Renal Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in District of Columbia (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New CNA and patient care technician jobs in District of Columbia by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=DC&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Washington](../cities/washington-dc.md) (7)
+
+Every open job by city area, with pay and employers: [Washington, DC](https://nursingjobs.now/occupations/patient-care-technician/in/washington-dc?utm_source=github&utm_medium=cna-jobs-list) (88).
 
 **13 open in District of Columbia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $30.87 and $31.80, with $31.80 in the middle. The 7 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/district-of-columbia?utm_source=github&utm_medium=cna-jobs-list).
 

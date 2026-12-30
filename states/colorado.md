@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Colorado (2027)"
-description: "353 open CNA and patient care technician jobs in Colorado, at AdventHealth, Christian Living Communities, Brookdale Senior Living and others, with the pay each posting states. Updated every day."
+description: "353 open CNA and patient care technician jobs in Colorado, at AdventHealth, Christian Living Communities, BrightStar Care Franchise Network and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Colorado (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Denver](../cities/denver-co.md) (8), [Colorado Springs](../cities/colorado-springs-co.md) (6), [Broomfield](../cities/broomfield-co.md) (5), [Lakewood](../cities/lakewood-co.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Denver, CO](https://nursingjobs.now/occupations/certified-nursing-assistant/in/denver-co?utm_source=github&utm_medium=cna-jobs-list) (126), [Fort Collins, CO](https://nursingjobs.now/occupations/certified-nursing-assistant/in/fort-collins-co?utm_source=github&utm_medium=cna-jobs-list) (40), [Boulder, CO](https://nursingjobs.now/occupations/certified-nursing-assistant/in/boulder-co?utm_source=github&utm_medium=cna-jobs-list) (37), [Colorado Springs, CO](https://nursingjobs.now/occupations/certified-nursing-assistant/in/colorado-springs-co?utm_source=github&utm_medium=cna-jobs-list) (32), [Pueblo, CO](https://nursingjobs.now/occupations/certified-nursing-assistant/in/pueblo-co?utm_source=github&utm_medium=cna-jobs-list) (21), [Grand Junction, CO](https://nursingjobs.now/occupations/certified-nursing-assistant/in/grand-junction-co?utm_source=github&utm_medium=cna-jobs-list) (11).
 
 **311 open in Colorado. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $21.25 and $24.72, with $22.94 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/colorado?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -61,6 +63,8 @@ By city: [Denver](../cities/denver-co.md) (8), [Colorado Springs](../cities/colo
 | MBK Senior Living | [PRN QMAP](https://nursingjobs.now/jobs/mbk-senior-living/prn-qmap?utm_source=github&utm_medium=cna-jobs-list) | Loveland: Seven Lakes, CO | $18-$22/hr | Dec 23 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Denver, CO](https://nursingjobs.now/occupations/patient-care-technician/in/denver-co?utm_source=github&utm_medium=cna-jobs-list) (27), [Boulder, CO](https://nursingjobs.now/occupations/patient-care-technician/in/boulder-co?utm_source=github&utm_medium=cna-jobs-list) (11).
 
 **42 open in Colorado. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $21.13 and $23.69, with $23.24 in the middle. The 32 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/colorado?utm_source=github&utm_medium=cna-jobs-list).
 

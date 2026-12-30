@@ -5,7 +5,7 @@ description: "11 open CNA and patient care technician jobs in Warwick, Rhode Isl
 
 # CNA and Patient Care Tech Jobs in Warwick, RI (2027)
 
-**11 open CNA and patient care technician jobs in Warwick, RI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Rhode Island, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/rhode-island?utm_source=github&utm_medium=cna-jobs-list).
+**11 open CNA and patient care technician jobs in Warwick, RI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 123 certified nursing assistant jobs in the Providence, RI area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/providence-ri?utm_source=github&utm_medium=cna-jobs-list) and [all 10 patient care technician jobs in the Providence, RI area](https://nursingjobs.now/occupations/patient-care-technician/in/providence-ri?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

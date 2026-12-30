@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Arizona (2027)"
-description: "296 open CNA and patient care technician jobs in Arizona, at Cogir Management, USA, The Goodman Group, Kingman Regional Medical Center and others, with the pay each posting states. Updated every day."
+description: "296 open CNA and patient care technician jobs in Arizona, at Cogir Management, USA, Community Bridges, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Arizona (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Tucson](../cities/tucson-az.md) (13), [Phoenix](../cities/phoenix-az.md) (12), [Mesa](../cities/mesa-az.md) (6), [Gilbert](../cities/gilbert-az.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Phoenix, AZ](https://nursingjobs.now/occupations/certified-nursing-assistant/in/phoenix-az?utm_source=github&utm_medium=cna-jobs-list) (99), [Tucson, AZ](https://nursingjobs.now/occupations/certified-nursing-assistant/in/tucson-az?utm_source=github&utm_medium=cna-jobs-list) (39), [Lake Havasu City, AZ](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lake-havasu-city-az?utm_source=github&utm_medium=cna-jobs-list) (21), [Sierra Vista, AZ](https://nursingjobs.now/occupations/certified-nursing-assistant/in/sierra-vista-az?utm_source=github&utm_medium=cna-jobs-list) (6), [Flagstaff, AZ](https://nursingjobs.now/occupations/certified-nursing-assistant/in/flagstaff-az?utm_source=github&utm_medium=cna-jobs-list) (5).
 
 **178 open in Arizona. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.00 and $22.19, with $21.06 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/arizona?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -62,6 +64,8 @@ By city: [Tucson](../cities/tucson-az.md) (13), [Phoenix](../cities/phoenix-az.m
 | Encompass Health | [Nursing Assistant](https://nursingjobs.now/jobs/encompass-health/nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Scottsdale, Yuma and 3 more, AZ |  | Dec 17 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Phoenix, AZ](https://nursingjobs.now/occupations/patient-care-technician/in/phoenix-az?utm_source=github&utm_medium=cna-jobs-list) (94), [Tucson, AZ](https://nursingjobs.now/occupations/patient-care-technician/in/tucson-az?utm_source=github&utm_medium=cna-jobs-list) (21).
 
 **118 open in Arizona. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $19.50 and $23.51, with $22.00 in the middle. The 29 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/arizona?utm_source=github&utm_medium=cna-jobs-list).
 

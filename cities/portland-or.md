@@ -5,7 +5,7 @@ description: "21 open CNA and patient care technician jobs in Portland, Oregon, 
 
 # CNA and Patient Care Tech Jobs in Portland, OR (2027)
 
-**21 open CNA and patient care technician jobs in Portland, OR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Oregon, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/oregon?utm_source=github&utm_medium=cna-jobs-list).
+**21 open CNA and patient care technician jobs in Portland, OR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 193 certified nursing assistant jobs in the Portland, OR area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/portland-or?utm_source=github&utm_medium=cna-jobs-list) and [all 16 patient care technician jobs in the Portland, OR area](https://nursingjobs.now/occupations/patient-care-technician/in/portland-or?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

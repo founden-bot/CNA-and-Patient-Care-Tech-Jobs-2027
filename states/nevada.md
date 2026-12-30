@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Nevada (2027)"
-description: "116 open CNA and patient care technician jobs in Nevada, at PACS Group, Universal Health Services, Nursa and others, with the pay each posting states. Updated every day."
+description: "116 open CNA and patient care technician jobs in Nevada, at Universal Health Services, Nursa, PACS Group and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Nevada (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New CNA and patient care technician jobs in Nevada by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=NV&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Las Vegas](../cities/las-vegas-nv.md) (19), [Reno](../cities/reno-nv.md) (9), [Carson City](../cities/carson-city-nv.md) (5)
+
+Every open job by city area, with pay and employers: [Las Vegas, NV](https://nursingjobs.now/occupations/certified-nursing-assistant/in/las-vegas-nv?utm_source=github&utm_medium=cna-jobs-list) (72), [Reno, NV](https://nursingjobs.now/occupations/certified-nursing-assistant/in/reno-nv?utm_source=github&utm_medium=cna-jobs-list) (34), [Carson City, NV](https://nursingjobs.now/occupations/certified-nursing-assistant/in/carson-city-nv?utm_source=github&utm_medium=cna-jobs-list) (8).
 
 **116 open in Nevada. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.66 and $22.67, with $20.66 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/nevada?utm_source=github&utm_medium=cna-jobs-list).
 

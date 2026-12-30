@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Mississippi (2027)"
-description: "169 open CNA and patient care technician jobs in Mississippi, at Memorial Health System (Gulfport), Right at Home Mississippi Gulf Coast, MS, Baptist Memorial Health Care and others, with the pay each posting states. Updated every day."
+description: "169 open CNA and patient care technician jobs in Mississippi, at Memorial Health System (Gulfport), Baptist Memorial Health Care, Right at Home Mississippi Gulf Coast, MS and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Mississippi (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Jackson](../cities/jackson-ms.md) (11), [Gulfport](../cities/gulfport-ms.md) (5), [Oxford](../cities/oxford-ms.md) (5), [Pass Christian](../cities/pass-christian-ms.md) (5), [Picayune](../cities/picayune-ms.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/memphis-tn?utm_source=github&utm_medium=cna-jobs-list) (30), [Jackson, MS](https://nursingjobs.now/occupations/certified-nursing-assistant/in/jackson-ms?utm_source=github&utm_medium=cna-jobs-list) (20), [Gulfport, MS](https://nursingjobs.now/occupations/certified-nursing-assistant/in/gulfport-ms?utm_source=github&utm_medium=cna-jobs-list) (9), [Hattiesburg, MS](https://nursingjobs.now/occupations/certified-nursing-assistant/in/hattiesburg-ms?utm_source=github&utm_medium=cna-jobs-list) (7).
 
 **73 open in Mississippi. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $14.00 and $18.70, with $15.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/mississippi?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -61,6 +63,8 @@ By city: [Jackson](../cities/jackson-ms.md) (11), [Gulfport](../cities/gulfport-
 | Forrest General Hospital | [Certified Nursing Assistant](https://nursingjobs.now/jobs/forrest-general-hospital/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Lumberton, MS |  | Sep 11 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Gulfport, MS](https://nursingjobs.now/occupations/patient-care-technician/in/gulfport-ms?utm_source=github&utm_medium=cna-jobs-list) (53), [Jackson, MS](https://nursingjobs.now/occupations/patient-care-technician/in/jackson-ms?utm_source=github&utm_medium=cna-jobs-list) (21), [Memphis, TN](https://nursingjobs.now/occupations/patient-care-technician/in/memphis-tn?utm_source=github&utm_medium=cna-jobs-list) (18).
 
 **96 open in Mississippi. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $12.88 and $15.00, with $15.00 in the middle. The 34 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/mississippi?utm_source=github&utm_medium=cna-jobs-list).
 

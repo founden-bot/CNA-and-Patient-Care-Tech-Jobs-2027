@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Hawaii (2027)"
-description: "203 open CNA and patient care technician jobs in Hawaii, at Adventist Health, Sanford Health, Aegis Therapies and others, with the pay each posting states. Updated every day."
+description: "203 open CNA and patient care technician jobs in Hawaii, at Adventist Health, Sanford Health, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Hawaii (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Kapaa](../cities/kapaa-hi.md) (10), [Honolulu](../cities/honolulu-hi.md) (7), [Kailua](../cities/kailua-hi.md) (5), [Kaneohe](../cities/kaneohe-hi.md) (5), [Kealakekua](../cities/kealakekua-hi.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Honolulu, HI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/honolulu-hi?utm_source=github&utm_medium=cna-jobs-list) (167).
 
 **198 open in Hawaii. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $23.00 and $25.44, with $23.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/hawaii?utm_source=github&utm_medium=cna-jobs-list).
 

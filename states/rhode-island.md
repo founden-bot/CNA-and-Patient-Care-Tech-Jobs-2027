@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Rhode Island (2027)"
-description: "96 open CNA and patient care technician jobs in Rhode Island, at Brown University Health, Benchmark Senior Living, Brookdale Senior Living and others, with the pay each posting states. Updated every day."
+description: "96 open CNA and patient care technician jobs in Rhode Island, at Brown University Health, Fresenius Medical Care, Assured Quality Homecare - Rhode Island and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Rhode Island (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Providence](../cities/providence-ri.md) (11), [Warwick](../cities/warwick-ri.md) (11)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Providence, RI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/providence-ri?utm_source=github&utm_medium=cna-jobs-list) (123).
 
 **88 open in Rhode Island. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $21.83 and $24.38, with $22.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/rhode-island?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -61,6 +63,8 @@ By city: [Providence](../cities/providence-ri.md) (11), [Warwick](../cities/warw
 | Highlands on the East Side | [Certified Medication Technician FT & PT](https://nursingjobs.now/jobs/highlands-on-the-east-side/certified-medication-technician-ft-pt?utm_source=github&utm_medium=cna-jobs-list) | Providence, RI |  | Nov 20 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Providence, RI](https://nursingjobs.now/occupations/patient-care-technician/in/providence-ri?utm_source=github&utm_medium=cna-jobs-list) (10).
 
 **8 open in Rhode Island. Updated Dec 29, 2026.** The 8 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/rhode-island?utm_source=github&utm_medium=cna-jobs-list).
 

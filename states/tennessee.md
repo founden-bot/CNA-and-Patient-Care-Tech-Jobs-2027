@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Tennessee (2027)"
-description: "335 open CNA and patient care technician jobs in Tennessee, at CHS (Community Health Systems), LifePoint Health, PACS Group and others, with the pay each posting states. Updated every day."
+description: "335 open CNA and patient care technician jobs in Tennessee, at CHS (Community Health Systems), LifePoint Health, Baptist Memorial Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Tennessee (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Memphis](../cities/memphis-tn.md) (9), [Nashville](../cities/nashville-tn.md) (9), [Germantown](../cities/germantown-tn.md) (5), [Jackson](../cities/jackson-tn.md) (5), [Knoxville](../cities/knoxville-tn.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Nashville, TN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/nashville-tn?utm_source=github&utm_medium=cna-jobs-list) (46), [Knoxville, TN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/knoxville-tn?utm_source=github&utm_medium=cna-jobs-list) (45), [Memphis, TN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/memphis-tn?utm_source=github&utm_medium=cna-jobs-list) (30), [Chattanooga, TN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/chattanooga-tn?utm_source=github&utm_medium=cna-jobs-list) (18), [Johnson City, TN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/johnson-city-tn?utm_source=github&utm_medium=cna-jobs-list) (15), [Clarksville, TN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/clarksville-tn?utm_source=github&utm_medium=cna-jobs-list) (14), [Kingsport, TN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/kingsport-tn?utm_source=github&utm_medium=cna-jobs-list) (13), [Cleveland, TN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/cleveland-tn?utm_source=github&utm_medium=cna-jobs-list) (7).
 
 **197 open in Tennessee. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $16.50 and $20.15, with $17.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/tennessee?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -61,6 +63,8 @@ By city: [Memphis](../cities/memphis-tn.md) (9), [Nashville](../cities/nashville
 | Acadia Healthcare | [Hiring Event! (BHAs, CNAs, RNs, RBTs) - TrustPoint Behavioral Health & Murfreesboro Rehab](https://nursingjobs.now/jobs/acadia-healthcare/hiring-event-bhas-cnas-rns-rbts-trustpoint-behavioral-health-murfreesboro-rehab?utm_source=github&utm_medium=cna-jobs-list) | Murfreesboro, TN |  | Dec 21 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Nashville, TN](https://nursingjobs.now/occupations/patient-care-technician/in/nashville-tn?utm_source=github&utm_medium=cna-jobs-list) (64), [Chattanooga, TN](https://nursingjobs.now/occupations/patient-care-technician/in/chattanooga-tn?utm_source=github&utm_medium=cna-jobs-list) (18), [Memphis, TN](https://nursingjobs.now/occupations/patient-care-technician/in/memphis-tn?utm_source=github&utm_medium=cna-jobs-list) (18), [Knoxville, TN](https://nursingjobs.now/occupations/patient-care-technician/in/knoxville-tn?utm_source=github&utm_medium=cna-jobs-list) (13), [Clarksville, TN](https://nursingjobs.now/occupations/patient-care-technician/in/clarksville-tn?utm_source=github&utm_medium=cna-jobs-list) (9).
 
 **138 open in Tennessee. Updated Dec 29, 2026.** The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/tennessee?utm_source=github&utm_medium=cna-jobs-list).
 

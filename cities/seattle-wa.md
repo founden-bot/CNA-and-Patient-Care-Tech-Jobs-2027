@@ -5,7 +5,7 @@ description: "9 open CNA and patient care technician jobs in Seattle, Washington
 
 # CNA and Patient Care Tech Jobs in Seattle, WA (2027)
 
-**9 open CNA and patient care technician jobs in Seattle, WA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Washington, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/washington?utm_source=github&utm_medium=cna-jobs-list).
+**9 open CNA and patient care technician jobs in Seattle, WA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 176 certified nursing assistant jobs in the Seattle, WA area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/seattle-wa?utm_source=github&utm_medium=cna-jobs-list) and [all 58 patient care technician jobs in the Seattle, WA area](https://nursingjobs.now/occupations/patient-care-technician/in/seattle-wa?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

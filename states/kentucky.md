@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Kentucky (2027)"
-description: "213 open CNA and patient care technician jobs in Kentucky, at Baptist Health (Kentucky), Ephraim McDowell Health, St. Elizabeth Healthcare and others, with the pay each posting states. Updated every day."
+description: "213 open CNA and patient care technician jobs in Kentucky, at Baptist Health (Kentucky), St. Elizabeth Healthcare, Ephraim McDowell Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Kentucky (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Louisville](../cities/louisville-ky.md) (12), [Elizabethtown](../cities/elizabethtown-ky.md) (7), [Lexington](../cities/lexington-ky.md) (6), [Paducah](../cities/paducah-ky.md) (6), [Danville](../cities/danville-ky.md) (5), [Owensboro](../cities/owensboro-ky.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Cincinnati, OH](https://nursingjobs.now/occupations/certified-nursing-assistant/in/cincinnati-oh?utm_source=github&utm_medium=cna-jobs-list) (65), [Louisville, KY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/louisville-ky?utm_source=github&utm_medium=cna-jobs-list) (63), [Lexington, KY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lexington-ky?utm_source=github&utm_medium=cna-jobs-list) (27), [Huntington, WV](https://nursingjobs.now/occupations/certified-nursing-assistant/in/huntington-wv?utm_source=github&utm_medium=cna-jobs-list) (19), [Owensboro, KY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/owensboro-ky?utm_source=github&utm_medium=cna-jobs-list) (16), [Clarksville, TN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/clarksville-tn?utm_source=github&utm_medium=cna-jobs-list) (14), [Bowling Green, KY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/bowling-green-ky?utm_source=github&utm_medium=cna-jobs-list) (11), [Elizabethtown, KY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/elizabethtown-ky?utm_source=github&utm_medium=cna-jobs-list) (11), [Paducah, KY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/paducah-ky?utm_source=github&utm_medium=cna-jobs-list) (11).
 
 **143 open in Kentucky. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $16.38 and $19.13, with $17.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/kentucky?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -61,6 +63,8 @@ By city: [Louisville](../cities/louisville-ky.md) (12), [Elizabethtown](../citie
 | Goodworks Unlimited | [Resident Care Assistant/CNA](https://nursingjobs.now/jobs/goodworks-unlimited/resident-care-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Louisville, KY |  | Dec 17 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Cincinnati, OH](https://nursingjobs.now/occupations/patient-care-technician/in/cincinnati-oh?utm_source=github&utm_medium=cna-jobs-list) (101), [Huntington, WV](https://nursingjobs.now/occupations/patient-care-technician/in/huntington-wv?utm_source=github&utm_medium=cna-jobs-list) (23), [Louisville, KY](https://nursingjobs.now/occupations/patient-care-technician/in/louisville-ky?utm_source=github&utm_medium=cna-jobs-list) (14), [Clarksville, TN](https://nursingjobs.now/occupations/patient-care-technician/in/clarksville-tn?utm_source=github&utm_medium=cna-jobs-list) (9), [Lexington, KY](https://nursingjobs.now/occupations/patient-care-technician/in/lexington-ky?utm_source=github&utm_medium=cna-jobs-list) (9), [Paducah, KY](https://nursingjobs.now/occupations/patient-care-technician/in/paducah-ky?utm_source=github&utm_medium=cna-jobs-list) (9), [Bowling Green, KY](https://nursingjobs.now/occupations/patient-care-technician/in/bowling-green-ky?utm_source=github&utm_medium=cna-jobs-list) (6).
 
 **70 open in Kentucky. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $12.63 and $14.72, with $14.44 in the middle. The 38 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/kentucky?utm_source=github&utm_medium=cna-jobs-list).
 

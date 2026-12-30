@@ -5,7 +5,7 @@ description: "8 open CNA and patient care technician jobs in Denver, Colorado, w
 
 # CNA and Patient Care Tech Jobs in Denver, CO (2027)
 
-**8 open CNA and patient care technician jobs in Denver, CO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Colorado, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/colorado?utm_source=github&utm_medium=cna-jobs-list).
+**8 open CNA and patient care technician jobs in Denver, CO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 126 certified nursing assistant jobs in the Denver, CO area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/denver-co?utm_source=github&utm_medium=cna-jobs-list) and [all 27 patient care technician jobs in the Denver, CO area](https://nursingjobs.now/occupations/patient-care-technician/in/denver-co?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

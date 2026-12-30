@@ -5,7 +5,7 @@ description: "13 open CNA and patient care technician jobs in Tulsa, Oklahoma, w
 
 # CNA and Patient Care Tech Jobs in Tulsa, OK (2027)
 
-**13 open CNA and patient care technician jobs in Tulsa, OK, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Oklahoma, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/oklahoma?utm_source=github&utm_medium=cna-jobs-list).
+**13 open CNA and patient care technician jobs in Tulsa, OK, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 46 certified nursing assistant jobs in the Tulsa, OK area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/tulsa-ok?utm_source=github&utm_medium=cna-jobs-list) and [all 47 patient care technician jobs in the Tulsa, OK area](https://nursingjobs.now/occupations/patient-care-technician/in/tulsa-ok?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

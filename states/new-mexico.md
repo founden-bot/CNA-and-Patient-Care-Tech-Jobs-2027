@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in New Mexico (2027)"
-description: "116 open CNA and patient care technician jobs in New Mexico, at CHRISTUS Health, Cogir Management, USA, Presbyterian Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "116 open CNA and patient care technician jobs in New Mexico, at CHRISTUS Health, Presbyterian Healthcare Services, Cogir Management, USA and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in New Mexico (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Albuquerque](../cities/albuquerque-nm.md) (25), [Santa Fe](../cities/santa-fe-nm.md) (23), [Rio Rancho](../cities/rio-rancho-nm.md) (6)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Albuquerque, NM](https://nursingjobs.now/occupations/certified-nursing-assistant/in/albuquerque-nm?utm_source=github&utm_medium=cna-jobs-list) (37), [Santa Fe, NM](https://nursingjobs.now/occupations/certified-nursing-assistant/in/santa-fe-nm?utm_source=github&utm_medium=cna-jobs-list) (27).
 
 **80 open in New Mexico. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $17.00 and $19.75, with $17.50 in the middle. The 48 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/new-mexico?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -69,6 +71,8 @@ By city: [Albuquerque](../cities/albuquerque-nm.md) (25), [Santa Fe](../cities/s
 | Senior Helpers | [Caregiver/CNA- Rio Rancho Area](https://nursingjobs.now/jobs/senior-helpers/caregiver-cna-rio-rancho-area?utm_source=github&utm_medium=cna-jobs-list) | Albuquerque, NM | $16-$18/hr | Sep 30 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Albuquerque, NM](https://nursingjobs.now/occupations/patient-care-technician/in/albuquerque-nm?utm_source=github&utm_medium=cna-jobs-list) (17), [Santa Fe, NM](https://nursingjobs.now/occupations/patient-care-technician/in/santa-fe-nm?utm_source=github&utm_medium=cna-jobs-list) (12).
 
 **36 open in New Mexico. Updated Dec 29, 2026.** The 21 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/new-mexico?utm_source=github&utm_medium=cna-jobs-list).
 

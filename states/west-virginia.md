@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in West Virginia (2027)"
-description: "210 open CNA and patient care technician jobs in West Virginia, at ScionHealth, WVU Medicine, Marshall Health Network and others, with the pay each posting states. Updated every day."
+description: "210 open CNA and patient care technician jobs in West Virginia, at Marshall Health Network, WVU Medicine, ScionHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in West Virginia (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Huntington](../cities/huntington-wv.md) (9), [Charleston](../cities/charleston-wv.md) (6), [Martinsburg](../cities/martinsburg-wv.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Washington, DC](https://nursingjobs.now/occupations/certified-nursing-assistant/in/washington-dc?utm_source=github&utm_medium=cna-jobs-list) (223), [Winchester, VA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/winchester-va?utm_source=github&utm_medium=cna-jobs-list) (21), [Huntington, WV](https://nursingjobs.now/occupations/certified-nursing-assistant/in/huntington-wv?utm_source=github&utm_medium=cna-jobs-list) (19), [Hagerstown, MD](https://nursingjobs.now/occupations/certified-nursing-assistant/in/hagerstown-md?utm_source=github&utm_medium=cna-jobs-list) (15), [Charleston, WV](https://nursingjobs.now/occupations/certified-nursing-assistant/in/charleston-wv?utm_source=github&utm_medium=cna-jobs-list) (14), [Morgantown, WV](https://nursingjobs.now/occupations/certified-nursing-assistant/in/morgantown-wv?utm_source=github&utm_medium=cna-jobs-list) (11), [Wheeling, WV](https://nursingjobs.now/occupations/certified-nursing-assistant/in/wheeling-wv?utm_source=github&utm_medium=cna-jobs-list) (9).
 
 **96 open in West Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $17.00 and $19.03, with $18.00 in the middle. The 38 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/west-virginia?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -59,6 +61,8 @@ By city: [Huntington](../cities/huntington-wv.md) (9), [Charleston](../cities/ch
 | Senior Helpers | [CNA / In-Home Caregiver](https://nursingjobs.now/jobs/senior-helpers/cna-in-home-caregiver?utm_source=github&utm_medium=cna-jobs-list) | St. Albans, WV | $15-$17/hr | Dec 8, 2025 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Washington, DC](https://nursingjobs.now/occupations/patient-care-technician/in/washington-dc?utm_source=github&utm_medium=cna-jobs-list) (88), [Huntington, WV](https://nursingjobs.now/occupations/patient-care-technician/in/huntington-wv?utm_source=github&utm_medium=cna-jobs-list) (23), [Weirton, WV](https://nursingjobs.now/occupations/patient-care-technician/in/weirton-wv?utm_source=github&utm_medium=cna-jobs-list) (21), [Parkersburg, WV](https://nursingjobs.now/occupations/patient-care-technician/in/parkersburg-wv?utm_source=github&utm_medium=cna-jobs-list) (19), [Charleston, WV](https://nursingjobs.now/occupations/patient-care-technician/in/charleston-wv?utm_source=github&utm_medium=cna-jobs-list) (9).
 
 **114 open in West Virginia. Updated Dec 29, 2026.** The 15 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/west-virginia?utm_source=github&utm_medium=cna-jobs-list).
 

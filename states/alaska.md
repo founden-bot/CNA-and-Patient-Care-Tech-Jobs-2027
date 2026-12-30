@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Alaska (2027)"
-description: "59 open CNA and patient care technician jobs in Alaska, at Alaska Native Tribal Health Consortium, Providence, Central Peninsula Hospital and others, with the pay each posting states. Updated every day."
+description: "59 open CNA and patient care technician jobs in Alaska, at Alaska Native Tribal Health Consortium, Providence, OneStaff Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Alaska (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Anchorage](../cities/anchorage-ak.md) (13), [Wrangell](../cities/wrangell-ak.md) (8), [Valdez](../cities/valdez-ak.md) (7), [Fairbanks](../cities/fairbanks-ak.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Anchorage, AK](https://nursingjobs.now/occupations/certified-nursing-assistant/in/anchorage-ak?utm_source=github&utm_medium=cna-jobs-list) (16).
 
 **53 open in Alaska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $24.75 and $26.77, with $26.30 in the middle. The 35 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/alaska?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -56,6 +58,8 @@ By city: [Anchorage](../cities/anchorage-ak.md) (13), [Wrangell](../cities/wrang
 | Cell Staff | [Certified Nursing Assistant - Long Term Care - Ketchikan, AK - Job ID: 53986](https://nursingjobs.now/jobs/cell-staff/certified-nursing-assistant-long-term-care-ketchikan-ak-job-id-53986?utm_source=github&utm_medium=cna-jobs-list) | Ketchikan, AK |  | Feb 2, 2026 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Anchorage, AK](https://nursingjobs.now/occupations/patient-care-technician/in/anchorage-ak?utm_source=github&utm_medium=cna-jobs-list) (5).
 
 **6 open in Alaska. Updated Dec 29, 2026.** The 6 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/alaska?utm_source=github&utm_medium=cna-jobs-list).
 

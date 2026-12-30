@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Wyoming (2027)"
-description: "44 open CNA and patient care technician jobs in Wyoming, at Symbii Home Health, Cheyenne Regional Medical Center, Village Caregiving and others, with the pay each posting states. Updated every day."
+description: "44 open CNA and patient care technician jobs in Wyoming, at Village Caregiving, Cheyenne Regional Medical Center, OneStaff Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Wyoming (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Casper](../cities/casper-wy.md) (5), [Cheyenne](../cities/cheyenne-wy.md) (5), [Gillette](../cities/gillette-wy.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Cheyenne, WY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/cheyenne-wy?utm_source=github&utm_medium=cna-jobs-list) (11).
 
 **37 open in Wyoming. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $19.56 and $20.00, with $20.00 in the middle. The 30 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/wyoming?utm_source=github&utm_medium=cna-jobs-list).
 

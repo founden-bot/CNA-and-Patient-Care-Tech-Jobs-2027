@@ -5,7 +5,7 @@ description: "9 open CNA and patient care technician jobs in Durham, North Carol
 
 # CNA and Patient Care Tech Jobs in Durham, NC (2027)
 
-**9 open CNA and patient care technician jobs in Durham, NC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in North Carolina, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/north-carolina?utm_source=github&utm_medium=cna-jobs-list).
+**9 open CNA and patient care technician jobs in Durham, NC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 56 certified nursing assistant jobs in the Durham, NC area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/durham-nc?utm_source=github&utm_medium=cna-jobs-list) and [all 16 patient care technician jobs in the Durham, NC area](https://nursingjobs.now/occupations/patient-care-technician/in/durham-nc?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

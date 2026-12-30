@@ -5,7 +5,7 @@ description: "7 open CNA and patient care technician jobs in Bozeman, Montana, w
 
 # CNA and Patient Care Tech Jobs in Bozeman, MT (2027)
 
-**7 open CNA and patient care technician jobs in Bozeman, MT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Montana, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/montana?utm_source=github&utm_medium=cna-jobs-list).
+**7 open CNA and patient care technician jobs in Bozeman, MT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 6 certified nursing assistant jobs in the Bozeman, MT area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/bozeman-mt?utm_source=github&utm_medium=cna-jobs-list) and [all 21 patient care technician jobs in the Bozeman, MT area](https://nursingjobs.now/occupations/patient-care-technician/in/bozeman-mt?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

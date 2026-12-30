@@ -15,6 +15,8 @@ By city: [Jonesboro](../cities/jonesboro-ar.md) (9), [Little Rock](../cities/lit
 
 ## Certified nursing assistants
 
+Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/memphis-tn?utm_source=github&utm_medium=cna-jobs-list) (30), [Little Rock, AR](https://nursingjobs.now/occupations/certified-nursing-assistant/in/little-rock-ar?utm_source=github&utm_medium=cna-jobs-list) (14), [Texarkana, TX](https://nursingjobs.now/occupations/certified-nursing-assistant/in/texarkana-tx?utm_source=github&utm_medium=cna-jobs-list) (13), [Fayetteville, AR](https://nursingjobs.now/occupations/certified-nursing-assistant/in/fayetteville-ar?utm_source=github&utm_medium=cna-jobs-list) (10).
+
 **45 open in Arkansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $14.97 and $17.25, with $15.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/arkansas?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
@@ -61,6 +63,8 @@ By city: [Jonesboro](../cities/jonesboro-ar.md) (9), [Little Rock](../cities/lit
 | Saint Bernards Medical Center | [CNA - VILLA](https://nursingjobs.now/jobs/saint-bernards-medical-center/cna-villa?utm_source=github&utm_medium=cna-jobs-list) | Jonesboro, AR |  | Oct 29 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Little Rock, AR](https://nursingjobs.now/occupations/patient-care-technician/in/little-rock-ar?utm_source=github&utm_medium=cna-jobs-list) (38), [Jonesboro, AR](https://nursingjobs.now/occupations/patient-care-technician/in/jonesboro-ar?utm_source=github&utm_medium=cna-jobs-list) (24), [Memphis, TN](https://nursingjobs.now/occupations/patient-care-technician/in/memphis-tn?utm_source=github&utm_medium=cna-jobs-list) (18).
 
 **134 open in Arkansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $15.19 and $17.66, with $16.85 in the middle. The 37 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/arkansas?utm_source=github&utm_medium=cna-jobs-list).
 

@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Maine (2027)"
-description: "153 open CNA and patient care technician jobs in Maine, at Malone Healthcare, MaineGeneral Health, Nursa and others, with the pay each posting states. Updated every day."
+description: "153 open CNA and patient care technician jobs in Maine, at Tact Medical Staffing, Covenant Health (New England), Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Maine (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New CNA and patient care technician jobs in Maine by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=ME&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Bangor](../cities/bangor-me.md) (5)
+
+Every open job by city area, with pay and employers: [Portland, ME](https://nursingjobs.now/occupations/certified-nursing-assistant/in/portland-me?utm_source=github&utm_medium=cna-jobs-list) (48), [Bangor, ME](https://nursingjobs.now/occupations/certified-nursing-assistant/in/bangor-me?utm_source=github&utm_medium=cna-jobs-list) (27), [Lewiston, ME](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lewiston-me?utm_source=github&utm_medium=cna-jobs-list) (15).
 
 **153 open in Maine. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $19.50 and $23.63, with $21.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/maine?utm_source=github&utm_medium=cna-jobs-list).
 

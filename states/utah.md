@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Utah (2027)"
-description: "143 open CNA and patient care technician jobs in Utah, at Intermountain Health, SYNERGY HomeCare (Provo, UT), CommonSpirit Health and others, with the pay each posting states. Updated every day."
+description: "143 open CNA and patient care technician jobs in Utah, at Intermountain Health, Fresenius Medical Care, CommonSpirit Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Utah (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New CNA and patient care technician jobs in Utah by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=UT&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Salt Lake City, UT](https://nursingjobs.now/occupations/certified-nursing-assistant/in/salt-lake-city-ut?utm_source=github&utm_medium=cna-jobs-list) (59), [Provo, UT](https://nursingjobs.now/occupations/certified-nursing-assistant/in/provo-ut?utm_source=github&utm_medium=cna-jobs-list) (23), [St. George, UT](https://nursingjobs.now/occupations/certified-nursing-assistant/in/st-george-ut?utm_source=github&utm_medium=cna-jobs-list) (7).
 
 **129 open in Utah. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $19.90 and $24.84, with $22.49 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/utah?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -59,6 +61,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 | Ovation Hospice | [Certified Nursing Assistant- CNA Part-Time-Hospice- PM/Evenings](https://nursingjobs.now/jobs/ovation-hospice/certified-nursing-assistant-cna-part-time-hospice-pm-evenings?utm_source=github&utm_medium=cna-jobs-list) | Bountiful, UT | $18-$24/hr | Jul 23 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Salt Lake City, UT](https://nursingjobs.now/occupations/patient-care-technician/in/salt-lake-city-ut?utm_source=github&utm_medium=cna-jobs-list) (8).
 
 **14 open in Utah. Updated Dec 29, 2026.** The 7 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/utah?utm_source=github&utm_medium=cna-jobs-list).
 

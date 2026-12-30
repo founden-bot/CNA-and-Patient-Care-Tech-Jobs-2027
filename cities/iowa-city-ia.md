@@ -5,7 +5,7 @@ description: "7 open CNA and patient care technician jobs in Iowa City, Iowa, wi
 
 # CNA and Patient Care Tech Jobs in Iowa City, IA (2027)
 
-**7 open CNA and patient care technician jobs in Iowa City, IA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Iowa, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/iowa?utm_source=github&utm_medium=cna-jobs-list).
+**7 open CNA and patient care technician jobs in Iowa City, IA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 12 certified nursing assistant jobs in the Iowa City, IA area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/iowa-city-ia?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Washington (2027)"
-description: "500 open CNA and patient care technician jobs in Washington, at Brookdale Senior Living, MultiCare Health System, Providence and others, with the pay each posting states. Updated every day."
+description: "500 open CNA and patient care technician jobs in Washington, at MultiCare Health System, Providence, Brookdale Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Washington (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Seattle](../cities/seattle-wa.md) (9), [Everett](../cities/everett-wa.md) (8), [Bellevue](../cities/bellevue-wa.md) (7), [Tacoma](../cities/tacoma-wa.md) (6)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Portland, OR](https://nursingjobs.now/occupations/certified-nursing-assistant/in/portland-or?utm_source=github&utm_medium=cna-jobs-list) (193), [Seattle, WA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/seattle-wa?utm_source=github&utm_medium=cna-jobs-list) (176), [Spokane, WA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/spokane-wa?utm_source=github&utm_medium=cna-jobs-list) (66), [Lewiston, ID](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lewiston-id?utm_source=github&utm_medium=cna-jobs-list) (32), [Bremerton, WA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/bremerton-wa?utm_source=github&utm_medium=cna-jobs-list) (21), [Olympia, WA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/olympia-wa?utm_source=github&utm_medium=cna-jobs-list) (17), [Yakima, WA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/yakima-wa?utm_source=github&utm_medium=cna-jobs-list) (16), [Kennewick, WA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/kennewick-wa?utm_source=github&utm_medium=cna-jobs-list) (12), [Bellingham, WA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/bellingham-wa?utm_source=github&utm_medium=cna-jobs-list) (11), [Wenatchee, WA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/wenatchee-wa?utm_source=github&utm_medium=cna-jobs-list) (11), [Longview, WA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/longview-wa?utm_source=github&utm_medium=cna-jobs-list) (9), [Mount Vernon, WA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/mount-vernon-wa?utm_source=github&utm_medium=cna-jobs-list) (9), [Walla Walla, WA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/walla-walla-wa?utm_source=github&utm_medium=cna-jobs-list) (9).
 
 **412 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $23.00 and $27.11, with $25.00 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/washington?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -62,6 +64,8 @@ By city: [Seattle](../cities/seattle-wa.md) (9), [Everett](../cities/everett-wa.
 | Visiting Angels (Maple Valley, WA) | [Certified Nursing Assistant](https://nursingjobs.now/jobs/visiting-angels-maple-valley-wa/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | North Bend and Snoqualmie, WA | $22-$25/hr | Dec 24 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Seattle, WA](https://nursingjobs.now/occupations/patient-care-technician/in/seattle-wa?utm_source=github&utm_medium=cna-jobs-list) (58), [Portland, OR](https://nursingjobs.now/occupations/patient-care-technician/in/portland-or?utm_source=github&utm_medium=cna-jobs-list) (16), [Spokane, WA](https://nursingjobs.now/occupations/patient-care-technician/in/spokane-wa?utm_source=github&utm_medium=cna-jobs-list) (10).
 
 **88 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $22.50 and $30.05, with $23.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/washington?utm_source=github&utm_medium=cna-jobs-list).
 

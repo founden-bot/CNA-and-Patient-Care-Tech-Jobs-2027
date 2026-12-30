@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Montana (2027)"
-description: "124 open CNA and patient care technician jobs in Montana, at Intermountain Health, Benefis Health System, Bitterroot Health and others, with the pay each posting states. Updated every day."
+description: "124 open CNA and patient care technician jobs in Montana, at Bitterroot Health, Providence, Benefis Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Montana (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Great Falls](../cities/great-falls-mt.md) (8), [Missoula](../cities/missoula-mt.md) (8), [Bozeman](../cities/bozeman-mt.md) (7), [Billings](../cities/billings-mt.md) (5), [Helena](../cities/helena-mt.md) (5), [Kalispell](../cities/kalispell-mt.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Helena, MT](https://nursingjobs.now/occupations/certified-nursing-assistant/in/helena-mt?utm_source=github&utm_medium=cna-jobs-list) (22), [Missoula, MT](https://nursingjobs.now/occupations/certified-nursing-assistant/in/missoula-mt?utm_source=github&utm_medium=cna-jobs-list) (13), [Great Falls, MT](https://nursingjobs.now/occupations/certified-nursing-assistant/in/great-falls-mt?utm_source=github&utm_medium=cna-jobs-list) (9), [Bozeman, MT](https://nursingjobs.now/occupations/certified-nursing-assistant/in/bozeman-mt?utm_source=github&utm_medium=cna-jobs-list) (6).
 
 **87 open in Montana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $21.55 and $26.52, with $23.00 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/montana?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -62,6 +64,8 @@ By city: [Great Falls](../cities/great-falls-mt.md) (8), [Missoula](../cities/mi
 | Beartooth Billings Clinic | [CNA Acute Care](https://nursingjobs.now/jobs/beartooth-billings-clinic/cna-acute-care?utm_source=github&utm_medium=cna-jobs-list) | Red Lodge, MT | $17.86-$20.54/hr | Nov 24 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Bozeman, MT](https://nursingjobs.now/occupations/patient-care-technician/in/bozeman-mt?utm_source=github&utm_medium=cna-jobs-list) (21), [Billings, MT](https://nursingjobs.now/occupations/patient-care-technician/in/billings-mt?utm_source=github&utm_medium=cna-jobs-list) (8).
 
 **37 open in Montana. Updated Dec 29, 2026.** The 14 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/montana?utm_source=github&utm_medium=cna-jobs-list).
 

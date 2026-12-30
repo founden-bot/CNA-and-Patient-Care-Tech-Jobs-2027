@@ -5,7 +5,7 @@ description: "8 open CNA and patient care technician jobs in Tampa, Florida, wit
 
 # CNA and Patient Care Tech Jobs in Tampa, FL (2027)
 
-**8 open CNA and patient care technician jobs in Tampa, FL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Florida, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/florida?utm_source=github&utm_medium=cna-jobs-list).
+**8 open CNA and patient care technician jobs in Tampa, FL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 159 certified nursing assistant jobs in the Tampa-St. Petersburg, FL area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/tampa-fl?utm_source=github&utm_medium=cna-jobs-list) and [all 40 patient care technician jobs in the Tampa-St. Petersburg, FL area](https://nursingjobs.now/occupations/patient-care-technician/in/tampa-fl?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

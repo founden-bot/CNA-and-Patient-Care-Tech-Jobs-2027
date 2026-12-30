@@ -5,7 +5,7 @@ description: "10 open CNA and patient care technician jobs in Fort Worth, Texas,
 
 # CNA and Patient Care Tech Jobs in Fort Worth, TX (2027)
 
-**10 open CNA and patient care technician jobs in Fort Worth, TX, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Texas, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/texas?utm_source=github&utm_medium=cna-jobs-list).
+**10 open CNA and patient care technician jobs in Fort Worth, TX, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 161 certified nursing assistant jobs in the Dallas-Fort Worth, TX area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/dallas-fort-worth-tx?utm_source=github&utm_medium=cna-jobs-list) and [all 99 patient care technician jobs in the Dallas-Fort Worth, TX area](https://nursingjobs.now/occupations/patient-care-technician/in/dallas-fort-worth-tx?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

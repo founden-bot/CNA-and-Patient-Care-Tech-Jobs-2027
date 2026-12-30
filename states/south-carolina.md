@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in South Carolina (2027)"
-description: "435 open CNA and patient care technician jobs in South Carolina, at MUSC Health, Presbyterian Communities of South Carolina, Always Best Care Greenville and others, with the pay each posting states. Updated every day."
+description: "435 open CNA and patient care technician jobs in South Carolina, at MUSC Health, Presbyterian Communities of South Carolina, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in South Carolina (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Greenville](../cities/greenville-sc.md) (9), [Charleston](../cities/charleston-sc.md) (8), [Florence](../cities/florence-sc.md) (6), [Columbia](../cities/columbia-sc.md) (5), [Rock Hill](../cities/rock-hill-sc.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Charlotte, NC](https://nursingjobs.now/occupations/certified-nursing-assistant/in/charlotte-nc?utm_source=github&utm_medium=cna-jobs-list) (168), [Greenville, SC](https://nursingjobs.now/occupations/certified-nursing-assistant/in/greenville-sc?utm_source=github&utm_medium=cna-jobs-list) (78), [Columbia, SC](https://nursingjobs.now/occupations/certified-nursing-assistant/in/columbia-sc?utm_source=github&utm_medium=cna-jobs-list) (41), [Charleston, SC](https://nursingjobs.now/occupations/certified-nursing-assistant/in/charleston-sc?utm_source=github&utm_medium=cna-jobs-list) (38), [Florence, SC](https://nursingjobs.now/occupations/certified-nursing-assistant/in/florence-sc?utm_source=github&utm_medium=cna-jobs-list) (26), [Augusta, GA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/augusta-ga?utm_source=github&utm_medium=cna-jobs-list) (24), [Spartanburg, SC](https://nursingjobs.now/occupations/certified-nursing-assistant/in/spartanburg-sc?utm_source=github&utm_medium=cna-jobs-list) (16), [Myrtle Beach, SC](https://nursingjobs.now/occupations/certified-nursing-assistant/in/myrtle-beach-sc?utm_source=github&utm_medium=cna-jobs-list) (14).
 
 **270 open in South Carolina. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $15.50 and $22.15, with $19.40 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/south-carolina?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -61,6 +63,8 @@ By city: [Greenville](../cities/greenville-sc.md) (9), [Charleston](../cities/ch
 | Presbyterian Communities of South Carolina | [Certified Nursing Assistant - 7pm to 7am - Full Time - Healthcare Rehab - Sign -On Bonus](https://nursingjobs.now/jobs/presbyterian-communities-of-south-carolina/certified-nursing-assistant-7pm-to-7am-full-time-healthcare-rehab-sign-on-bonus?utm_source=github&utm_medium=cna-jobs-list) | Summerville, SC |  | Dec 17 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Charleston, SC](https://nursingjobs.now/occupations/patient-care-technician/in/charleston-sc?utm_source=github&utm_medium=cna-jobs-list) (51), [Columbia, SC](https://nursingjobs.now/occupations/patient-care-technician/in/columbia-sc?utm_source=github&utm_medium=cna-jobs-list) (37), [Charlotte, NC](https://nursingjobs.now/occupations/patient-care-technician/in/charlotte-nc?utm_source=github&utm_medium=cna-jobs-list) (28), [Spartanburg, SC](https://nursingjobs.now/occupations/patient-care-technician/in/spartanburg-sc?utm_source=github&utm_medium=cna-jobs-list) (22), [Augusta, GA](https://nursingjobs.now/occupations/patient-care-technician/in/augusta-ga?utm_source=github&utm_medium=cna-jobs-list) (20), [Greenville, SC](https://nursingjobs.now/occupations/patient-care-technician/in/greenville-sc?utm_source=github&utm_medium=cna-jobs-list) (17), [Florence, SC](https://nursingjobs.now/occupations/patient-care-technician/in/florence-sc?utm_source=github&utm_medium=cna-jobs-list) (6), [Myrtle Beach, SC](https://nursingjobs.now/occupations/patient-care-technician/in/myrtle-beach-sc?utm_source=github&utm_medium=cna-jobs-list) (6).
 
 **165 open in South Carolina. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $14.50 and $19.00, with $15.50 in the middle. The 37 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/south-carolina?utm_source=github&utm_medium=cna-jobs-list).
 

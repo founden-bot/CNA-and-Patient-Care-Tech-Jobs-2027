@@ -15,6 +15,8 @@ By city: [Shreveport](../cities/shreveport-la.md) (12), [Lake Charles](../cities
 
 ## Certified nursing assistants
 
+Every open job by city area, with pay and employers: [Shreveport, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/shreveport-la?utm_source=github&utm_medium=cna-jobs-list) (19), [Baton Rouge, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/baton-rouge-la?utm_source=github&utm_medium=cna-jobs-list) (16), [Lafayette, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lafayette-la?utm_source=github&utm_medium=cna-jobs-list) (15), [Monroe, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/monroe-la?utm_source=github&utm_medium=cna-jobs-list) (13), [New Orleans, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/new-orleans-la?utm_source=github&utm_medium=cna-jobs-list) (12), [Lake Charles, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lake-charles-la?utm_source=github&utm_medium=cna-jobs-list) (11), [Houma, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/houma-la?utm_source=github&utm_medium=cna-jobs-list) (7), [Slidell, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/slidell-la?utm_source=github&utm_medium=cna-jobs-list) (7), [Alexandria, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/alexandria-la?utm_source=github&utm_medium=cna-jobs-list) (6).
+
 **113 open in Louisiana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $11.00 and $14.00, with $13.00 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/louisiana?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
@@ -66,6 +68,8 @@ By city: [Shreveport](../cities/shreveport-la.md) (12), [Lake Charles](../cities
 | Pathways Nursing and Rehabilitation Center | [Travel CNA Sign on Bonus LA to Upstate New York](https://nursingjobs.now/jobs/pathways-nursing-and-rehabilitation-center/travel-cna-sign-on-bonus-la-to-upstate-new-york?utm_source=github&utm_medium=cna-jobs-list) | Lafayette, LA | $20-$24/hr | Dec 6 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [New Orleans, LA](https://nursingjobs.now/occupations/patient-care-technician/in/new-orleans-la?utm_source=github&utm_medium=cna-jobs-list) (11), [Lake Charles, LA](https://nursingjobs.now/occupations/patient-care-technician/in/lake-charles-la?utm_source=github&utm_medium=cna-jobs-list) (8), [Shreveport, LA](https://nursingjobs.now/occupations/patient-care-technician/in/shreveport-la?utm_source=github&utm_medium=cna-jobs-list) (7), [Baton Rouge, LA](https://nursingjobs.now/occupations/patient-care-technician/in/baton-rouge-la?utm_source=github&utm_medium=cna-jobs-list) (5).
 
 **42 open in Louisiana. Updated Dec 29, 2026.** The 23 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/louisiana?utm_source=github&utm_medium=cna-jobs-list).
 

@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Missouri (2027)"
-description: "545 open CNA and patient care technician jobs in Missouri, at CHS (Community Health Systems), Freeman Health System, University Health (Kansas City) and others, with the pay each posting states. Updated every day."
+description: "545 open CNA and patient care technician jobs in Missouri, at Bethesda Health Group, Fresenius Medical Care, Mercy and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Missouri (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [St. Louis](../cities/st-louis-mo.md) (14), [Kansas City](../cities/kansas-city-mo.md) (7), [Springfield](../cities/springfield-mo.md) (6), [Columbia](../cities/columbia-mo.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [St. Louis, MO](https://nursingjobs.now/occupations/certified-nursing-assistant/in/st-louis-mo?utm_source=github&utm_medium=cna-jobs-list) (192), [Kansas City, MO](https://nursingjobs.now/occupations/certified-nursing-assistant/in/kansas-city-mo?utm_source=github&utm_medium=cna-jobs-list) (140), [Springfield, MO](https://nursingjobs.now/occupations/certified-nursing-assistant/in/springfield-mo?utm_source=github&utm_medium=cna-jobs-list) (26), [Jefferson City, MO](https://nursingjobs.now/occupations/certified-nursing-assistant/in/jefferson-city-mo?utm_source=github&utm_medium=cna-jobs-list) (19), [Columbia, MO](https://nursingjobs.now/occupations/certified-nursing-assistant/in/columbia-mo?utm_source=github&utm_medium=cna-jobs-list) (16), [Cape Girardeau, MO](https://nursingjobs.now/occupations/certified-nursing-assistant/in/cape-girardeau-mo?utm_source=github&utm_medium=cna-jobs-list) (9), [Joplin, MO](https://nursingjobs.now/occupations/certified-nursing-assistant/in/joplin-mo?utm_source=github&utm_medium=cna-jobs-list) (5).
 
 **330 open in Missouri. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $16.00 and $21.00, with $18.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/missouri?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -61,6 +63,8 @@ By city: [St. Louis](../cities/st-louis-mo.md) (14), [Kansas City](../cities/kan
 | Aspire Senior Living Carthage | [Certified Nursing Assistant](https://nursingjobs.now/jobs/aspire-senior-living-carthage/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Carthage, MO | $17-$20/hr | Dec 23 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [St. Louis, MO](https://nursingjobs.now/occupations/patient-care-technician/in/st-louis-mo?utm_source=github&utm_medium=cna-jobs-list) (98), [Kansas City, MO](https://nursingjobs.now/occupations/patient-care-technician/in/kansas-city-mo?utm_source=github&utm_medium=cna-jobs-list) (23), [Springfield, MO](https://nursingjobs.now/occupations/patient-care-technician/in/springfield-mo?utm_source=github&utm_medium=cna-jobs-list) (23), [Columbia, MO](https://nursingjobs.now/occupations/patient-care-technician/in/columbia-mo?utm_source=github&utm_medium=cna-jobs-list) (20), [Joplin, MO](https://nursingjobs.now/occupations/patient-care-technician/in/joplin-mo?utm_source=github&utm_medium=cna-jobs-list) (16), [Jefferson City, MO](https://nursingjobs.now/occupations/patient-care-technician/in/jefferson-city-mo?utm_source=github&utm_medium=cna-jobs-list) (9).
 
 **215 open in Missouri. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.13 and $20.76, with $20.13 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/missouri?utm_source=github&utm_medium=cna-jobs-list).
 

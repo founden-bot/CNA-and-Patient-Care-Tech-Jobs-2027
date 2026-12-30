@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Idaho (2027)"
-description: "103 open CNA and patient care technician jobs in Idaho, at ScionHealth, Family Health Services, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
+description: "103 open CNA and patient care technician jobs in Idaho, at Fresenius Medical Care, Family Health Services, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Idaho (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Boise](../cities/boise-id.md) (17), [Lewiston](../cities/lewiston-id.md) (8)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Boise, ID](https://nursingjobs.now/occupations/certified-nursing-assistant/in/boise-id?utm_source=github&utm_medium=cna-jobs-list) (53), [Lewiston, ID](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lewiston-id?utm_source=github&utm_medium=cna-jobs-list) (32), [Pocatello, ID](https://nursingjobs.now/occupations/certified-nursing-assistant/in/pocatello-id?utm_source=github&utm_medium=cna-jobs-list) (7).
 
 **96 open in Idaho. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $23.50 and $31.15, with $28.75 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/idaho?utm_source=github&utm_medium=cna-jobs-list).
 

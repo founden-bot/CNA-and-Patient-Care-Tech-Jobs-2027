@@ -5,7 +5,7 @@ description: "5 open CNA and patient care technician jobs in Helena, Montana, wi
 
 # CNA and Patient Care Tech Jobs in Helena, MT (2027)
 
-**5 open CNA and patient care technician jobs in Helena, MT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Montana, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/montana?utm_source=github&utm_medium=cna-jobs-list).
+**5 open CNA and patient care technician jobs in Helena, MT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 22 certified nursing assistant jobs in the Helena, MT area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/helena-mt?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

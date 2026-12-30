@@ -15,6 +15,8 @@ By city: [Wallingford](../cities/wallingford-ct.md) (7), [Hartford](../cities/ha
 
 ## Certified nursing assistants
 
+Every open job by city area, with pay and employers: [Hartford, CT](https://nursingjobs.now/occupations/certified-nursing-assistant/in/hartford-ct?utm_source=github&utm_medium=cna-jobs-list) (124), [New Haven, CT](https://nursingjobs.now/occupations/certified-nursing-assistant/in/new-haven-ct?utm_source=github&utm_medium=cna-jobs-list) (61), [Bridgeport, CT](https://nursingjobs.now/occupations/certified-nursing-assistant/in/bridgeport-ct?utm_source=github&utm_medium=cna-jobs-list) (55), [Waterbury, CT](https://nursingjobs.now/occupations/certified-nursing-assistant/in/waterbury-ct?utm_source=github&utm_medium=cna-jobs-list) (26), [Norwich, CT](https://nursingjobs.now/occupations/certified-nursing-assistant/in/norwich-ct?utm_source=github&utm_medium=cna-jobs-list) (25).
+
 **264 open in Connecticut. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.00 and $22.50, with $21.83 in the middle. The 46 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/connecticut?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
@@ -67,6 +69,8 @@ By city: [Wallingford](../cities/wallingford-ct.md) (7), [Hartford](../cities/ha
 | Encompass Health | [Nursing Assistant](https://nursingjobs.now/jobs/encompass-health/nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Danbury, CT |  | Dec 17 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Hartford, CT](https://nursingjobs.now/occupations/patient-care-technician/in/hartford-ct?utm_source=github&utm_medium=cna-jobs-list) (41), [Bridgeport, CT](https://nursingjobs.now/occupations/patient-care-technician/in/bridgeport-ct?utm_source=github&utm_medium=cna-jobs-list) (16).
 
 **83 open in Connecticut. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $18.63 and $21.83, with $18.67 in the middle. The 16 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/connecticut?utm_source=github&utm_medium=cna-jobs-list).
 

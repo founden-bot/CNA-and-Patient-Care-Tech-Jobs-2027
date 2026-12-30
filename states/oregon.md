@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Oregon (2027)"
-description: "301 open CNA and patient care technician jobs in Oregon, at Brookdale Senior Living, Cogir Management, USA, Providence and others, with the pay each posting states. Updated every day."
+description: "301 open CNA and patient care technician jobs in Oregon, at Providence, Brookdale Senior Living, Cogir Management, USA and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Oregon (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Portland](../cities/portland-or.md) (21), [Salem](../cities/salem-or.md) (10)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Portland, OR](https://nursingjobs.now/occupations/certified-nursing-assistant/in/portland-or?utm_source=github&utm_medium=cna-jobs-list) (193), [Salem, OR](https://nursingjobs.now/occupations/certified-nursing-assistant/in/salem-or?utm_source=github&utm_medium=cna-jobs-list) (33), [Eugene, OR](https://nursingjobs.now/occupations/certified-nursing-assistant/in/eugene-or?utm_source=github&utm_medium=cna-jobs-list) (23), [Bend, OR](https://nursingjobs.now/occupations/certified-nursing-assistant/in/bend-or?utm_source=github&utm_medium=cna-jobs-list) (13), [Medford, OR](https://nursingjobs.now/occupations/certified-nursing-assistant/in/medford-or?utm_source=github&utm_medium=cna-jobs-list) (12).
 
 **278 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $25.25 and $28.68, with $27.15 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/oregon?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -62,6 +64,8 @@ By city: [Portland](../cities/portland-or.md) (21), [Salem](../cities/salem-or.m
 | Sanford Health | [Medication Assistant, Certified, Long Term Care (LTC)](https://nursingjobs.now/jobs/sanford-health/medication-assistant-certified-long-term-care-ltc?utm_source=github&utm_medium=cna-jobs-list) | Gresham, OR |  | Dec 21 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Portland, OR](https://nursingjobs.now/occupations/patient-care-technician/in/portland-or?utm_source=github&utm_medium=cna-jobs-list) (16).
 
 **23 open in Oregon. Updated Dec 29, 2026.** The 17 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/oregon?utm_source=github&utm_medium=cna-jobs-list).
 

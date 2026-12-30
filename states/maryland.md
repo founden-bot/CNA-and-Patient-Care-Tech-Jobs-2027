@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Maryland (2027)"
-description: "479 open CNA and patient care technician jobs in Maryland, at University of Maryland Medical System, Cogir Management, USA, Adventist HealthCare and others, with the pay each posting states. Updated every day."
+description: "479 open CNA and patient care technician jobs in Maryland, at Adventist HealthCare, University of Maryland Medical System, Cogir Management, USA and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Maryland (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Baltimore](../cities/baltimore-md.md) (16), [Annapolis](../cities/annapolis-md.md) (7), [Silver Spring](../cities/silver-spring-md.md) (6), [Rockville](../cities/rockville-md.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/philadelphia-pa?utm_source=github&utm_medium=cna-jobs-list) (266), [Washington, DC](https://nursingjobs.now/occupations/certified-nursing-assistant/in/washington-dc?utm_source=github&utm_medium=cna-jobs-list) (223), [Baltimore, MD](https://nursingjobs.now/occupations/certified-nursing-assistant/in/baltimore-md?utm_source=github&utm_medium=cna-jobs-list) (125), [Hagerstown, MD](https://nursingjobs.now/occupations/certified-nursing-assistant/in/hagerstown-md?utm_source=github&utm_medium=cna-jobs-list) (15), [Lexington Park, MD](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lexington-park-md?utm_source=github&utm_medium=cna-jobs-list) (10), [Salisbury, MD](https://nursingjobs.now/occupations/certified-nursing-assistant/in/salisbury-md?utm_source=github&utm_medium=cna-jobs-list) (10).
 
 **287 open in Maryland. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $18.50 and $21.50, with $20.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/maryland?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -61,6 +63,8 @@ By city: [Baltimore](../cities/baltimore-md.md) (16), [Annapolis](../cities/anna
 | Erickson Senior Living | [CNAs with CMT (Certified Medication Technician)](https://nursingjobs.now/jobs/erickson-senior-living/cnas-with-cmt-certified-medication-technician?utm_source=github&utm_medium=cna-jobs-list) | Parkville, MD | $18.50 - $23.36 hourly | Dec 21 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Baltimore, MD](https://nursingjobs.now/occupations/patient-care-technician/in/baltimore-md?utm_source=github&utm_medium=cna-jobs-list) (132), [Philadelphia, PA](https://nursingjobs.now/occupations/patient-care-technician/in/philadelphia-pa?utm_source=github&utm_medium=cna-jobs-list) (113), [Washington, DC](https://nursingjobs.now/occupations/patient-care-technician/in/washington-dc?utm_source=github&utm_medium=cna-jobs-list) (88).
 
 **192 open in Maryland. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $21.22 and $22.51, with $21.95 in the middle. The 39 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/maryland?utm_source=github&utm_medium=cna-jobs-list).
 

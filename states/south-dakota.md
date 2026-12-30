@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in South Dakota (2027)"
-description: "169 open CNA and patient care technician jobs in South Dakota, at Sanford Health, Avera Health, The Goodman Group and others, with the pay each posting states. Updated every day."
+description: "169 open CNA and patient care technician jobs in South Dakota, at Sanford Health, Avera Health, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in South Dakota (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Sioux Falls](../cities/sioux-falls-sd.md) (17), [Rapid City](../cities/rapid-city-sd.md) (6), [Hot Springs](../cities/hot-springs-sd.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Sioux Falls, SD](https://nursingjobs.now/occupations/certified-nursing-assistant/in/sioux-falls-sd?utm_source=github&utm_medium=cna-jobs-list) (52), [Rapid City, SD](https://nursingjobs.now/occupations/certified-nursing-assistant/in/rapid-city-sd?utm_source=github&utm_medium=cna-jobs-list) (23), [Sioux City, IA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/sioux-city-ia?utm_source=github&utm_medium=cna-jobs-list) (5).
 
 **138 open in South Dakota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $21.25 and $23.00, with $22.00 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/south-dakota?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -63,6 +65,8 @@ By city: [Sioux Falls](../cities/sioux-falls-sd.md) (17), [Rapid City](../cities
 | American Baptist Homes of the Midwest | [Certified Medication Aide (CMA)](https://nursingjobs.now/jobs/american-baptist-homes-of-the-midwest/certified-medication-aide-cma?utm_source=github&utm_medium=cna-jobs-list) | Sioux Falls, SD | $18-$21/hr | Nov 18 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Sioux Falls, SD](https://nursingjobs.now/occupations/patient-care-technician/in/sioux-falls-sd?utm_source=github&utm_medium=cna-jobs-list) (20).
 
 **31 open in South Dakota. Updated Dec 29, 2026.** The 8 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/south-dakota?utm_source=github&utm_medium=cna-jobs-list).
 

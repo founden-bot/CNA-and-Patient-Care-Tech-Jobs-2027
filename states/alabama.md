@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Alabama (2027)"
-description: "158 open CNA and patient care technician jobs in Alabama, at Helping Hearts USA, CHS (Community Health Systems), Infirmary Health and others, with the pay each posting states. Updated every day."
+description: "158 open CNA and patient care technician jobs in Alabama, at Helping Hearts USA, Infirmary Health, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Alabama (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Birmingham](../cities/birmingham-al.md) (10), [Montgomery](../cities/montgomery-al.md) (7), [Huntsville](../cities/huntsville-al.md) (5), [Tuscaloosa](../cities/tuscaloosa-al.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Birmingham, AL](https://nursingjobs.now/occupations/certified-nursing-assistant/in/birmingham-al?utm_source=github&utm_medium=cna-jobs-list) (31), [Columbus, GA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/columbus-ga?utm_source=github&utm_medium=cna-jobs-list) (15), [Huntsville, AL](https://nursingjobs.now/occupations/certified-nursing-assistant/in/huntsville-al?utm_source=github&utm_medium=cna-jobs-list) (8), [Daphne, AL](https://nursingjobs.now/occupations/certified-nursing-assistant/in/daphne-al?utm_source=github&utm_medium=cna-jobs-list) (5).
 
 **76 open in Alabama. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $14.00 and $15.00, with $15.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/alabama?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -61,6 +63,8 @@ By city: [Birmingham](../cities/birmingham-al.md) (10), [Montgomery](../cities/m
 | Vibra Healthcare | [Certified Nursing Assistant CNA Full Time](https://nursingjobs.now/jobs/vibra-healthcare/certified-nursing-assistant-cna-full-time?utm_source=github&utm_medium=cna-jobs-list) | Cullman, Florence and 2 more, AL |  | Dec 2 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Birmingham, AL](https://nursingjobs.now/occupations/patient-care-technician/in/birmingham-al?utm_source=github&utm_medium=cna-jobs-list) (22), [Montgomery, AL](https://nursingjobs.now/occupations/patient-care-technician/in/montgomery-al?utm_source=github&utm_medium=cna-jobs-list) (16), [Huntsville, AL](https://nursingjobs.now/occupations/patient-care-technician/in/huntsville-al?utm_source=github&utm_medium=cna-jobs-list) (7).
 
 **82 open in Alabama. Updated Dec 29, 2026.** The 37 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/alabama?utm_source=github&utm_medium=cna-jobs-list).
 

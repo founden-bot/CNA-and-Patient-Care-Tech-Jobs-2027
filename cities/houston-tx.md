@@ -5,7 +5,7 @@ description: "10 open CNA and patient care technician jobs in Houston, Texas, wi
 
 # CNA and Patient Care Tech Jobs in Houston, TX (2027)
 
-**10 open CNA and patient care technician jobs in Houston, TX, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Texas, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/texas?utm_source=github&utm_medium=cna-jobs-list).
+**10 open CNA and patient care technician jobs in Houston, TX, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 131 certified nursing assistant jobs in the Houston, TX area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/houston-tx?utm_source=github&utm_medium=cna-jobs-list) and [all 53 patient care technician jobs in the Houston, TX area](https://nursingjobs.now/occupations/patient-care-technician/in/houston-tx?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

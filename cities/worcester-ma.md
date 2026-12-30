@@ -5,7 +5,7 @@ description: "7 open CNA and patient care technician jobs in Worcester, Massachu
 
 # CNA and Patient Care Tech Jobs in Worcester, MA (2027)
 
-**7 open CNA and patient care technician jobs in Worcester, MA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Massachusetts, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/massachusetts?utm_source=github&utm_medium=cna-jobs-list).
+**7 open CNA and patient care technician jobs in Worcester, MA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 52 certified nursing assistant jobs in the Worcester, MA area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/worcester-ma?utm_source=github&utm_medium=cna-jobs-list) and [all 88 patient care technician jobs in the Worcester, MA area](https://nursingjobs.now/occupations/patient-care-technician/in/worcester-ma?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

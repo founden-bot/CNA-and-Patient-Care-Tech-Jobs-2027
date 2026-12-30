@@ -5,7 +5,7 @@ description: "6 open CNA and patient care technician jobs in Rapid City, South D
 
 # CNA and Patient Care Tech Jobs in Rapid City, SD (2027)
 
-**6 open CNA and patient care technician jobs in Rapid City, SD, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in South Dakota, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/south-dakota?utm_source=github&utm_medium=cna-jobs-list).
+**6 open CNA and patient care technician jobs in Rapid City, SD, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 23 certified nursing assistant jobs in the Rapid City, SD area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/rapid-city-sd?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

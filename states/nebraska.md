@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Nebraska (2027)"
-description: "283 open CNA and patient care technician jobs in Nebraska, at Avera Health, Sanford Health, Nebraska Medicine and others, with the pay each posting states. Updated every day."
+description: "283 open CNA and patient care technician jobs in Nebraska, at Avera Health, Prime Time Healthcare, Sanford Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Nebraska (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Omaha](../cities/omaha-ne.md) (10), [Lincoln](../cities/lincoln-ne.md) (7)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Omaha, NE](https://nursingjobs.now/occupations/certified-nursing-assistant/in/omaha-ne?utm_source=github&utm_medium=cna-jobs-list) (70), [Lincoln, NE](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lincoln-ne?utm_source=github&utm_medium=cna-jobs-list) (27), [Grand Island, NE](https://nursingjobs.now/occupations/certified-nursing-assistant/in/grand-island-ne?utm_source=github&utm_medium=cna-jobs-list) (22), [Sioux City, IA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/sioux-city-ia?utm_source=github&utm_medium=cna-jobs-list) (5).
 
 **268 open in Nebraska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $19.36 and $21.84, with $21.25 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/nebraska?utm_source=github&utm_medium=cna-jobs-list).
 

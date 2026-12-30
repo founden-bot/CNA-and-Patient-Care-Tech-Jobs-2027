@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Georgia (2027)"
-description: "523 open CNA and patient care technician jobs in Georgia, at Northeast Georgia Health System, Synergy HomeCare (Alpharetta, GA), Brookdale Senior Living and others, with the pay each posting states. Updated every day."
+description: "523 open CNA and patient care technician jobs in Georgia, at Northeast Georgia Health System, Fresenius Medical Care, PruittHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Georgia (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Atlanta](../cities/atlanta-ga.md) (6), [Augusta](../cities/augusta-ga.md) (6), [Marietta](../cities/marietta-ga.md) (6), [Gainesville](../cities/gainesville-ga.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Atlanta, GA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/atlanta-ga?utm_source=github&utm_medium=cna-jobs-list) (269), [Augusta, GA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/augusta-ga?utm_source=github&utm_medium=cna-jobs-list) (24), [Chattanooga, TN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/chattanooga-tn?utm_source=github&utm_medium=cna-jobs-list) (18), [Gainesville, GA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/gainesville-ga?utm_source=github&utm_medium=cna-jobs-list) (16), [Rome, GA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/rome-ga?utm_source=github&utm_medium=cna-jobs-list) (16), [Columbus, GA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/columbus-ga?utm_source=github&utm_medium=cna-jobs-list) (15), [Savannah, GA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/savannah-ga?utm_source=github&utm_medium=cna-jobs-list) (14), [Athens, GA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/athens-ga?utm_source=github&utm_medium=cna-jobs-list) (10), [Brunswick, GA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/brunswick-ga?utm_source=github&utm_medium=cna-jobs-list) (9), [Macon, GA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/macon-ga?utm_source=github&utm_medium=cna-jobs-list) (8).
 
 **388 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $14.50 and $18.00, with $16.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/georgia?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -61,6 +63,8 @@ By city: [Atlanta](../cities/atlanta-ga.md) (6), [Augusta](../cities/augusta-ga.
 | Right at Home Macon, GA | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/right-at-home-macon-ga/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Milledgeville, GA | $11-$15/hr | Dec 23 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Atlanta, GA](https://nursingjobs.now/occupations/patient-care-technician/in/atlanta-ga?utm_source=github&utm_medium=cna-jobs-list) (83), [Augusta, GA](https://nursingjobs.now/occupations/patient-care-technician/in/augusta-ga?utm_source=github&utm_medium=cna-jobs-list) (20), [Chattanooga, TN](https://nursingjobs.now/occupations/patient-care-technician/in/chattanooga-tn?utm_source=github&utm_medium=cna-jobs-list) (18), [Savannah, GA](https://nursingjobs.now/occupations/patient-care-technician/in/savannah-ga?utm_source=github&utm_medium=cna-jobs-list) (6), [Gainesville, GA](https://nursingjobs.now/occupations/patient-care-technician/in/gainesville-ga?utm_source=github&utm_medium=cna-jobs-list) (5).
 
 **135 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $16.00 and $18.90, with $16.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/georgia?utm_source=github&utm_medium=cna-jobs-list).
 

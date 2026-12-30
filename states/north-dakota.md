@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in North Dakota (2027)"
-description: "182 open CNA and patient care technician jobs in North Dakota, at Sanford Health, Altru Health System, CommonSpirit Health and others, with the pay each posting states. Updated every day."
+description: "182 open CNA and patient care technician jobs in North Dakota, at Sanford Health, Essentia Health, CommonSpirit Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in North Dakota (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Fargo](../cities/fargo-nd.md) (11), [Bismarck](../cities/bismarck-nd.md) (8), [Grand Forks](../cities/grand-forks-nd.md) (6), [Mandan](../cities/mandan-nd.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Bismarck, ND](https://nursingjobs.now/occupations/certified-nursing-assistant/in/bismarck-nd?utm_source=github&utm_medium=cna-jobs-list) (57), [Fargo, ND](https://nursingjobs.now/occupations/certified-nursing-assistant/in/fargo-nd?utm_source=github&utm_medium=cna-jobs-list) (30), [Grand Forks, ND](https://nursingjobs.now/occupations/certified-nursing-assistant/in/grand-forks-nd?utm_source=github&utm_medium=cna-jobs-list) (25).
 
 **132 open in North Dakota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.25 and $22.50, with $21.34 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/north-dakota?utm_source=github&utm_medium=cna-jobs-list).
 

@@ -5,7 +5,7 @@ description: "12 open CNA and patient care technician jobs in Shreveport, Louisi
 
 # CNA and Patient Care Tech Jobs in Shreveport, LA (2027)
 
-**12 open CNA and patient care technician jobs in Shreveport, LA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Louisiana, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/louisiana?utm_source=github&utm_medium=cna-jobs-list).
+**12 open CNA and patient care technician jobs in Shreveport, LA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 19 certified nursing assistant jobs in the Shreveport, LA area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/shreveport-la?utm_source=github&utm_medium=cna-jobs-list) and [all 7 patient care technician jobs in the Shreveport, LA area](https://nursingjobs.now/occupations/patient-care-technician/in/shreveport-la?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

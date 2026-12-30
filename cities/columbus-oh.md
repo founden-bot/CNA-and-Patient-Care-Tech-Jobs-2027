@@ -5,7 +5,7 @@ description: "8 open CNA and patient care technician jobs in Columbus, Ohio, wit
 
 # CNA and Patient Care Tech Jobs in Columbus, OH (2027)
 
-**8 open CNA and patient care technician jobs in Columbus, OH, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Ohio, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/ohio?utm_source=github&utm_medium=cna-jobs-list).
+**8 open CNA and patient care technician jobs in Columbus, OH, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 82 certified nursing assistant jobs in the Columbus, OH area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/columbus-oh?utm_source=github&utm_medium=cna-jobs-list) and [all 29 patient care technician jobs in the Columbus, OH area](https://nursingjobs.now/occupations/patient-care-technician/in/columbus-oh?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

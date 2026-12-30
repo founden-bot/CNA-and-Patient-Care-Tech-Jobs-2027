@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Massachusetts (2027)"
-description: "772 open CNA and patient care technician jobs in Massachusetts, at Beth Israel Lahey Health, SYNERGY HomeCare (Holbrook, MA), Tufts Medicine and others, with the pay each posting states. Updated every day."
+description: "772 open CNA and patient care technician jobs in Massachusetts, at SYNERGY HomeCare (Holbrook, MA), Beth Israel Lahey Health, Tufts Medicine and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Massachusetts (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Boston](../cities/boston-ma.md) (9), [Worcester](../cities/worcester-ma.md) (7)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Boston, MA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/boston-ma?utm_source=github&utm_medium=cna-jobs-list) (365), [Providence, RI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/providence-ri?utm_source=github&utm_medium=cna-jobs-list) (123), [Worcester, MA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/worcester-ma?utm_source=github&utm_medium=cna-jobs-list) (52), [Springfield, MA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/springfield-ma?utm_source=github&utm_medium=cna-jobs-list) (26), [Barnstable Town, MA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/barnstable-town-ma?utm_source=github&utm_medium=cna-jobs-list) (17), [Pittsfield, MA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/pittsfield-ma?utm_source=github&utm_medium=cna-jobs-list) (6).
 
 **425 open in Massachusetts. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.50 and $23.46, with $22.11 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/massachusetts?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -63,6 +65,8 @@ By city: [Boston](../cities/boston-ma.md) (9), [Worcester](../cities/worcester-m
 | Marquis Health Consulting Services | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/marquis-health-consulting-services/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Needham, Beverly and 7 more, MA | $16-$28.50/hr | Dec 23 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Boston, MA](https://nursingjobs.now/occupations/patient-care-technician/in/boston-ma?utm_source=github&utm_medium=cna-jobs-list) (207), [Worcester, MA](https://nursingjobs.now/occupations/patient-care-technician/in/worcester-ma?utm_source=github&utm_medium=cna-jobs-list) (88), [Springfield, MA](https://nursingjobs.now/occupations/patient-care-technician/in/springfield-ma?utm_source=github&utm_medium=cna-jobs-list) (22), [Providence, RI](https://nursingjobs.now/occupations/patient-care-technician/in/providence-ri?utm_source=github&utm_medium=cna-jobs-list) (10), [Barnstable Town, MA](https://nursingjobs.now/occupations/patient-care-technician/in/barnstable-town-ma?utm_source=github&utm_medium=cna-jobs-list) (9).
 
 **347 open in Massachusetts. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $21.50 and $23.58, with $22.93 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/massachusetts?utm_source=github&utm_medium=cna-jobs-list).
 

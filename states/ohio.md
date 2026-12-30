@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Ohio (2027)"
-description: "686 open CNA and patient care technician jobs in Ohio, at Cleveland Clinic, Mercy Health (Ohio and Kentucky), PACS Group and others, with the pay each posting states. Updated every day."
+description: "686 open CNA and patient care technician jobs in Ohio, at Cleveland Clinic, Mercy Health (Ohio and Kentucky), Fresenius Medical Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Ohio (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Cincinnati](../cities/cincinnati-oh.md) (12), [Columbus](../cities/columbus-oh.md) (8), [Cleveland](../cities/cleveland-oh.md) (6)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Cleveland, OH](https://nursingjobs.now/occupations/certified-nursing-assistant/in/cleveland-oh?utm_source=github&utm_medium=cna-jobs-list) (115), [Columbus, OH](https://nursingjobs.now/occupations/certified-nursing-assistant/in/columbus-oh?utm_source=github&utm_medium=cna-jobs-list) (82), [Cincinnati, OH](https://nursingjobs.now/occupations/certified-nursing-assistant/in/cincinnati-oh?utm_source=github&utm_medium=cna-jobs-list) (65), [Dayton, OH](https://nursingjobs.now/occupations/certified-nursing-assistant/in/dayton-oh?utm_source=github&utm_medium=cna-jobs-list) (42), [Akron, OH](https://nursingjobs.now/occupations/certified-nursing-assistant/in/akron-oh?utm_source=github&utm_medium=cna-jobs-list) (28), [Toledo, OH](https://nursingjobs.now/occupations/certified-nursing-assistant/in/toledo-oh?utm_source=github&utm_medium=cna-jobs-list) (25), [Huntington, WV](https://nursingjobs.now/occupations/certified-nursing-assistant/in/huntington-wv?utm_source=github&utm_medium=cna-jobs-list) (19), [Canton, OH](https://nursingjobs.now/occupations/certified-nursing-assistant/in/canton-oh?utm_source=github&utm_medium=cna-jobs-list) (16), [Youngstown, OH](https://nursingjobs.now/occupations/certified-nursing-assistant/in/youngstown-oh?utm_source=github&utm_medium=cna-jobs-list) (14), [Springfield, OH](https://nursingjobs.now/occupations/certified-nursing-assistant/in/springfield-oh?utm_source=github&utm_medium=cna-jobs-list) (11), [Wheeling, WV](https://nursingjobs.now/occupations/certified-nursing-assistant/in/wheeling-wv?utm_source=github&utm_medium=cna-jobs-list) (9).
 
 **406 open in Ohio. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $17.00 and $20.00, with $18.94 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/ohio?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -61,6 +63,8 @@ By city: [Cincinnati](../cities/cincinnati-oh.md) (12), [Columbus](../cities/col
 | Freedom Caregivers | [State Tested Nursing Assistant / STNA](https://nursingjobs.now/jobs/freedom-caregivers/state-tested-nursing-assistant-stna?utm_source=github&utm_medium=cna-jobs-list) | Newark, Mount Vernon and 3 more, OH |  | Dec 21 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Cincinnati, OH](https://nursingjobs.now/occupations/patient-care-technician/in/cincinnati-oh?utm_source=github&utm_medium=cna-jobs-list) (101), [Cleveland, OH](https://nursingjobs.now/occupations/patient-care-technician/in/cleveland-oh?utm_source=github&utm_medium=cna-jobs-list) (47), [Columbus, OH](https://nursingjobs.now/occupations/patient-care-technician/in/columbus-oh?utm_source=github&utm_medium=cna-jobs-list) (29), [Dayton, OH](https://nursingjobs.now/occupations/patient-care-technician/in/dayton-oh?utm_source=github&utm_medium=cna-jobs-list) (23), [Huntington, WV](https://nursingjobs.now/occupations/patient-care-technician/in/huntington-wv?utm_source=github&utm_medium=cna-jobs-list) (23), [Weirton, WV](https://nursingjobs.now/occupations/patient-care-technician/in/weirton-wv?utm_source=github&utm_medium=cna-jobs-list) (21), [Canton, OH](https://nursingjobs.now/occupations/patient-care-technician/in/canton-oh?utm_source=github&utm_medium=cna-jobs-list) (12), [Lima, OH](https://nursingjobs.now/occupations/patient-care-technician/in/lima-oh?utm_source=github&utm_medium=cna-jobs-list) (12), [Youngstown, OH](https://nursingjobs.now/occupations/patient-care-technician/in/youngstown-oh?utm_source=github&utm_medium=cna-jobs-list) (10), [Akron, OH](https://nursingjobs.now/occupations/patient-care-technician/in/akron-oh?utm_source=github&utm_medium=cna-jobs-list) (7).
 
 **280 open in Ohio. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $19.10 and $19.66, with $19.15 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/ohio?utm_source=github&utm_medium=cna-jobs-list).
 

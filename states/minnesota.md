@@ -15,6 +15,8 @@ By city: [Mankato](../cities/mankato-mn.md) (5)
 
 ## Certified nursing assistants
 
+Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=cna-jobs-list) (184), [Sioux Falls, SD](https://nursingjobs.now/occupations/certified-nursing-assistant/in/sioux-falls-sd?utm_source=github&utm_medium=cna-jobs-list) (52), [Duluth, MN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/duluth-mn?utm_source=github&utm_medium=cna-jobs-list) (46), [Fargo, ND](https://nursingjobs.now/occupations/certified-nursing-assistant/in/fargo-nd?utm_source=github&utm_medium=cna-jobs-list) (30), [Grand Forks, ND](https://nursingjobs.now/occupations/certified-nursing-assistant/in/grand-forks-nd?utm_source=github&utm_medium=cna-jobs-list) (25), [Rochester, MN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/rochester-mn?utm_source=github&utm_medium=cna-jobs-list) (19), [St. Cloud, MN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/st-cloud-mn?utm_source=github&utm_medium=cna-jobs-list) (12), [Mankato, MN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/mankato-mn?utm_source=github&utm_medium=cna-jobs-list) (10).
+
 **388 open in Minnesota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $21.07 and $24.61, with $23.05 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/minnesota?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
@@ -64,6 +66,8 @@ By city: [Mankato](../cities/mankato-mn.md) (5)
 | Homewatch Caregivers of St Cloud Minneapolis St Paul | [Caregiver or CNA](https://nursingjobs.now/jobs/homewatch-caregivers-of-st-cloud-minneapolis-st-paul/caregiver-or-cna?utm_source=github&utm_medium=cna-jobs-list) | Burnsville, MN | $20-$22/hr | Dec 22 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](https://nursingjobs.now/occupations/patient-care-technician/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=cna-jobs-list) (29), [Sioux Falls, SD](https://nursingjobs.now/occupations/patient-care-technician/in/sioux-falls-sd?utm_source=github&utm_medium=cna-jobs-list) (20).
 
 **61 open in Minnesota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.50 and $25.09, with $22.00 in the middle. The 28 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/minnesota?utm_source=github&utm_medium=cna-jobs-list).
 

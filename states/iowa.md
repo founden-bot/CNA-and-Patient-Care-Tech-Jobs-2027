@@ -15,6 +15,8 @@ By city: [Iowa City](../cities/iowa-city-ia.md) (7), [West Burlington](../cities
 
 ## Certified nursing assistants
 
+Every open job by city area, with pay and employers: [Omaha, NE](https://nursingjobs.now/occupations/certified-nursing-assistant/in/omaha-ne?utm_source=github&utm_medium=cna-jobs-list) (70), [Des Moines, IA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/des-moines-ia?utm_source=github&utm_medium=cna-jobs-list) (38), [Davenport, IA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/davenport-ia?utm_source=github&utm_medium=cna-jobs-list) (16), [Cedar Rapids, IA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/cedar-rapids-ia?utm_source=github&utm_medium=cna-jobs-list) (12), [Iowa City, IA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/iowa-city-ia?utm_source=github&utm_medium=cna-jobs-list) (12), [Dubuque, IA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/dubuque-ia?utm_source=github&utm_medium=cna-jobs-list) (10), [Sioux City, IA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/sioux-city-ia?utm_source=github&utm_medium=cna-jobs-list) (5).
+
 **231 open in Iowa. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $18.89 and $24.11, with $21.25 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/iowa?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
@@ -61,6 +63,8 @@ By city: [Iowa City](../cities/iowa-city-ia.md) (7), [West Burlington](../cities
 | Jaybird Senior Living | [Certified Nursing Assistant](https://nursingjobs.now/jobs/jaybird-senior-living/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Panora and Dubuque, IA | $17-$22/hr | Dec 21 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Davenport, IA](https://nursingjobs.now/occupations/patient-care-technician/in/davenport-ia?utm_source=github&utm_medium=cna-jobs-list) (8).
 
 **55 open in Iowa. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $18.89 and $18.89, with $18.89 in the middle. The 26 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/iowa?utm_source=github&utm_medium=cna-jobs-list).
 

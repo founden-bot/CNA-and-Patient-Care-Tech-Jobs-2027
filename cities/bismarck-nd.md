@@ -5,7 +5,7 @@ description: "8 open CNA and patient care technician jobs in Bismarck, North Dak
 
 # CNA and Patient Care Tech Jobs in Bismarck, ND (2027)
 
-**8 open CNA and patient care technician jobs in Bismarck, ND, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in North Dakota, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/north-dakota?utm_source=github&utm_medium=cna-jobs-list).
+**8 open CNA and patient care technician jobs in Bismarck, ND, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 57 certified nursing assistant jobs in the Bismarck, ND area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/bismarck-nd?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

@@ -5,7 +5,7 @@ description: "9 open CNA and patient care technician jobs in Reno, Nevada, with 
 
 # CNA and Patient Care Tech Jobs in Reno, NV (2027)
 
-**9 open CNA and patient care technician jobs in Reno, NV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Nevada, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/nevada?utm_source=github&utm_medium=cna-jobs-list).
+**9 open CNA and patient care technician jobs in Reno, NV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 34 CNA and patient care technician jobs in the Reno, NV area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/reno-nv?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

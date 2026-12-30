@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in New Hampshire (2027)"
-description: "236 open CNA and patient care technician jobs in New Hampshire, at Whole Hearted Home Care, Benchmark Senior Living, Tact Medical Staffing and others, with the pay each posting states. Updated every day."
+description: "236 open CNA and patient care technician jobs in New Hampshire, at Whole Hearted Home Care, Alice Peck Day Memorial Hospital, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in New Hampshire (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Portsmouth](../cities/portsmouth-nh.md) (10), [Nashua](../cities/nashua-nh.md) (7)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [Boston, MA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/boston-ma?utm_source=github&utm_medium=cna-jobs-list) (365), [Manchester, NH](https://nursingjobs.now/occupations/certified-nursing-assistant/in/manchester-nh?utm_source=github&utm_medium=cna-jobs-list) (67).
 
 **221 open in New Hampshire. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $21.38 and $25.28, with $23.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/new-hampshire?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -61,6 +63,8 @@ By city: [Portsmouth](../cities/portsmouth-nh.md) (10), [Nashua](../cities/nashu
 | Cedar Healthcare Center - | [Medication Nursing Assistant (MNA) at Assisted Living Facility (PRN)](https://nursingjobs.now/jobs/cedar-healthcare-center/medication-nursing-assistant-mna-at-assisted-living-facility-prn?utm_source=github&utm_medium=cna-jobs-list) | Portsmouth, NH | $25-$31/hr | Dec 17 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [Boston, MA](https://nursingjobs.now/occupations/patient-care-technician/in/boston-ma?utm_source=github&utm_medium=cna-jobs-list) (207).
 
 **15 open in New Hampshire. Updated Dec 29, 2026.** The 9 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/new-hampshire?utm_source=github&utm_medium=cna-jobs-list).
 

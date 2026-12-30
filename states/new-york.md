@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in New York (2027)"
-description: "830 open CNA and patient care technician jobs in New York, at NYU Langone Health, NewYork-Presbyterian, Benchmark Senior Living and others, with the pay each posting states. Updated every day."
+description: "830 open CNA and patient care technician jobs in New York, at NYU Langone Health, NewYork-Presbyterian, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in New York (2027)
@@ -14,6 +14,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 By city: [Albany](../cities/albany-ny.md) (5), [Geneva](../cities/geneva-ny.md) (5), [New York](../cities/new-york-ny.md) (5), [Penn Yan](../cities/penn-yan-ny.md) (5)
 
 ## Certified nursing assistants
+
+Every open job by city area, with pay and employers: [New York, NY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/new-york-ny?utm_source=github&utm_medium=cna-jobs-list) (338), [Rochester, NY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/rochester-ny?utm_source=github&utm_medium=cna-jobs-list) (69), [Buffalo, NY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/buffalo-ny?utm_source=github&utm_medium=cna-jobs-list) (29), [Albany, NY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/albany-ny?utm_source=github&utm_medium=cna-jobs-list) (26), [Syracuse, NY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/syracuse-ny?utm_source=github&utm_medium=cna-jobs-list) (23), [Utica, NY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/utica-ny?utm_source=github&utm_medium=cna-jobs-list) (22), [Kiryas Joel, NY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/kiryas-joel-ny?utm_source=github&utm_medium=cna-jobs-list) (11), [Binghamton, NY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/binghamton-ny?utm_source=github&utm_medium=cna-jobs-list) (8), [Kingston, NY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/kingston-ny?utm_source=github&utm_medium=cna-jobs-list) (6).
 
 **414 open in New York. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.25 and $24.00, with $21.45 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/new-york?utm_source=github&utm_medium=cna-jobs-list).
 
@@ -62,6 +64,8 @@ By city: [Albany](../cities/albany-ny.md) (5), [Geneva](../cities/geneva-ny.md) 
 | NewYork-Presbyterian | [Nursing Attendant - Med Surg Float Pool - Full Time Night + Rotating Weekends & Holidays](https://nursingjobs.now/jobs/newyork-presbyterian/nursing-attendant-med-surg-float-pool-full-time-night-rotating-weekends-holidays?utm_source=github&utm_medium=cna-jobs-list) | Queens, NY | $26.24-$27.91/Hourly | Dec 22 |
 
 ## Patient care technicians
+
+Every open job by city area, with pay and employers: [New York, NY](https://nursingjobs.now/occupations/patient-care-technician/in/new-york-ny?utm_source=github&utm_medium=cna-jobs-list) (282), [Albany, NY](https://nursingjobs.now/occupations/patient-care-technician/in/albany-ny?utm_source=github&utm_medium=cna-jobs-list) (74), [Syracuse, NY](https://nursingjobs.now/occupations/patient-care-technician/in/syracuse-ny?utm_source=github&utm_medium=cna-jobs-list) (21), [Kiryas Joel, NY](https://nursingjobs.now/occupations/patient-care-technician/in/kiryas-joel-ny?utm_source=github&utm_medium=cna-jobs-list) (19), [Rochester, NY](https://nursingjobs.now/occupations/patient-care-technician/in/rochester-ny?utm_source=github&utm_medium=cna-jobs-list) (15), [Binghamton, NY](https://nursingjobs.now/occupations/patient-care-technician/in/binghamton-ny?utm_source=github&utm_medium=cna-jobs-list) (14).
 
 **416 open in New York. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.00 and $24.79, with $21.13 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/new-york?utm_source=github&utm_medium=cna-jobs-list).
 

@@ -5,7 +5,7 @@ description: "14 open CNA and patient care technician jobs in St. Louis, Missour
 
 # CNA and Patient Care Tech Jobs in St. Louis, MO (2027)
 
-**14 open CNA and patient care technician jobs in St. Louis, MO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/missouri?utm_source=github&utm_medium=cna-jobs-list).
+**14 open CNA and patient care technician jobs in St. Louis, MO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 192 certified nursing assistant jobs in the St. Louis, MO area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/st-louis-mo?utm_source=github&utm_medium=cna-jobs-list) and [all 98 patient care technician jobs in the St. Louis, MO area](https://nursingjobs.now/occupations/patient-care-technician/in/st-louis-mo?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

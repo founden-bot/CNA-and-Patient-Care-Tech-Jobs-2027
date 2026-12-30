@@ -5,7 +5,7 @@ description: "12 open CNA and patient care technician jobs in Phoenix, Arizona, 
 
 # CNA and Patient Care Tech Jobs in Phoenix, AZ (2027)
 
-**12 open CNA and patient care technician jobs in Phoenix, AZ, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Arizona, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/arizona?utm_source=github&utm_medium=cna-jobs-list).
+**12 open CNA and patient care technician jobs in Phoenix, AZ, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 99 certified nursing assistant jobs in the Phoenix, AZ area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/phoenix-az?utm_source=github&utm_medium=cna-jobs-list) and [all 94 patient care technician jobs in the Phoenix, AZ area](https://nursingjobs.now/occupations/patient-care-technician/in/phoenix-az?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
