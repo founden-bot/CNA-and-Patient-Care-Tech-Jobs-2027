@@ -1,25 +1,26 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Utah (2027)"
-description: "143 open CNA and patient care technician jobs in Utah, at Intermountain Health, SYNERGY HomeCare (Provo, UT), Fresenius Medical Care and others, with the pay each posting states. Updated every day."
+description: "142 open CNA and patient care technician jobs in Utah, at Intermountain Health, Tide Group, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Utah (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New CNA and patient care technician jobs in Utah by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=UT&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
 ## Certified nursing assistants
 
-Every open job by city area, with pay and employers: [Salt Lake City, UT](https://nursingjobs.now/occupations/certified-nursing-assistant/in/salt-lake-city-ut?utm_source=github&utm_medium=cna-jobs-list) (59), [Provo, UT](https://nursingjobs.now/occupations/certified-nursing-assistant/in/provo-ut?utm_source=github&utm_medium=cna-jobs-list) (23), [St. George, UT](https://nursingjobs.now/occupations/certified-nursing-assistant/in/st-george-ut?utm_source=github&utm_medium=cna-jobs-list) (7).
+Every open job by city area, with pay and employers: [Salt Lake City, UT](https://nursingjobs.now/occupations/certified-nursing-assistant/in/salt-lake-city-ut?utm_source=github&utm_medium=cna-jobs-list) (59), [Provo, UT](https://nursingjobs.now/occupations/certified-nursing-assistant/in/provo-ut?utm_source=github&utm_medium=cna-jobs-list) (23), [St. George, UT](https://nursingjobs.now/occupations/certified-nursing-assistant/in/st-george-ut?utm_source=github&utm_medium=cna-jobs-list) (6).
 
-**129 open in Utah. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $19.90 and $24.84, with $22.49 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/utah?utm_source=github&utm_medium=cna-jobs-list).
+**128 open in Utah. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.90 and $24.85, with $22.53 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/utah?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Prairie Band, LLC & Subsidiaries | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/prairie-band-llc-and-subsidiaries/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Fort Duchesne, UT |  | Dec 14 |
+| SYNERGY HomeCare (Provo, UT) | [Holiday Caregivers and CNAs](https://nursingjobs.now/jobs/synergy-homecare-provo-ut/holiday-caregivers-and-cnas?utm_source=github&utm_medium=cna-jobs-list) | Provo, UT | $15-18/hr | Dec 29 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care $21.60 per hour - Clearfield, UT](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-21-60-per-hour-clearfield-ut?utm_source=github&utm_medium=cna-jobs-list) | Clearfield, UT | $21.6/hr | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care $25.40 per hour - Clearfield, UT](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-25-40-per-hour-clearfield-ut?utm_source=github&utm_medium=cna-jobs-list) | Clearfield, UT | $25.4/hr | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care, RHB, Skilled Nursing $21.60 per hour - Logan, UT](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-rhb-skilled-nursing-21-60-per?utm_source=github&utm_medium=cna-jobs-list) | Logan, UT | $21.6/hr | Dec 28 |
@@ -27,8 +28,7 @@ Every open job by city area, with pay and employers: [Salt Lake City, UT](https:
 | Symbii Home Health | [Certified Nursing Assistant](https://nursingjobs.now/jobs/symbii-home-health/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Price, Layton and 1 more, UT |  | Dec 28 |
 | SYNERGY HomeCare (Provo, UT) | [CNA or Caregiver](https://nursingjobs.now/jobs/synergy-homecare-provo-ut/cna-or-caregiver?utm_source=github&utm_medium=cna-jobs-list) | Park City, Eagle Mountain and 1 more, UT |  | Dec 28 |
 | Right at Home Salt Lake, UT | [CNA/Certified Nursing Assistant](https://nursingjobs.now/jobs/right-at-home-salt-lake-ut/cna-certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | East Millcreek, Draper and 3 more, UT |  | Dec 27 |
-| SYNERGY HomeCare (Provo, UT) | [Caregiver or CNA](https://nursingjobs.now/jobs/synergy-homecare-provo-ut/caregiver-or-cna?utm_source=github&utm_medium=cna-jobs-list) | Midway, Lehi and 1 more, UT |  | Dec 27 |
-| SYNERGY HomeCare (Provo, UT) | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/synergy-homecare-provo-ut/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Springville and Spanish Fork, UT | $16-$18/hr | Dec 24 |
+| SYNERGY HomeCare (Provo, UT) | [CNA (Certified Nurse Assistant)](https://nursingjobs.now/jobs/synergy-homecare-provo-ut/cna-certified-nurse-assistant?utm_source=github&utm_medium=cna-jobs-list) | Provo and Spanish Fork, UT | $15-$18/hr | Dec 27 |
 | Sevita | [Certified Nursing Assistant](https://nursingjobs.now/jobs/sevita/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Riverton, UT |  | Dec 22 |
 | Ovation | [Certified Nursing Assistant CNA - Ovation Sienna Hills / Washington, Utah](https://nursingjobs.now/jobs/ovation/certified-nursing-assistant-cna-ovation-sienna-hills-washington-utah?utm_source=github&utm_medium=cna-jobs-list) | Washington, UT |  | Dec 22 |
 | Ovation | [Medication Tech - Senior Living - Ovation Sienna Hills / Washington, UT](https://nursingjobs.now/jobs/ovation/medication-tech-senior-living-ovation-sienna-hills-washington-ut?utm_source=github&utm_medium=cna-jobs-list) | Washington, UT |  | Dec 22 |
@@ -48,7 +48,6 @@ Every open job by city area, with pay and employers: [Salt Lake City, UT](https:
 | ComForCare | [Certified CNA part time hours 6am-11am and 6pm-11pm availability](https://nursingjobs.now/jobs/comforcare/certified-cna-part-time-hours-6am-11am-and-6pm-11pm-availability?utm_source=github&utm_medium=cna-jobs-list) | North Logan, UT | $16-$17.5/hr | Dec 9 |
 | BrightStar Care of Salt Lake City East | [CNA-Caregiver](https://nursingjobs.now/jobs/brightstar-care-of-salt-lake-city-east/cna-caregiver?utm_source=github&utm_medium=cna-jobs-list) | Salt Lake City, UT | $17-$19/hr | Dec 7 |
 | ComForCare | [In Office Supervisory CNA](https://nursingjobs.now/jobs/comforcare/in-office-supervisory-cna?utm_source=github&utm_medium=cna-jobs-list) | Holladay, UT | $18-$22/hr | Dec 7 |
-| First Choice Home Health & Hospice | [CNA/Care Coordinator](https://nursingjobs.now/jobs/first-choice-home-health-and-hospice/cna-care-coordinator?utm_source=github&utm_medium=cna-jobs-list) | St. George, UT | $18-$23/hr | Dec 7 |
 | Right at Home SLC | [Certified Nursing Assistant (CNA) - Sandy, UT](https://nursingjobs.now/jobs/right-at-home-slc/certified-nursing-assistant-cna-sandy-ut?utm_source=github&utm_medium=cna-jobs-list) | Sandy, UT | $17-$18.25/hr | Dec 5 |
 | MBK Senior Living | [Weekend AM Medication Technician](https://nursingjobs.now/jobs/mbk-senior-living/weekend-am-medication-technician?utm_source=github&utm_medium=cna-jobs-list) | Highland: Highland Glen, UT | $14.50 - $17.00 / hour | Dec 3 |
 | ComForCare | [CNA/caregiver](https://nursingjobs.now/jobs/comforcare/cna-caregiver?utm_source=github&utm_medium=cna-jobs-list) | Holladay, UT | $15-$20/hr | Nov 24 |
@@ -59,20 +58,22 @@ Every open job by city area, with pay and employers: [Salt Lake City, UT](https:
 | Symbii Home Health | [CNA - Certified Nursing Assistant CNA - Certified Nursing Assistant](https://nursingjobs.now/jobs/symbii-home-health/cna-certified-nursing-assistant-cna-certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Murray, UT |  | Sep 1 |
 | Tide Group | [CNA/Caregivers Needed FT/PT](https://nursingjobs.now/jobs/tide-group/cna-caregivers-needed-ft-pt?utm_source=github&utm_medium=cna-jobs-list) | Draper, UT | $16-$18/hr | Aug 14 |
 | Ovation Hospice | [Certified Nursing Assistant- CNA Part-Time-Hospice- PM/Evenings](https://nursingjobs.now/jobs/ovation-hospice/certified-nursing-assistant-cna-part-time-hospice-pm-evenings?utm_source=github&utm_medium=cna-jobs-list) | Bountiful, UT | $18-$24/hr | Jul 23 |
+| Tide Group | [CNA/Caregivers Needed (PRN)](https://nursingjobs.now/jobs/tide-group/cna-caregivers-needed-prn?utm_source=github&utm_medium=cna-jobs-list) | Draper, UT |  | Jun 6 |
 
 ## Patient care technicians
 
 Every open job by city area, with pay and employers: [Salt Lake City, UT](https://nursingjobs.now/occupations/patient-care-technician/in/salt-lake-city-ut?utm_source=github&utm_medium=cna-jobs-list) (8).
 
-**14 open in Utah. Updated Dec 29, 2026.** The 7 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/utah?utm_source=github&utm_medium=cna-jobs-list).
+**14 open in Utah. Updated Dec 30, 2026.** The 8 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/utah?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Cogir Management, USA | [Care Partner](https://nursingjobs.now/jobs/cogir-management-usa/care-partner?utm_source=github&utm_medium=cna-jobs-list) | West Haven, UT |  | Dec 29 |
+| Intermountain Health | [Patient Care Tech (CNA/HUC) - Mom & Baby](https://nursingjobs.now/jobs/intermountain-health/patient-care-tech-cna-huc-mom-baby?utm_source=github&utm_medium=cna-jobs-list) | Layton, UT | $18.40 - $23.92/hour | Dec 29 |
 | Intermountain Health | [Critical Care Technician - Imaging Recovery](https://nursingjobs.now/jobs/intermountain-health/critical-care-technician-imaging-recovery?utm_source=github&utm_medium=cna-jobs-list) | Murray, UT | $18.94 - $24.62/hour | Dec 28 |
 | Intermountain Health | [Patient Care Tech (CNA/HUC) - Same Day Surgery](https://nursingjobs.now/jobs/intermountain-health/patient-care-tech-cna-huc-same-day-surgery?utm_source=github&utm_medium=cna-jobs-list) | Provo, UT | $18.40 - $23.92/hour | Dec 28 |
-| Cogir Management, USA | [Care Partner](https://nursingjobs.now/jobs/cogir-management-usa/care-partner?utm_source=github&utm_medium=cna-jobs-list) | West Haven, UT |  | Dec 26 |
-| Intermountain Health | [Patient Care Tech CNA BMT Oncology](https://nursingjobs.now/jobs/intermountain-health/patient-care-tech-cna-bmt-oncology?utm_source=github&utm_medium=cna-jobs-list) | Salt Lake City, UT | $18.40 - $23.92/hour | Dec 23 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Riverton, UT](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-riverton-ut?utm_source=github&utm_medium=cna-jobs-list) | Riverton, UT |  | Dec 21 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Taylorsville, UT](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-taylorsville-ut?utm_source=github&utm_medium=cna-jobs-list) | Taylorsville, UT |  | Dec 21 |
-| Fresenius Medical Care | [Patient Care Technician - PCT - West Valley City, UT](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-west-valley-city-ut?utm_source=github&utm_medium=cna-jobs-list) | West Valley City, UT |  | Dec 16 |
+| DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Taylorsville, UT |  | Dec 20 |
+| Fresenius Medical Care | [Patient Care Technician - PCT - Magna, UT](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-magna-ut?utm_source=github&utm_medium=cna-jobs-list) | Magna, UT |  | Dec 16 |
 

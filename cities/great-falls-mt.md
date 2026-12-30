@@ -5,9 +5,9 @@ description: "8 open CNA and patient care technician jobs in Great Falls, Montan
 
 # CNA and Patient Care Tech Jobs in Great Falls, MT (2027)
 
-**8 open CNA and patient care technician jobs in Great Falls, MT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 9 certified nursing assistant jobs in the Great Falls, MT area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/great-falls-mt?utm_source=github&utm_medium=cna-jobs-list).
+**8 open CNA and patient care technician jobs in Great Falls, MT, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 9 certified nursing assistant jobs in the Great Falls, MT area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/great-falls-mt?utm_source=github&utm_medium=cna-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Montana](../states/montana.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=MT&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
 

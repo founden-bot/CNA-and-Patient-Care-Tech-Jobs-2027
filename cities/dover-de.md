@@ -5,21 +5,21 @@ description: "12 open CNA and patient care technician jobs in Dover, Delaware, w
 
 # CNA and Patient Care Tech Jobs in Dover, DE (2027)
 
-**12 open CNA and patient care technician jobs in Dover, DE, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 23 certified nursing assistant jobs in the Dover, DE area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/dover-de?utm_source=github&utm_medium=cna-jobs-list).
+**12 open CNA and patient care technician jobs in Dover, DE, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 23 certified nursing assistant jobs in the Dover, DE area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/dover-de?utm_source=github&utm_medium=cna-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Delaware](../states/delaware.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=DE&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Bayhealth | [Nursing Assistant I - Med Surg](https://nursingjobs.now/jobs/bayhealth/nursing-assistant-i-med-surg?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 29 |
 | Bayhealth | [Nursing Assistant I - Day Surgery - Per Diem](https://nursingjobs.now/jobs/bayhealth/nursing-assistant-i-day-surgery-per-diem?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 28 |
 | Bayhealth | [Nursing Assistant I - Recovery Room - Per Diem](https://nursingjobs.now/jobs/bayhealth/nursing-assistant-i-recovery-room-per-diem?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 28 |
 | Addus HomeCare | [Certified Nurse Aide](https://nursingjobs.now/jobs/addus-homecare/certified-nurse-aide?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 24 |
 | BAYADA Home Health Care | [Certified Nursing Assistant (CNA) - Home Care](https://nursingjobs.now/jobs/bayada/certified-nursing-assistant-cna-home-care?utm_source=github&utm_medium=cna-jobs-list) | $17-$20/hr | Dec 21 |
 | Bayhealth | [Patient Care Technician II - Cardiology](https://nursingjobs.now/jobs/bayhealth/patient-care-technician-ii-cardiology?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 21 |
 | BAYADA Home Health Care | [CNA - Certified Nursing Assistant](https://nursingjobs.now/jobs/bayada/cna-certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 17 |
-| Bayhealth | [Nursing Assistant I - Med Surg](https://nursingjobs.now/jobs/bayhealth/nursing-assistant-i-med-surg?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 14 |
 | Harmony Senior Services | [CNA/Resident Assistant- Full Time 11pm-7am](https://nursingjobs.now/jobs/harmony-senior-services/cna-resident-assistant-full-time-11pm-7am?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 10 |
 | Complete Care at Silver Lake | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/complete-care-at-silver-lake/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) |  | Nov 22 |
 | Harmony Senior Services | [Resident Assistant/CNA-Full Time](https://nursingjobs.now/jobs/harmony-senior-services/resident-assistant-cna-full-time?utm_source=github&utm_medium=cna-jobs-list) |  | Nov 19 |

@@ -5,16 +5,16 @@ description: "5 open CNA and patient care technician jobs in Fairbanks, Alaska, 
 
 # CNA and Patient Care Tech Jobs in Fairbanks, AK (2027)
 
-**5 open CNA and patient care technician jobs in Fairbanks, AK, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Alaska, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/alaska?utm_source=github&utm_medium=cna-jobs-list).
+**5 open CNA and patient care technician jobs in Fairbanks, AK, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Alaska, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/alaska?utm_source=github&utm_medium=cna-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Alaska](../states/alaska.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=AK&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Pulse Healthcare Services | [Certified Nursing Assistant, Med/Surg](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-med-surg?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 29 |
 | Pulse Healthcare Services | [Certified Nursing Assistant, Geriatrics](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-geriatrics?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 28 |
 | OneStaff Medical | [Travel Certified Nursing Assistant CNA Skilled Nursing - Fairbanks, AK](https://nursingjobs.now/jobs/onestaff-medical/travel-certified-nursing-assistant-cna-skilled-nursing-fairbanks-ak?utm_source=github&utm_medium=cna-jobs-list) | $1248.32/wk | Dec 27 |
-| Pulse Healthcare Services | [Certified Nursing Assistant, Med/Surg](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-med-surg?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 23 |
 | OneStaff Medical | [Travel Certified Nursing Assistant CNA Medical Surgical - Fairbanks, AK](https://nursingjobs.now/jobs/onestaff-medical/travel-certified-nursing-assistant-cna-medical-surgical-fairbanks-ak?utm_source=github&utm_medium=cna-jobs-list) | $1123.51/wk | Dec 18 |
 | Interior Community Health Center | [Clinical Aide/CNA](https://nursingjobs.now/jobs/interior-community-health-center/clinical-aide-cna?utm_source=github&utm_medium=cna-jobs-list) | $24/hr | Jul 10 |

@@ -1,33 +1,34 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Arkansas (2027)"
-description: "179 open CNA and patient care technician jobs in Arkansas, at LifePoint Health, Saint Bernards Medical Center, Baptist Health (Arkansas) and others, with the pay each posting states. Updated every day."
+description: "182 open CNA and patient care technician jobs in Arkansas, at LifePoint Health, Baptist Health (Arkansas), Saint Bernards Medical Center and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Arkansas (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New CNA and patient care technician jobs in Arkansas by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=AR&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Jonesboro](../cities/jonesboro-ar.md) (9), [Little Rock](../cities/little-rock-ar.md) (9), [Fayetteville](../cities/fayetteville-ar.md) (5), [Fort Smith](../cities/fort-smith-ar.md) (5)
+By city: [Little Rock](../cities/little-rock-ar.md) (12), [Jonesboro](../cities/jonesboro-ar.md) (8), [Fayetteville](../cities/fayetteville-ar.md) (5)
 
 ## Certified nursing assistants
 
-Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/memphis-tn?utm_source=github&utm_medium=cna-jobs-list) (30), [Little Rock, AR](https://nursingjobs.now/occupations/certified-nursing-assistant/in/little-rock-ar?utm_source=github&utm_medium=cna-jobs-list) (14), [Texarkana, TX](https://nursingjobs.now/occupations/certified-nursing-assistant/in/texarkana-tx?utm_source=github&utm_medium=cna-jobs-list) (13), [Fayetteville, AR](https://nursingjobs.now/occupations/certified-nursing-assistant/in/fayetteville-ar?utm_source=github&utm_medium=cna-jobs-list) (10).
+Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/memphis-tn?utm_source=github&utm_medium=cna-jobs-list) (28), [Little Rock, AR](https://nursingjobs.now/occupations/certified-nursing-assistant/in/little-rock-ar?utm_source=github&utm_medium=cna-jobs-list) (15), [Texarkana, TX](https://nursingjobs.now/occupations/certified-nursing-assistant/in/texarkana-tx?utm_source=github&utm_medium=cna-jobs-list) (14), [Fayetteville, AR](https://nursingjobs.now/occupations/certified-nursing-assistant/in/fayetteville-ar?utm_source=github&utm_medium=cna-jobs-list) (10).
 
-**45 open in Arkansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $14.97 and $17.25, with $15.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/arkansas?utm_source=github&utm_medium=cna-jobs-list).
+**46 open in Arkansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $15.00 and $18.00, with $16.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/arkansas?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Brookdale Senior Living | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/brookdale-senior-living/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Little Rock, AR |  | Dec 28 |
-| LifePoint Health | [Certified Nurse Aide CNA](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna?utm_source=github&utm_medium=cna-jobs-list) | Fort Smith, AR |  | Dec 28 |
-| StoneBridge Senior Living | [Certified Nursing Asst- Night Shift](https://nursingjobs.now/jobs/stonebridge-senior-living/certified-nursing-asst-night-shift?utm_source=github&utm_medium=cna-jobs-list) | Pocahontas, AR |  | Dec 28 |
-| StoneBridge Senior Living | [Certified Nursing Asst.- Day Shift](https://nursingjobs.now/jobs/stonebridge-senior-living/certified-nursing-asst-day-shift?utm_source=github&utm_medium=cna-jobs-list) | Pocahontas, AR |  | Dec 28 |
+| Brookdale Senior Living | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/brookdale-senior-living/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Little Rock, AR |  | Dec 29 |
+| StoneBridge Senior Living | [Certified Nursing Asst.- Day Shift](https://nursingjobs.now/jobs/stonebridge-senior-living/certified-nursing-asst-day-shift?utm_source=github&utm_medium=cna-jobs-list) | Pocahontas, AR |  | Dec 29 |
+| LifePoint Health | [Certified Nurse Aide (CNA)](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna?utm_source=github&utm_medium=cna-jobs-list) | Fort Smith, AR |  | Dec 29 |
+| StoneBridge Senior Living | [Certified Nursing Asst- Night Shift](https://nursingjobs.now/jobs/stonebridge-senior-living/certified-nursing-asst-night-shift?utm_source=github&utm_medium=cna-jobs-list) | Pocahontas, AR |  | Dec 29 |
+| LifePoint Health | [Certified Nurse Aide CNA - Rehab](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna-rehab?utm_source=github&utm_medium=cna-jobs-list) | Rogers, AR |  | Dec 29 |
+| UnitedHealth Group | [Hospice CNA](https://nursingjobs.now/jobs/unitedhealth-group/hospice-cna?utm_source=github&utm_medium=cna-jobs-list) | Bryant, AR | $14-$26.35/hr | Dec 29 |
 | StoneBridge Senior Living | [Certified Nursing Asst-Weekend Shifts](https://nursingjobs.now/jobs/stonebridge-senior-living/certified-nursing-asst-weekend-shifts?utm_source=github&utm_medium=cna-jobs-list) | Conway, AR |  | Dec 28 |
 | The Blossoms at Oakdale Rehab & Nursing Center | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/the-blossoms-at-oakdale-rehab-and-nursing-center/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Judsonia, AR | $14-$16/hr | Dec 28 |
-| LifePoint Health | [Certified Nurse Aide (CNA) Rehab](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna-rehab?utm_source=github&utm_medium=cna-jobs-list) | Rogers, AR |  | Dec 25 |
 | The Blossoms at Eureka Springs Rehab & Nursing Center | [Medication Assistant (MA-C)](https://nursingjobs.now/jobs/the-blossoms-at-eureka-springs-rehab-and-nursing-center/medication-assistant-ma-c?utm_source=github&utm_medium=cna-jobs-list) | Eureka Springs, AR | $20.5-$21.5/hr | Dec 20 |
 | The Blossoms at Newport | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/the-blossoms-at-newport/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Newport, AR | $14-$15.75/hr | Dec 20 |
 | The Blossoms at Stamps | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/the-blossoms-at-stamps/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Stamps, AR | $17/hr | Dec 20 |
@@ -60,30 +61,33 @@ Every open job by city area, with pay and employers: [Memphis, TN](https://nursi
 | Phoenix Senior Living | [Resident Care Associate-Must be CNA](https://nursingjobs.now/jobs/phoenix-senior-living/resident-care-associate-must-be-cna?utm_source=github&utm_medium=cna-jobs-list) | Fayetteville, AR |  | Nov 23 |
 | Saint Bernards Medical Center | [CNA - HOSPICE](https://nursingjobs.now/jobs/saint-bernards-medical-center/cna-hospice?utm_source=github&utm_medium=cna-jobs-list) | Jonesboro, AR |  | Nov 13 |
 | Pinnacle Groves | [CNA Care Partner 7pm-7am $18-20.25 (Part Time)](https://nursingjobs.now/jobs/pinnacle-groves/cna-care-partner-7pm-7am-18-20-25-part-time?utm_source=github&utm_medium=cna-jobs-list) | Rogers, AR | $18 - $20.25 per hour | Oct 29 |
-| Saint Bernards Medical Center | [CNA - VILLA](https://nursingjobs.now/jobs/saint-bernards-medical-center/cna-villa?utm_source=github&utm_medium=cna-jobs-list) | Jonesboro, AR |  | Oct 29 |
 
 ## Patient care technicians
 
-Every open job by city area, with pay and employers: [Little Rock, AR](https://nursingjobs.now/occupations/patient-care-technician/in/little-rock-ar?utm_source=github&utm_medium=cna-jobs-list) (38), [Jonesboro, AR](https://nursingjobs.now/occupations/patient-care-technician/in/jonesboro-ar?utm_source=github&utm_medium=cna-jobs-list) (24), [Memphis, TN](https://nursingjobs.now/occupations/patient-care-technician/in/memphis-tn?utm_source=github&utm_medium=cna-jobs-list) (18).
+Every open job by city area, with pay and employers: [Little Rock, AR](https://nursingjobs.now/occupations/patient-care-technician/in/little-rock-ar?utm_source=github&utm_medium=cna-jobs-list) (42), [Jonesboro, AR](https://nursingjobs.now/occupations/patient-care-technician/in/jonesboro-ar?utm_source=github&utm_medium=cna-jobs-list) (23), [Memphis, TN](https://nursingjobs.now/occupations/patient-care-technician/in/memphis-tn?utm_source=github&utm_medium=cna-jobs-list) (19).
 
-**134 open in Arkansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $15.19 and $17.66, with $16.85 in the middle. The 37 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/arkansas?utm_source=github&utm_medium=cna-jobs-list).
+**136 open in Arkansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $15.19 and $17.03, with $16.50 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/arkansas?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Nurse Technician](https://nursingjobs.now/jobs/lifepoint-health/nurse-technician?utm_source=github&utm_medium=cna-jobs-list) | Russellville, AR |  | Dec 28 |
+| LifePoint Health | [Patient Care Technician - Med Surg - PRN](https://nursingjobs.now/jobs/lifepoint-health/patient-care-technician-med-surg-prn?utm_source=github&utm_medium=cna-jobs-list) | Benton, AR |  | Dec 29 |
+| LifePoint Health | [Nurse Technician](https://nursingjobs.now/jobs/lifepoint-health/nurse-technician?utm_source=github&utm_medium=cna-jobs-list) | Russellville, AR |  | Dec 29 |
+| Arkansas Children's | [Patient Care Technician](https://nursingjobs.now/jobs/arkansas-childrens/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Little Rock, AR | $15.00-$18.00 per hour | Dec 29 |
+| Baptist Memorial Health Care | [Assistant-Patient Care PRN II](https://nursingjobs.now/jobs/baptist-memorial-health-care/assistant-patient-care-prn-ii?utm_source=github&utm_medium=cna-jobs-list) | Paragould and Jonesboro, AR |  | Dec 29 |
+| University of Arkansas for Medical Sciences | [Patient Care Technician - Infusion Services](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/patient-care-technician-infusion-services?utm_source=github&utm_medium=cna-jobs-list) | Little Rock, AR |  | Dec 29 |
+| University of Arkansas for Medical Sciences | [Patient Care Technician - Myeloma Clinic](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/patient-care-technician-myeloma-clinic?utm_source=github&utm_medium=cna-jobs-list) | Little Rock, AR |  | Dec 29 |
 | Baptist Health (Arkansas) | [Patient Care Tech I](https://nursingjobs.now/jobs/baptist-health-arkansas/patient-care-tech-i?utm_source=github&utm_medium=cna-jobs-list) | Conway, North Little Rock and 1 more, AR |  | Dec 28 |
-| DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Bentonville, Mountain Home and 6 more, AR |  | Dec 28 |
-| Mercy | [Nurse Technician- Facility Float Pool (PRN)](https://nursingjobs.now/jobs/mercy/nurse-technician-facility-float-pool-prn?utm_source=github&utm_medium=cna-jobs-list) | Fort Smith, AR | $18.00/hr | Dec 28 |
 | Mercy | [Patient Care Associate- Facility Float Pool](https://nursingjobs.now/jobs/mercy/patient-care-associate-facility-float-pool?utm_source=github&utm_medium=cna-jobs-list) | Fort Smith, AR |  | Dec 28 |
 | Mercy | [Patient Care Tech - Surgical ICU (Nights)](https://nursingjobs.now/jobs/mercy/patient-care-tech-surgical-icu-nights?utm_source=github&utm_medium=cna-jobs-list) | Fort Smith, AR |  | Dec 28 |
 | Jefferson Regional | [Patient Care Technician II - 2nw Women's Center - PDN](https://nursingjobs.now/jobs/jefferson-regional/patient-care-technician-ii-2nw-women-s-center-pdn?utm_source=github&utm_medium=cna-jobs-list) | Arkansas |  | Dec 23 |
 | Jefferson Regional | [Patient Care Technician II - 2nw Women's Center - FT - 7P-7A](https://nursingjobs.now/jobs/jefferson-regional/patient-care-technician-ii-2nw-women-s-center-ft-7p-7a?utm_source=github&utm_medium=cna-jobs-list) | Arkansas |  | Dec 23 |
+| Mercy | [Patient Care Technician PCT (NICU) - Mercy Hospital NW Arkansas](https://nursingjobs.now/jobs/mercy/patient-care-technician-pct-nicu-mercy-hospital-nw-arkansas?utm_source=github&utm_medium=cna-jobs-list) | Rogers, AR |  | Dec 23 |
 | LifePoint Health | [Patient Care Technician - Med Surg](https://nursingjobs.now/jobs/lifepoint-health/patient-care-technician-med-surg?utm_source=github&utm_medium=cna-jobs-list) | Benton, AR |  | Dec 22 |
 | Baptist Health (Arkansas) | [Patient Care Associate - Med/Surg-Pulmonary 7B](https://nursingjobs.now/jobs/baptist-health-arkansas/patient-care-associate-med-surg-pulmonary-7b?utm_source=github&utm_medium=cna-jobs-list) | Little Rock, AR |  | Dec 22 |
 | Baptist Memorial Health Care | [Assistant-Patient Care](https://nursingjobs.now/jobs/baptist-memorial-health-care/assistant-patient-care?utm_source=github&utm_medium=cna-jobs-list) | Jonesboro and Paragould, AR |  | Dec 22 |
 | Baptist Memorial Health Care | [Technician-Patient Care](https://nursingjobs.now/jobs/baptist-memorial-health-care/technician-patient-care?utm_source=github&utm_medium=cna-jobs-list) | West Memphis, AR |  | Dec 22 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Little Rock, AR](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-little-rock-ar?utm_source=github&utm_medium=cna-jobs-list) | Little Rock, AR |  | Dec 21 |
-| Baptist Memorial Health Care | [Assistant-Patient Care PRN II](https://nursingjobs.now/jobs/baptist-memorial-health-care/assistant-patient-care-prn-ii?utm_source=github&utm_medium=cna-jobs-list) | Paragould and Jonesboro, AR |  | Dec 21 |
+| DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Camden, Bentonville and 7 more, AR |  | Dec 20 |
 | A Place at Home Hot Springs | [PCA for Kirby](https://nursingjobs.now/jobs/a-place-at-home-hot-springs/pca-for-kirby?utm_source=github&utm_medium=cna-jobs-list) | Hot Springs, AR | $14-$15.5/hr | Dec 18 |
 | Baptist Health (Arkansas) | [Patient Care Tech IHA](https://nursingjobs.now/jobs/baptist-health-arkansas/patient-care-tech-iha?utm_source=github&utm_medium=cna-jobs-list) | Little Rock, AR |  | Dec 18 |
 | Saint Bernards Medical Center | [Patient Care Tech - Emergency](https://nursingjobs.now/jobs/saint-bernards-medical-center/patient-care-tech-emergency?utm_source=github&utm_medium=cna-jobs-list) | Jonesboro, AR |  | Dec 18 |
@@ -92,7 +96,6 @@ Every open job by city area, with pay and employers: [Little Rock, AR](https://n
 | Fast Pace Health | [Clinical Tech. (Medical Assistant)](https://nursingjobs.now/jobs/fast-pace-health/clinical-tech-medical-assistant?utm_source=github&utm_medium=cna-jobs-list) | Jonesboro, Siloam Springs and 1 more, AR |  | Dec 17 |
 | Jefferson Regional | [Patient Care Technician - 3nw Cardiac-FT-Nights](https://nursingjobs.now/jobs/jefferson-regional/patient-care-technician-3nw-cardiac-ft-nights?utm_source=github&utm_medium=cna-jobs-list) | Arkansas |  | Dec 17 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Pine Bluff, AR](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-pine-bluff-ar?utm_source=github&utm_medium=cna-jobs-list) | Pine Bluff, AR |  | Dec 17 |
-| LifePoint Health | [Patient Care Assistant - Med Surg](https://nursingjobs.now/jobs/lifepoint-health/patient-care-assistant-med-surg?utm_source=github&utm_medium=cna-jobs-list) | Russellville, AR |  | Dec 16 |
 | White River Health | [Patient Care Technician](https://nursingjobs.now/jobs/white-river-health/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Batesville, AR |  | Dec 16 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Benton, AR](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-benton-ar?utm_source=github&utm_medium=cna-jobs-list) | Benton, AR |  | Dec 16 |
 | Baxter Health | [Patient Care Tech (PCT) - Float](https://nursingjobs.now/jobs/baxter-health/patient-care-tech-pct-float?utm_source=github&utm_medium=cna-jobs-list) | Mountain Home, AR |  | Dec 16 |
@@ -100,11 +103,11 @@ Every open job by city area, with pay and employers: [Little Rock, AR](https://n
 | CommonSpirit Health | [Patient Care Assistant I](https://nursingjobs.now/jobs/commonspirit-health/patient-care-assistant-i?utm_source=github&utm_medium=cna-jobs-list) | Morrilton, AR | $15-$20.63/hr | Dec 14 |
 | Executive Home Care | [Caregiver-PCA-CNA](https://nursingjobs.now/jobs/executive-home-care/caregiver-pca-cna?utm_source=github&utm_medium=cna-jobs-list) | Conway, AR | $12-$14/hr | Dec 14 |
 | Arkansas Children's | [Patient Care Technician I](https://nursingjobs.now/jobs/arkansas-childrens/patient-care-technician-i?utm_source=github&utm_medium=cna-jobs-list) | Little Rock, AR | $15.00-$18.00 per hour | Dec 9 |
-| Baxter Health | [Patient Care Tech (PCT) - 5 South Surgical / Orthopedics](https://nursingjobs.now/jobs/baxter-health/patient-care-tech-pct-5-south-surgical-orthopedics?utm_source=github&utm_medium=cna-jobs-list) | Mountain Home, AR |  | Dec 9 |
 | Baxter Health | [Patient Care Tech (PCT) - Emergency Department (ED/ER)](https://nursingjobs.now/jobs/baxter-health/patient-care-tech-pct-emergency-department-ed-er?utm_source=github&utm_medium=cna-jobs-list) | Mountain Home, AR |  | Dec 9 |
 | Unity Health | [Patient Care Associate, 3 South post op/peds PRN 6a-6p](https://nursingjobs.now/jobs/unity-health/patient-care-associate-3-south-post-op-peds-prn-6a-6p?utm_source=github&utm_medium=cna-jobs-list) | Arkansas |  | Dec 2 |
 | Unity Health | [Patient Care Associate, 6p-6a, Float Pool, PRN](https://nursingjobs.now/jobs/unity-health/patient-care-associate-6p-6a-float-pool-prn?utm_source=github&utm_medium=cna-jobs-list) | Arkansas |  | Dec 2 |
 | Mississippi County Hospital System | [Patient Care Tech/ Phlebotomist](https://nursingjobs.now/jobs/mississippi-county-hospital-system/patient-care-tech-phlebotomist?utm_source=github&utm_medium=cna-jobs-list) | Blytheville, AR |  | Nov 17 |
 | White River Health | [Patient Care Tech/ Certified Nurse Assistant- Stone County](https://nursingjobs.now/jobs/white-river-health/patient-care-tech-certified-nurse-assistant-stone-county?utm_source=github&utm_medium=cna-jobs-list) | Mountain View, AR |  | Nov 16 |
+| Baxter Health | [Patient Care Tech (PCT) - 2 South Progressive Care Unit (PCU)](https://nursingjobs.now/jobs/baxter-health/patient-care-tech-pct-2-south-progressive-care-unit-pcu?utm_source=github&utm_medium=cna-jobs-list) | Mountain Home, AR |  | Oct 29 |
 | Arkansas Children's | [Patient Care Technician II](https://nursingjobs.now/jobs/arkansas-childrens/patient-care-technician-ii?utm_source=github&utm_medium=cna-jobs-list) | Springdale, AR | $15.30-$19.10 per hour | Sep 28 |
 

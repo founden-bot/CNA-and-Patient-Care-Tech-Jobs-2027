@@ -5,19 +5,19 @@ description: "8 open CNA and patient care technician jobs in Wrangell, Alaska, w
 
 # CNA and Patient Care Tech Jobs in Wrangell, AK (2027)
 
-**8 open CNA and patient care technician jobs in Wrangell, AK, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Alaska, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/alaska?utm_source=github&utm_medium=cna-jobs-list).
+**8 open CNA and patient care technician jobs in Wrangell, AK, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Alaska, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/alaska?utm_source=github&utm_medium=cna-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Alaska](../states/alaska.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=AK&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Pulse Healthcare Services | [Certified Nursing Assistant, Long-Term Care](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-long-term-care?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 28 |
-| Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 25 |
+| AMN Healthcare | [Certified Nursing Assistant](https://nursingjobs.now/jobs/amn-healthcare/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | $1,191-$1,802/wk | Dec 29 |
+| Pulse Healthcare Services | [Certified Nursing Assistant, Long-Term Care](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-long-term-care?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 29 |
 | Prime Time Healthcare | [Travel CNA LTC - Wrangell, AK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-wrangell-ak?utm_source=github&utm_medium=cna-jobs-list) | $1447.2-$1608/wk | Dec 23 |
 | Triage Staffing | [Travel Certified Nursing Assistant CNA - Wrangell, AK](https://nursingjobs.now/jobs/triage-staffing/travel-certified-nursing-assistant-cna-wrangell-ak?utm_source=github&utm_medium=cna-jobs-list) | $1453/wk | Dec 20 |
-| AMN Healthcare | [Certified Nursing Assistant](https://nursingjobs.now/jobs/amn-healthcare/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | $1,191-$1,802/wk | Dec 18 |
 | GHR Healthcare | [Travel CNA Hospital- Wrangell, Alaska - Wrangell, AK](https://nursingjobs.now/jobs/ghr-healthcare/travel-cna-hospital-wrangell-alaska-wrangell-ak?utm_source=github&utm_medium=cna-jobs-list) | $1220-$1310/wk | Dec 18 |
+| Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 18 |
 | SEARHC | [Certified Nursing Assistant - Wrangell, AK](https://nursingjobs.now/jobs/searhc/certified-nursing-assistant-wrangell-ak?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 17 |
 | SEARHC | [Certified Nursing Assistant - WMC - Wrangell, AK](https://nursingjobs.now/jobs/searhc/certified-nursing-assistant-wmc-wrangell-ak?utm_source=github&utm_medium=cna-jobs-list) | $25.00 - $28.45/hour | Dec 3 |

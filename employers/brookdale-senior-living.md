@@ -5,25 +5,26 @@ description: "Open CNA and patient care technician jobs at Brookdale Senior Livi
 
 # Brookdale Senior Living: CNA and patient care technician jobs (2027)
 
-**23 open CNA and patient care technician jobs at Brookdale Senior Living, from its own job site. Updated Dec 29, 2026.** [Brookdale Senior Living on NursingJobs.Now](https://nursingjobs.now/employers/brookdale-senior-living?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**24 open CNA and patient care technician jobs at Brookdale Senior Living, from its own job site. Updated Dec 30, 2026.** [Brookdale Senior Living on NursingJobs.Now](https://nursingjobs.now/employers/brookdale-senior-living?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All CNA and patient care technician jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Medication Technician](https://nursingjobs.now/jobs/brookdale-senior-living/medication-technician?utm_source=github&utm_medium=cna-jobs-list) | Apache Junction, Sun City West and 8 more, AZ |  | Dec 29 |
-| [CNA - 2pm-10pm Shift](https://nursingjobs.now/jobs/brookdale-senior-living/cna-2pm-10pm-shift?utm_source=github&utm_medium=cna-jobs-list) | Everett, WA |  | Dec 28 |
+| [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/brookdale-senior-living/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Homewood, AL |  | Dec 29 |
+| [Medication Technician](https://nursingjobs.now/jobs/brookdale-senior-living/medication-technician?utm_source=github&utm_medium=cna-jobs-list) | Mesa, Apache Junction and 8 more, AZ |  | Dec 29 |
+| [Medication Technician - 2nd shift 2 pm - 10:15 pm](https://nursingjobs.now/jobs/brookdale-senior-living/medication-technician-2nd-shift-2-pm-10-15-pm?utm_source=github&utm_medium=cna-jobs-list) | Lakewood, NY |  | Dec 29 |
+| [Medication Technician Part-time](https://nursingjobs.now/jobs/brookdale-senior-living/medication-technician-part-time?utm_source=github&utm_medium=cna-jobs-list) | Olympia, WA |  | Dec 29 |
 | [CNA - KS Certified](https://nursingjobs.now/jobs/brookdale-senior-living/cna-ks-certified?utm_source=github&utm_medium=cna-jobs-list) | Leawood, Salina and 1 more, KS |  | Dec 28 |
 | [Caregiver or CNA](https://nursingjobs.now/jobs/brookdale-senior-living/caregiver-or-cna?utm_source=github&utm_medium=cna-jobs-list) | Greeneville, TN |  | Dec 28 |
 | [Certified Medication Assistant](https://nursingjobs.now/jobs/brookdale-senior-living/certified-medication-assistant?utm_source=github&utm_medium=cna-jobs-list) | Hartwell, Newnan and 2 more, GA |  | Dec 28 |
-| [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/brookdale-senior-living/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Homewood, AL |  | Dec 28 |
 | [Certified Nursing Assistant CNA -\*12 hour shifts ( 6-6 )](https://nursingjobs.now/jobs/brookdale-senior-living/certified-nursing-assistant-cna-12-hour-shifts-6-6?utm_source=github&utm_medium=cna-jobs-list) | Greenwood Village, CO |  | Dec 28 |
 | [Dementia Care CNA](https://nursingjobs.now/jobs/brookdale-senior-living/dementia-care-cna?utm_source=github&utm_medium=cna-jobs-list) | Statesville, NC |  | Dec 28 |
 | [Care Partner Full time, shift is 2p-10p and every other weekend.](https://nursingjobs.now/jobs/brookdale-senior-living/care-partner-full-time-shift-is-2p-10p-and-every-other-weekend?utm_source=github&utm_medium=cna-jobs-list) | Jacksonville, FL |  | Dec 24 |
 | [Part time Care Partner 6a-2p and every other weekend required.](https://nursingjobs.now/jobs/brookdale-senior-living/part-time-care-partner-6a-2p-and-every-other-weekend-required?utm_source=github&utm_medium=cna-jobs-list) | Jacksonville, FL |  | Dec 24 |
-| [CNA](https://nursingjobs.now/jobs/brookdale-senior-living/cna?utm_source=github&utm_medium=cna-jobs-list) | Carmel and Valparaiso, IN |  | Dec 23 |
+| [CNA](https://nursingjobs.now/jobs/brookdale-senior-living/cna?utm_source=github&utm_medium=cna-jobs-list) | South Kingstown, RI |  | Dec 23 |
 | [Med Tech/ Care Partner](https://nursingjobs.now/jobs/brookdale-senior-living/med-tech-care-partner?utm_source=github&utm_medium=cna-jobs-list) | Ithaca, NY |  | Dec 22 |
 | [Part-Time Care Partner: PM/Overnight Available](https://nursingjobs.now/jobs/brookdale-senior-living/part-time-care-partner-pm-overnight-available?utm_source=github&utm_medium=cna-jobs-list) | Ormond Beach, FL |  | Dec 22 |
 | [Care Partner](https://nursingjobs.now/jobs/brookdale-senior-living/care-partner?utm_source=github&utm_medium=cna-jobs-list) | Huntsville, AL |  | Dec 21 |

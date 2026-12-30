@@ -5,14 +5,15 @@ description: "Open CNA and patient care technician jobs at Adventist Health, wit
 
 # Adventist Health: CNA and patient care technician jobs (2027)
 
-**8 open CNA and patient care technician jobs at Adventist Health, from its own job site. Updated Dec 29, 2026.** [Adventist Health on NursingJobs.Now](https://nursingjobs.now/employers/adventist-health?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**9 open CNA and patient care technician jobs at Adventist Health, from its own job site. Updated Dec 30, 2026.** [Adventist Health on NursingJobs.Now](https://nursingjobs.now/employers/adventist-health?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All CNA and patient care technician jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Certified Nursing Assistant, Night Shift, Part Time](https://nursingjobs.now/jobs/adventist-health/certified-nursing-assistant-night-shift-part-time?utm_source=github&utm_medium=cna-jobs-list) | Willits, CA | $25-$29.56/hr | Dec 30 |
 | [Certified Nursing Assistant, Telemetry, Full-time, Night Shift](https://nursingjobs.now/jobs/adventist-health/certified-nursing-assistant-telemetry-full-time-night-shift?utm_source=github&utm_medium=cna-jobs-list) | Portland, OR | $18.4-$27.58/hr | Dec 28 |
 | [Certified Nursing Assistant, Full Time, Day Shift](https://nursingjobs.now/jobs/adventist-health/certified-nursing-assistant-full-time-day-shift?utm_source=github&utm_medium=cna-jobs-list) | San Luis Obispo, Los Angeles and 1 more, CA | $25-$29.56/hr | Dec 25 |
 | [Certified Nursing Assistant, Full Time, Night Shift](https://nursingjobs.now/jobs/adventist-health/certified-nursing-assistant-full-time-night-shift?utm_source=github&utm_medium=cna-jobs-list) | San Luis Obispo and Montebello, CA | $25-$29.56/hr | Dec 25 |

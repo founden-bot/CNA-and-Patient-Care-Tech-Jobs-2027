@@ -5,17 +5,17 @@ description: "11 open CNA and patient care technician jobs in Warwick, Rhode Isl
 
 # CNA and Patient Care Tech Jobs in Warwick, RI (2027)
 
-**11 open CNA and patient care technician jobs in Warwick, RI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 123 certified nursing assistant jobs in the Providence, RI area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/providence-ri?utm_source=github&utm_medium=cna-jobs-list) and [all 10 patient care technician jobs in the Providence, RI area](https://nursingjobs.now/occupations/patient-care-technician/in/providence-ri?utm_source=github&utm_medium=cna-jobs-list).
+**11 open CNA and patient care technician jobs in Warwick, RI, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 123 certified nursing assistant jobs in the Providence, RI area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/providence-ri?utm_source=github&utm_medium=cna-jobs-list) and [all 10 patient care technician jobs in the Providence, RI area](https://nursingjobs.now/occupations/patient-care-technician/in/providence-ri?utm_source=github&utm_medium=cna-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Rhode Island](../states/rhode-island.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=RI&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | $17.35-$30/hr | Dec 28 |
+| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | $17.35-$30/hr | Dec 29 |
+| Senior Helpers | [Certified Nursing Assistant](https://nursingjobs.now/jobs/senior-helpers/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 29 |
 | Right at Home Warwick | [Certified Nursing Assistant](https://nursingjobs.now/jobs/right-at-home-warwick/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 23 |
-| Senior Helpers | [Certified Nursing Assistant](https://nursingjobs.now/jobs/senior-helpers/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 21 |
 | Assured Quality Homecare - Rhode Island | [Certified Nursing Assistant (CNA) - Weekend Availability (Full-Time & Part-Time)](https://nursingjobs.now/jobs/assured-quality-homecare-rhode-island/certified-nursing-assistant-cna-weekend-availability-full-time-part-time?utm_source=github&utm_medium=cna-jobs-list) | $20-$24/hr | Dec 18 |
 | Assured Quality Homecare - Rhode Island | [Home Care - Certified Nursing Assistant (Part time / Full time)](https://nursingjobs.now/jobs/assured-quality-homecare-rhode-island/home-care-certified-nursing-assistant-part-time-full-time?utm_source=github&utm_medium=cna-jobs-list) | $20-$24/hr | Dec 18 |
 | Care New England | [Certified Nursing Assistant, Acute Care of the Elderly](https://nursingjobs.now/jobs/care-new-england/certified-nursing-assistant-acute-care-of-the-elderly?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 16 |

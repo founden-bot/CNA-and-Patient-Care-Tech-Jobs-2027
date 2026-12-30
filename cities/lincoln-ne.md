@@ -1,19 +1,20 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Lincoln, NE (2027)"
-description: "7 open CNA and patient care technician jobs in Lincoln, Nebraska, with the pay each posting states. Updated every day."
+description: "8 open CNA and patient care technician jobs in Lincoln, Nebraska, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Lincoln, NE (2027)
 
-**7 open CNA and patient care technician jobs in Lincoln, NE, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 27 certified nursing assistant jobs in the Lincoln, NE area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lincoln-ne?utm_source=github&utm_medium=cna-jobs-list).
+**8 open CNA and patient care technician jobs in Lincoln, NE, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 28 certified nursing assistant jobs in the Lincoln, NE area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lincoln-ne?utm_source=github&utm_medium=cna-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Nebraska](../states/nebraska.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=NE&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Malone Healthcare | [No Specialty - CNA](https://nursingjobs.now/jobs/malone-healthcare/no-specialty-cna?utm_source=github&utm_medium=cna-jobs-list) | $641-$1,540/wk | Dec 28 |
+| Cedarhurst | [Overnight Certified Medication Technician (CMT)](https://nursingjobs.now/jobs/cedarhurst/overnight-certified-medication-technician-cmt?utm_source=github&utm_medium=cna-jobs-list) | $20-$24/hr | Dec 29 |
+| Malone Healthcare | [No Specialty - CNA](https://nursingjobs.now/jobs/malone-healthcare/no-specialty-cna?utm_source=github&utm_medium=cna-jobs-list) | $641-$1,540/wk | Dec 29 |
 | Emerald Nursing & Rehab Brookside | [Certified Medication Aide](https://nursingjobs.now/jobs/emerald-nursing-and-rehab-brookside/certified-medication-aide?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 27 |
 | Right at Home Lincoln | [cna](https://nursingjobs.now/jobs/right-at-home-lincoln/cna?utm_source=github&utm_medium=cna-jobs-list) | $17-$28/hr | Dec 27 |
 | Aviva Senior Living | [Overnight Medication Assistant - Lincoln, NE](https://nursingjobs.now/jobs/aviva-senior-living/overnight-medication-assistant-lincoln-ne?utm_source=github&utm_medium=cna-jobs-list) | $19-$21/hr | Dec 24 |

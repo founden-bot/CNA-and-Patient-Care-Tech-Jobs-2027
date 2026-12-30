@@ -5,17 +5,16 @@ description: "Open CNA and patient care technician jobs at Atlantic Health, with
 
 # Atlantic Health: CNA and patient care technician jobs (2027)
 
-**6 open CNA and patient care technician jobs at Atlantic Health, from its own job site. Updated Dec 29, 2026.** [Atlantic Health on NursingJobs.Now](https://nursingjobs.now/employers/atlantic-health?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**5 open CNA and patient care technician jobs at Atlantic Health, from its own job site. Updated Dec 30, 2026.** [Atlantic Health on NursingJobs.Now](https://nursingjobs.now/employers/atlantic-health?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All CNA and patient care technician jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Nursing Assistant Full-Time, Nights, 7p-7a, Med-Surg, Deskovick 2, Atlantic Health Morristown Medical Center](https://nursingjobs.now/jobs/atlantic-health/nursing-assistant-full-time-nights-7p-7a-med-surg-deskovick-2-atlantic-health-morristown?utm_source=github&utm_medium=cna-jobs-list) | Morristown, NJ | $18.5-$28.88/hr | Dec 28 |
-| [Nursing Assistant, Full- Time, Days 7a-7p, Med- Surg Kahn 4, Atlantic Health Morristown Medical Center](https://nursingjobs.now/jobs/atlantic-health/nursing-assistant-full-time-days-7a-7p-med-surg-kahn-4-atlantic-health-morristown-medical?utm_source=github&utm_medium=cna-jobs-list) | Morristown, NJ | $18.5-$28.88/hr | Dec 23 |
-| [Patient Care Technician I, Full Time, Days (8a-4p), AMG Gastroenterology- Morristown & Rockaway, NJ](https://nursingjobs.now/jobs/atlantic-health/patient-care-technician-i-full-time-days-8a-4p-amg-gastroenterology-morristown-rockaway-nj?utm_source=github&utm_medium=cna-jobs-list) | Morristown, NJ | $18.5-$28.88/hr | Dec 22 |
-| [Nursing Assistant, full-time evenings 3p-11p, Davino 1-Orthopedics, Atlantic Health Morristown Medical Center](https://nursingjobs.now/jobs/atlantic-health/nursing-assistant-full-time-evenings-3p-11p-davino-1-orthopedics-atlantic-health?utm_source=github&utm_medium=cna-jobs-list) | Morristown, NJ | $18.5-$28.88/hr | Dec 21 |
+| [Nursing Assistant - Per Diem, Varied 12 Hour Shifts, Gagnon 5 Non Invasive Cardiac, Atlantic Health Morristown Medical Center](https://nursingjobs.now/jobs/atlantic-health/nursing-assistant-per-diem-varied-12-hour-shifts-gagnon-5-non-invasive-cardiac-atlantic?utm_source=github&utm_medium=cna-jobs-list) | Morristown, NJ | $21.58/hr | Dec 29 |
+| [Nursing Assistant, Full Time Days, Progressive Care Unit (PCU), Atlantic Health Hackettstown Medical Center](https://nursingjobs.now/jobs/atlantic-health/nursing-assistant-full-time-days-progressive-care-unit-pcu-atlantic-health-hackettstown?utm_source=github&utm_medium=cna-jobs-list) | Hackettstown, NJ | $18.5-$28.88/hr | Dec 29 |
+| [Nursing Assistant, Full Time Nights 7p-7a, Medical Surgical 3North, Atlantic Health Hackettstown Medical Center](https://nursingjobs.now/jobs/atlantic-health/nursing-assistant-full-time-nights-7p-7a-medical-surgical-3north-atlantic-health?utm_source=github&utm_medium=cna-jobs-list) | Hackettstown, NJ | $18.5-$28.88/hr | Dec 29 |
+| [Patient Care Technician, Per Diem Varied Shift, Emergency Department, Hackettstown Medical Center](https://nursingjobs.now/jobs/atlantic-health/patient-care-technician-per-diem-varied-shift-emergency-department-hackettstown-medical?utm_source=github&utm_medium=cna-jobs-list) | Hackettstown, NJ | $22.07/hr | Dec 29 |
 | [Patient Care Technician I, Cardiac Cath Lab, Full Time Days, 7a - 7p, Atlantic Health, Chilton Medical Center](https://nursingjobs.now/jobs/atlantic-health/patient-care-technician-i-cardiac-cath-lab-full-time-days-7a-7p-atlantic-health-chilton?utm_source=github&utm_medium=cna-jobs-list) | Pompton Plains, NJ | $18.5-$28.88/hr | Dec 16 |
-| [Patient Care Technician I](https://nursingjobs.now/jobs/atlantic-health/patient-care-technician-i?utm_source=github&utm_medium=cna-jobs-list) | Morristown, NJ | $22.07/hr | Dec 11 |

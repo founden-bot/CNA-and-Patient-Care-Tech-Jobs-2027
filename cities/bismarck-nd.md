@@ -5,15 +5,15 @@ description: "8 open CNA and patient care technician jobs in Bismarck, North Dak
 
 # CNA and Patient Care Tech Jobs in Bismarck, ND (2027)
 
-**8 open CNA and patient care technician jobs in Bismarck, ND, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 57 certified nursing assistant jobs in the Bismarck, ND area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/bismarck-nd?utm_source=github&utm_medium=cna-jobs-list).
+**8 open CNA and patient care technician jobs in Bismarck, ND, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 56 certified nursing assistant jobs in the Bismarck, ND area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/bismarck-nd?utm_source=github&utm_medium=cna-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in North Dakota](../states/north-dakota.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=ND&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Sanford Health | [CNA - Certified Nursing Assistant - Local Traveler](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-local-traveler?utm_source=github&utm_medium=cna-jobs-list) | $17-$25.50/hr | Dec 28 |
+| Sanford Health | [CNA - Certified Nursing Assistant - PRN - St. Vincent's](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn-st-vincent-s?utm_source=github&utm_medium=cna-jobs-list) | $19.50 - $25.50/hour | Dec 29 |
 | Touchmark | [Overnight CMA, CNA and Caregivers](https://nursingjobs.now/jobs/touchmark/overnight-cma-cna-and-caregivers?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 21 |
 | Cassia | [Certified Nursing Assistant CNA PT 5000 Bonus](https://nursingjobs.now/jobs/cassia/certified-nursing-assistant-cna-pt-5000-bonus?utm_source=github&utm_medium=cna-jobs-list) | $22.33/hr | Dec 18 |
 | Cassia | [Paid Nursing Assistant Training](https://nursingjobs.now/jobs/cassia/paid-nursing-assistant-training?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 10 |

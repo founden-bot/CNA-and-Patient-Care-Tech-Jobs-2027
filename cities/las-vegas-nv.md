@@ -1,19 +1,21 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Las Vegas, NV (2027)"
-description: "19 open CNA and patient care technician jobs in Las Vegas, Nevada, with the pay each posting states. Updated every day."
+description: "22 open CNA and patient care technician jobs in Las Vegas, Nevada, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Las Vegas, NV (2027)
 
-**19 open CNA and patient care technician jobs in Las Vegas, NV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 72 CNA and patient care technician jobs in the Las Vegas, NV area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/las-vegas-nv?utm_source=github&utm_medium=cna-jobs-list).
+**22 open CNA and patient care technician jobs in Las Vegas, NV, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 71 certified nursing assistant jobs in the Las Vegas, NV area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/las-vegas-nv?utm_source=github&utm_medium=cna-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Nevada](../states/nevada.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=NV&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| PACS Group | [CNA](https://nursingjobs.now/jobs/pacs-group/cna?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 28 |
+| Fresenius Medical Care | [Patient Care Technician - PCT - Las Vegas, NV](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-las-vegas-nv?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 29 |
+| PACS Group | [CNA](https://nursingjobs.now/jobs/pacs-group/cna?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 29 |
+| PACS Group | [CNA PRN](https://nursingjobs.now/jobs/pacs-group/cna-prn?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 29 |
 | ScionHealth | [Certified Nursing Assistant CNA Full Time Days](https://nursingjobs.now/jobs/scionhealth/certified-nursing-assistant-cna-full-time-days?utm_source=github&utm_medium=cna-jobs-list) | $16.88-$27.43/hr | Dec 28 |
 | ScionHealth | [Certified Nursing Assistant CNA Per Diem Days](https://nursingjobs.now/jobs/scionhealth/certified-nursing-assistant-cna-per-diem-days?utm_source=github&utm_medium=cna-jobs-list) | $16.88-$30.17/hr | Dec 28 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Acute Care $22.82 per hour - Las Vegas, NV](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-acute-care-22-82-per-hour-las-vegas-nv?utm_source=github&utm_medium=cna-jobs-list) | $22.82/hr | Dec 25 |
@@ -22,7 +24,6 @@ description: "19 open CNA and patient care technician jobs in Las Vegas, Nevada,
 | Life Care Centers of America | [Certified Nursing Assistant (CNA) CNA](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna-cna?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 24 |
 | PACS Group | [CNA - Part Time](https://nursingjobs.now/jobs/pacs-group/cna-part-time?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 24 |
 | Chapters Health System | [Per Diem CNA - Inpatient Unit- Nights Nathan Adelson Hospice](https://nursingjobs.now/jobs/chapters-health-system/per-diem-cna-inpatient-unit-nights-nathan-adelson-hospice?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 22 |
-| PACS Group | [CNA Full Time](https://nursingjobs.now/jobs/pacs-group/cna-full-time?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 22 |
 | Sevita | [Certified Nursing Assistant](https://nursingjobs.now/jobs/sevita/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 22 |
 | Chapters Health System | [Per Diem Certified Nursing Assistant - Home Care](https://nursingjobs.now/jobs/chapters-health-system/per-diem-certified-nursing-assistant-home-care?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 18 |
 | Marquis Companies | [CNA](https://nursingjobs.now/jobs/marquis-companies/cna?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 16 |
@@ -32,3 +33,5 @@ description: "19 open CNA and patient care technician jobs in Las Vegas, Nevada,
 | Universal Health Services | [Unit Clerk Certified Nurse Assistant (Full Time Nights) IMC](https://nursingjobs.now/jobs/universal-health-services/unit-clerk-certified-nurse-assistant-full-time-nights-imc?utm_source=github&utm_medium=cna-jobs-list) | $18-$23.31/hr | Dec 15 |
 | Universal Health Services | [Unit Clerk/Certified Nursing Assistant- SICU (Per Diem)](https://nursingjobs.now/jobs/universal-health-services/unit-clerk-certified-nursing-assistant-sicu-per-diem?utm_source=github&utm_medium=cna-jobs-list) | $18-$23.31/hr | Dec 15 |
 | BAYADA Home Health Care | [Caregiver / CNA / PCA /HHA – In-Home Senior Care](https://nursingjobs.now/jobs/bayada/caregiver-cna-pca-hha-in-home-senior-care?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 2 |
+| ScionHealth | [Certified Nursing Assistant - Full Time Nights](https://nursingjobs.now/jobs/scionhealth/certified-nursing-assistant-full-time-nights?utm_source=github&utm_medium=cna-jobs-list) | $16.88-$23/hr | Nov 24 |
+| DaVita | [Patient Care Technician - Float Pool](https://nursingjobs.now/jobs/davita/patient-care-technician-float-pool?utm_source=github&utm_medium=cna-jobs-list) |  | Nov 18 |

@@ -5,9 +5,9 @@ description: "Open CNA and patient care technician jobs at Masonicare, with the 
 
 # Masonicare: CNA and patient care technician jobs (2027)
 
-**9 open CNA and patient care technician jobs at Masonicare, from its own job site. Updated Dec 29, 2026.** [Masonicare on NursingJobs.Now](https://nursingjobs.now/employers/masonicare?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**10 open CNA and patient care technician jobs at Masonicare, from its own job site. Updated Dec 30, 2026.** [Masonicare on NursingJobs.Now](https://nursingjobs.now/employers/masonicare?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All CNA and patient care technician jobs](../README.md)
 
@@ -22,3 +22,4 @@ description: "Open CNA and patient care technician jobs at Masonicare, with the 
 | [Lead CNA Certified Nursing Assistant (DAY SHIFT)](https://nursingjobs.now/jobs/masonicare/lead-cna-certified-nursing-assistant-day-shift?utm_source=github&utm_medium=cna-jobs-list) | Wallingford, CT |  | Dec 23 |
 | [Behavioral Health CNA (DAY SHIFT)](https://nursingjobs.now/jobs/masonicare/behavioral-health-cna-day-shift?utm_source=github&utm_medium=cna-jobs-list) | Wallingford, CT | $19-$25/hr | Dec 16 |
 | [Behavioral Health CNA (NIGHT SHIFT)](https://nursingjobs.now/jobs/masonicare/behavioral-health-cna-night-shift?utm_source=github&utm_medium=cna-jobs-list) | Wallingford, CT | $19-$25/hr | Dec 14 |
+| [CNA Home Health Aide (DAY SHIFT)](https://nursingjobs.now/jobs/masonicare/cna-home-health-aide-day-shift?utm_source=github&utm_medium=cna-jobs-list) | Wallingford, Groton and 1 more, CT |  | Dec 29 |

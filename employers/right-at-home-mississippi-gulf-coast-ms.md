@@ -5,9 +5,9 @@ description: "Open CNA and patient care technician jobs at Right at Home Mississ
 
 # Right at Home Mississippi Gulf Coast, MS: CNA and patient care technician jobs (2027)
 
-**5 open CNA and patient care technician jobs at Right at Home Mississippi Gulf Coast, MS, from its own job site. Updated Dec 29, 2026.** [Right at Home Mississippi Gulf Coast, MS on NursingJobs.Now](https://nursingjobs.now/employers/right-at-home-mississippi-gulf-coast-ms?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**5 open CNA and patient care technician jobs at Right at Home Mississippi Gulf Coast, MS, from its own job site. Updated Dec 30, 2026.** [Right at Home Mississippi Gulf Coast, MS on NursingJobs.Now](https://nursingjobs.now/employers/right-at-home-mississippi-gulf-coast-ms?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All CNA and patient care technician jobs](../README.md)
 
