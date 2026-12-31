@@ -5,14 +5,15 @@ description: "Open CNA and patient care technician jobs at ClearSky Health, with
 
 # ClearSky Health: CNA and patient care technician jobs (2027)
 
-**8 open CNA and patient care technician jobs at ClearSky Health, from its own job site. Updated Dec 30, 2026.** [ClearSky Health on NursingJobs.Now](https://nursingjobs.now/employers/clearsky-health?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**9 open CNA and patient care technician jobs at ClearSky Health, from its own job site. Updated Dec 31, 2026.** [ClearSky Health on NursingJobs.Now](https://nursingjobs.now/employers/clearsky-health?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All CNA and patient care technician jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [PCT/CNA Days - (Full -Time)](https://nursingjobs.now/jobs/clearsky-health/pct-cna-days-full-time?utm_source=github&utm_medium=cna-jobs-list) | Kenosha, WI | $20.50 - $23.86/hour | Dec 30 |
 | [PCT/CNA (Days)](https://nursingjobs.now/jobs/clearsky-health/pct-cna-days?utm_source=github&utm_medium=cna-jobs-list) | Lancaster, OH |  | Dec 29 |
 | [PCT/CNA - Full Time - Night Shift](https://nursingjobs.now/jobs/clearsky-health/pct-cna-full-time-night-shift?utm_source=github&utm_medium=cna-jobs-list) | Elwood, KS |  | Dec 23 |
 | [PCT PRN nights](https://nursingjobs.now/jobs/clearsky-health/pct-prn-nights?utm_source=github&utm_medium=cna-jobs-list) | Elwood, KS |  | Dec 4 |

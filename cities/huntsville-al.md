@@ -5,9 +5,9 @@ description: "5 open CNA and patient care technician jobs in Huntsville, Alabama
 
 # CNA and Patient Care Tech Jobs in Huntsville, AL (2027)
 
-**5 open CNA and patient care technician jobs in Huntsville, AL, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 8 certified nursing assistant jobs in the Huntsville, AL area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/huntsville-al?utm_source=github&utm_medium=cna-jobs-list) and [all 6 patient care technician jobs in the Huntsville, AL area](https://nursingjobs.now/occupations/patient-care-technician/in/huntsville-al?utm_source=github&utm_medium=cna-jobs-list).
+**5 open CNA and patient care technician jobs in Huntsville, AL, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 8 certified nursing assistant jobs in the Huntsville, AL area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/huntsville-al?utm_source=github&utm_medium=cna-jobs-list) and [all 6 patient care technician jobs in the Huntsville, AL area](https://nursingjobs.now/occupations/patient-care-technician/in/huntsville-al?utm_source=github&utm_medium=cna-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Alabama](../states/alabama.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=AL&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
 

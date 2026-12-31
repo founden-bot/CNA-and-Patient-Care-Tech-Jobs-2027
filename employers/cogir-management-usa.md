@@ -5,17 +5,17 @@ description: "Open CNA and patient care technician jobs at Cogir Management, USA
 
 # Cogir Management, USA: CNA and patient care technician jobs (2027)
 
-**17 open CNA and patient care technician jobs at Cogir Management, USA, from its own job site. Updated Dec 30, 2026.** [Cogir Management, USA on NursingJobs.Now](https://nursingjobs.now/employers/cogir-management-usa?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**17 open CNA and patient care technician jobs at Cogir Management, USA, from its own job site. Updated Dec 31, 2026.** [Cogir Management, USA on NursingJobs.Now](https://nursingjobs.now/employers/cogir-management-usa?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All CNA and patient care technician jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Caregiver - CNA / HCA - NOC Shift](https://nursingjobs.now/jobs/cogir-management-usa/caregiver-cna-hca-noc-shift?utm_source=github&utm_medium=cna-jobs-list) | Wenatchee, WA | $19-$21/hr | Dec 31 |
+| [Medication Technician - CNA / HCA](https://nursingjobs.now/jobs/cogir-management-usa/medication-technician-cna-hca?utm_source=github&utm_medium=cna-jobs-list) | Vancouver, Mill Creek and 5 more, WA |  | Dec 31 |
 | [Care Partner](https://nursingjobs.now/jobs/cogir-management-usa/care-partner?utm_source=github&utm_medium=cna-jobs-list) | Mesa, Tucson and 1 more, AZ |  | Dec 29 |
-| [Caregiver - CNA / HCA - Full-Time / Day shift - Sunday thru Thursday](https://nursingjobs.now/jobs/cogir-management-usa/caregiver-cna-hca-full-time-day-shift-sunday-thru-thursday?utm_source=github&utm_medium=cna-jobs-list) | Battle Ground, WA | $18-$20/hr | Dec 29 |
-| [Caregiver - CNA / HCA - Full-Time / Day shift - Tuessday thru Saturday](https://nursingjobs.now/jobs/cogir-management-usa/caregiver-cna-hca-full-time-day-shift-tuessday-thru-saturday?utm_source=github&utm_medium=cna-jobs-list) | Battle Ground, WA | $18-$20/hr | Dec 29 |
 | [Caregiver - CNA / HCA - Full-Time / Swing Shift - Tuesday thru Saturday](https://nursingjobs.now/jobs/cogir-management-usa/caregiver-cna-hca-full-time-swing-shift-tuesday-thru-saturday?utm_source=github&utm_medium=cna-jobs-list) | Battle Ground, WA | $18-$20/hr | Dec 29 |
 | [Medication Technician](https://nursingjobs.now/jobs/cogir-management-usa/medication-technician?utm_source=github&utm_medium=cna-jobs-list) | Fountain Hills, Scottsdale and 2 more, AZ |  | Dec 29 |
 | [Care Partner Assisted Living 6:00-2:00pm & 2:00 pm-10:00 pm](https://nursingjobs.now/jobs/cogir-management-usa/care-partner-assisted-living-6-00-2-00pm-2-00-pm-10-00-pm?utm_source=github&utm_medium=cna-jobs-list) | Broomfield, CO | $19.5-$23/hr | Dec 25 |

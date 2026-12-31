@@ -5,14 +5,15 @@ description: "Open CNA and patient care technician jobs at FMOL Health, with the
 
 # FMOL Health: CNA and patient care technician jobs (2027)
 
-**9 open CNA and patient care technician jobs at FMOL Health, from its own job site. Updated Dec 30, 2026.** [FMOL Health on NursingJobs.Now](https://nursingjobs.now/employers/fmol-health?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**10 open CNA and patient care technician jobs at FMOL Health, from its own job site. Updated Dec 31, 2026.** [FMOL Health on NursingJobs.Now](https://nursingjobs.now/employers/fmol-health?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All CNA and patient care technician jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Nurse Technician - Our Lady of the Angels](https://nursingjobs.now/jobs/fmol-health/nurse-technician-our-lady-of-the-angels?utm_source=github&utm_medium=cna-jobs-list) | Bogalusa, LA |  | Dec 30 |
 | [Certified Nursing Assistant - Cardiac 2 (Days 7A - 7P)](https://nursingjobs.now/jobs/fmol-health/certified-nursing-assistant-cardiac-2-days-7a-7p?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 29 |
 | [Certified Nursing Assistant - Med Surg 1 (Nights 7P - 7A)](https://nursingjobs.now/jobs/fmol-health/certified-nursing-assistant-med-surg-1-nights-7p-7a?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 29 |
 | [Certified Nursing Assistant - NEUROLOGY (DAYS 7A - 7P)](https://nursingjobs.now/jobs/fmol-health/certified-nursing-assistant-neurology-days-7a-7p?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 29 |

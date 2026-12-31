@@ -1,18 +1,19 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Dover, DE (2027)"
-description: "12 open CNA and patient care technician jobs in Dover, Delaware, with the pay each posting states. Updated every day."
+description: "13 open CNA and patient care technician jobs in Dover, Delaware, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Dover, DE (2027)
 
-**12 open CNA and patient care technician jobs in Dover, DE, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 23 certified nursing assistant jobs in the Dover, DE area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/dover-de?utm_source=github&utm_medium=cna-jobs-list).
+**13 open CNA and patient care technician jobs in Dover, DE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 23 certified nursing assistant jobs in the Dover, DE area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/dover-de?utm_source=github&utm_medium=cna-jobs-list) and [all 5 patient care technician jobs in the Dover, DE area](https://nursingjobs.now/occupations/patient-care-technician/in/dover-de?utm_source=github&utm_medium=cna-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Delaware](../states/delaware.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=DE&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Fresenius Medical Care | [Patient Care Assistant - Dover, DE](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-assistant-dover-de?utm_source=github&utm_medium=cna-jobs-list) | $15.00 - $24.00/hour | Dec 31 |
 | Bayhealth | [Nursing Assistant I - Med Surg](https://nursingjobs.now/jobs/bayhealth/nursing-assistant-i-med-surg?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 29 |
 | Bayhealth | [Nursing Assistant I - Day Surgery - Per Diem](https://nursingjobs.now/jobs/bayhealth/nursing-assistant-i-day-surgery-per-diem?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 28 |
 | Bayhealth | [Nursing Assistant I - Recovery Room - Per Diem](https://nursingjobs.now/jobs/bayhealth/nursing-assistant-i-recovery-room-per-diem?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 28 |

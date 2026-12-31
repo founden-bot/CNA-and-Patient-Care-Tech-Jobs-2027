@@ -5,9 +5,9 @@ description: "5 open CNA and patient care technician jobs in Kearney, Nebraska, 
 
 # CNA and Patient Care Tech Jobs in Kearney, NE (2027)
 
-**5 open CNA and patient care technician jobs in Kearney, NE, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Nebraska, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/nebraska?utm_source=github&utm_medium=cna-jobs-list).
+**5 open CNA and patient care technician jobs in Kearney, NE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Nebraska, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/nebraska?utm_source=github&utm_medium=cna-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Nebraska](../states/nebraska.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=NE&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
 

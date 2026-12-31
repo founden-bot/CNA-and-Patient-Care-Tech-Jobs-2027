@@ -1,18 +1,19 @@
 ---
 title: "CNA and Patient Care Tech Jobs in San Diego, CA (2027)"
-description: "5 open CNA and patient care technician jobs in San Diego, California, with the pay each posting states. Updated every day."
+description: "6 open CNA and patient care technician jobs in San Diego, California, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in San Diego, CA (2027)
 
-**5 open CNA and patient care technician jobs in San Diego, CA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 102 certified nursing assistant jobs in the San Diego, CA area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/san-diego-ca?utm_source=github&utm_medium=cna-jobs-list) and [all 34 patient care technician jobs in the San Diego, CA area](https://nursingjobs.now/occupations/patient-care-technician/in/san-diego-ca?utm_source=github&utm_medium=cna-jobs-list).
+**6 open CNA and patient care technician jobs in San Diego, CA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 101 certified nursing assistant jobs in the San Diego, CA area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/san-diego-ca?utm_source=github&utm_medium=cna-jobs-list) and [all 35 patient care technician jobs in the San Diego, CA area](https://nursingjobs.now/occupations/patient-care-technician/in/san-diego-ca?utm_source=github&utm_medium=cna-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in California](../states/california.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=CA&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Prime Time Healthcare | [Travel CNA LTC - San Diego, CA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-san-diego-ca?utm_source=github&utm_medium=cna-jobs-list) | $1139-$1273/wk | Dec 31 |
 | Scripps Health | [PCA/ Nurse Assistant - Float Pool - Torrey Pines/La Jolla - Part-Time (Nights)](https://nursingjobs.now/jobs/scripps-health/pca-nurse-assistant-float-pool-torrey-pines-la-jolla-part-time-nights?utm_source=github&utm_medium=cna-jobs-list) | $25.99-$31.51/hr | Dec 29 |
 | Scripps Health | [PCA/ Nurse Assistant - Green Hospital - Telemetry/Stepdown - Days](https://nursingjobs.now/jobs/scripps-health/pca-nurse-assistant-green-hospital-telemetry-stepdown-days?utm_source=github&utm_medium=cna-jobs-list) | $25.99-$31.51/hr | Dec 29 |
 | Scripps Health | [PCA/ Nurse Assistant - Maternal Child Health - La Jolla - Part-Time](https://nursingjobs.now/jobs/scripps-health/pca-nurse-assistant-maternal-child-health-la-jolla-part-time?utm_source=github&utm_medium=cna-jobs-list) | $25.99-$31.51/hr | Dec 29 |

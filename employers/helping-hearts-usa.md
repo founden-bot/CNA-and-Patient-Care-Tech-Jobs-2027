@@ -5,9 +5,9 @@ description: "Open CNA and patient care technician jobs at Helping Hearts USA, w
 
 # Helping Hearts USA: CNA and patient care technician jobs (2027)
 
-**7 open CNA and patient care technician jobs at Helping Hearts USA, from its own job site. Updated Dec 30, 2026.** [Helping Hearts USA on NursingJobs.Now](https://nursingjobs.now/employers/helping-hearts-usa?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**7 open CNA and patient care technician jobs at Helping Hearts USA, from its own job site. Updated Dec 31, 2026.** [Helping Hearts USA on NursingJobs.Now](https://nursingjobs.now/employers/helping-hearts-usa?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All CNA and patient care technician jobs](../README.md)
 

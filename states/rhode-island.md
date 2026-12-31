@@ -1,33 +1,34 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Rhode Island (2027)"
-description: "96 open CNA and patient care technician jobs in Rhode Island, at Brown University Health, Fresenius Medical Care, Benchmark Senior Living and others, with the pay each posting states. Updated every day."
+description: "97 open CNA and patient care technician jobs in Rhode Island, at Brown University Health, GreenTree Healthcare Management, Care New England and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Rhode Island (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New CNA and patient care technician jobs in Rhode Island by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=RI&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Providence](../cities/providence-ri.md) (11), [Warwick](../cities/warwick-ri.md) (11)
+By city: [Providence](../cities/providence-ri.md) (12), [Warwick](../cities/warwick-ri.md) (11), [Westerly](../cities/westerly-ri.md) (6)
 
 ## Certified nursing assistants
 
 Every open job by city area, with pay and employers: [Providence, RI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/providence-ri?utm_source=github&utm_medium=cna-jobs-list) (123).
 
-**88 open in Rhode Island. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.79 and $24.44, with $22.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/rhode-island?utm_source=github&utm_medium=cna-jobs-list).
+**88 open in Rhode Island. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.75 and $24.50, with $22.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/rhode-island?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Brookdale Senior Living | [Medication Technician](https://nursingjobs.now/jobs/brookdale-senior-living/medication-technician?utm_source=github&utm_medium=cna-jobs-list) | Coventry, RI |  | Dec 29 |
-| Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Johnston and East Providence, RI |  | Dec 29 |
-| Brookdale Senior Living | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/brookdale-senior-living/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Coventry, RI |  | Dec 29 |
-| LifePoint Health | [Certified Nurse Aide (CNA)](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna?utm_source=github&utm_medium=cna-jobs-list) | North Smithfield, RI |  | Dec 29 |
+| Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Johnston and East Providence, RI |  | Dec 31 |
+| Brookdale Senior Living | [Medication Technician](https://nursingjobs.now/jobs/brookdale-senior-living/medication-technician?utm_source=github&utm_medium=cna-jobs-list) | Coventry, RI |  | Dec 30 |
+| LifePoint Health | [Certified Nurse Aide CNA](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna?utm_source=github&utm_medium=cna-jobs-list) | North Smithfield, RI |  | Dec 30 |
+| Brookdale Senior Living | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/brookdale-senior-living/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Coventry, RI |  | Dec 30 |
+| Griswold Home Care for Kent and Washington Counties | [- Certified Nursing Assistant / CNA](https://nursingjobs.now/jobs/griswold-home-care-for-kent-and-washington-counties/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Westerly, West Warwick and 3 more, RI | $23-$26/hr | Dec 30 |
+| Griswold Home Care | [- Certified Nursing Assistant / CNA](https://nursingjobs.now/jobs/griswold-home-care/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Westerly, West Warwick and 3 more, RI |  | Dec 30 |
+| Benchmark Senior Living | [Full Time 3rd Shift CNA](https://nursingjobs.now/jobs/benchmark-senior-living/full-time-3rd-shift-cna?utm_source=github&utm_medium=cna-jobs-list) | Westerly, RI |  | Dec 30 |
 | Senior Helpers | [CNA](https://nursingjobs.now/jobs/senior-helpers/cna?utm_source=github&utm_medium=cna-jobs-list) | Pawtucket, RI |  | Dec 29 |
-| Griswold Home Care for Kent and Washington Counties | [- Certified Nursing Assistant / CNA](https://nursingjobs.now/jobs/griswold-home-care-for-kent-and-washington-counties/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | West Warwick, Richmond and Narragansett and 2 more, RI | $23-$26/hr | Dec 29 |
-| Griswold Home Care | [- Certified Nursing Assistant / CNA](https://nursingjobs.now/jobs/griswold-home-care/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | West Warwick, Richmond and Narragansett and 2 more, RI |  | Dec 29 |
 | Senior Helpers | [Certified Nursing Assistant](https://nursingjobs.now/jobs/senior-helpers/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Warwick, RI |  | Dec 29 |
 | Brown University Health | [Nursing Assistant - Newport, RI](https://nursingjobs.now/jobs/brown-university-health/nursing-assistant-newport-ri?utm_source=github&utm_medium=cna-jobs-list) | Newport, RI |  | Dec 29 |
 | Brown University Health | [Nursing Assistant - Providence, RI](https://nursingjobs.now/jobs/brown-university-health/nursing-assistant-providence-ri?utm_source=github&utm_medium=cna-jobs-list) | Providence, RI |  | Dec 29 |
@@ -35,7 +36,6 @@ Every open job by city area, with pay and employers: [Providence, RI](https://nu
 | Benchmark Senior Living | [Part Time CNA](https://nursingjobs.now/jobs/benchmark-senior-living/part-time-cna?utm_source=github&utm_medium=cna-jobs-list) | Westerly, RI |  | Dec 27 |
 | GreenTree Healthcare Management | [Certified Medication Technician (CMT)](https://nursingjobs.now/jobs/greentree-healthcare-management/certified-medication-technician-cmt?utm_source=github&utm_medium=cna-jobs-list) | Bristol, RI | $22-$31 per hour | Dec 26 |
 | GreenTree Healthcare Management | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/greentree-healthcare-management/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Bristol, RI | $20-29 per hour | Dec 26 |
-| Benchmark Senior Living | [Part Time CNA - Memory Care](https://nursingjobs.now/jobs/benchmark-senior-living/part-time-cna-memory-care?utm_source=github&utm_medium=cna-jobs-list) | Middletown, RI |  | Dec 26 |
 | Brown University Health | [Nursing Assistant - Intermediate Coronary Care Unit - Providence, RI](https://nursingjobs.now/jobs/brown-university-health/nursing-assistant-intermediate-coronary-care-unit-providence-ri?utm_source=github&utm_medium=cna-jobs-list) | Providence, RI |  | Dec 26 |
 | Encompass Health | [Certified Nursing Assistant](https://nursingjobs.now/jobs/encompass-health/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Johnston, RI |  | Dec 24 |
 | Griswold Home Care for Kent and Washington Counties | [CNA/ With Hoyer Lift Experience](https://nursingjobs.now/jobs/griswold-home-care-for-kent-and-washington-counties/cna-with-hoyer-lift-experience?utm_source=github&utm_medium=cna-jobs-list) | West Warwick, RI | $25/hr | Dec 24 |
@@ -64,13 +64,14 @@ Every open job by city area, with pay and employers: [Providence, RI](https://nu
 
 ## Patient care technicians
 
-Every open job by city area, with pay and employers: [Providence, RI](https://nursingjobs.now/occupations/patient-care-technician/in/providence-ri?utm_source=github&utm_medium=cna-jobs-list) (10).
+Every open job by city area, with pay and employers: [Providence, RI](https://nursingjobs.now/occupations/patient-care-technician/in/providence-ri?utm_source=github&utm_medium=cna-jobs-list) (11).
 
-**8 open in Rhode Island. Updated Dec 30, 2026.** The 8 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/rhode-island?utm_source=github&utm_medium=cna-jobs-list).
+**9 open in Rhode Island. Updated Dec 31, 2026.** The 9 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/rhode-island?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Providence, Warwick and 1 more, RI | $17.35-$30/hr | Dec 29 |
+| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Providence, Warwick and 1 more, RI |  | Dec 30 |
+| Brown University Health | [ED Patient Care Technician - Providence, RI](https://nursingjobs.now/jobs/brown-university-health/ed-patient-care-technician-providence-ri?utm_source=github&utm_medium=cna-jobs-list) | Providence, RI |  | Dec 30 |
 | Brown University Health | [ED Patient Care Technician - Pediatric - Providence, RI](https://nursingjobs.now/jobs/brown-university-health/ed-patient-care-technician-pediatric-providence-ri?utm_source=github&utm_medium=cna-jobs-list) | Providence, RI |  | Dec 19 |
 | Fastaff Travel Nursing | [Travel Patient Care Tech - Wakefield, RI](https://nursingjobs.now/jobs/fastaff/travel-patient-care-tech-wakefield-ri?utm_source=github&utm_medium=cna-jobs-list) | Wakefield, RI | $1,304/wk | Dec 9 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Training Provided - Pawtucket, RI](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-pawtucket-ri?utm_source=github&utm_medium=cna-jobs-list) | Pawtucket, RI |  | Dec 8 |

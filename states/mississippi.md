@@ -1,23 +1,23 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Mississippi (2027)"
-description: "180 open CNA and patient care technician jobs in Mississippi, at Baptist Memorial Health Care, Memorial Health System (Gulfport), Right at Home Mississippi Gulf Coast, MS and others, with the pay each posting states. Updated every day."
+description: "172 open CNA and patient care technician jobs in Mississippi, at Baptist Memorial Health Care, Right at Home Mississippi Gulf Coast, MS, Memorial Health System (Gulfport) and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Mississippi (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New CNA and patient care technician jobs in Mississippi by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=MS&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Jackson](../cities/jackson-ms.md) (12), [Gulfport](../cities/gulfport-ms.md) (6), [Oxford](../cities/oxford-ms.md) (6), [Pass Christian](../cities/pass-christian-ms.md) (5), [Picayune](../cities/picayune-ms.md) (5)
+By city: [Jackson](../cities/jackson-ms.md) (12), [Oxford](../cities/oxford-ms.md) (6), [Gulfport](../cities/gulfport-ms.md) (5), [Pass Christian](../cities/pass-christian-ms.md) (5), [Picayune](../cities/picayune-ms.md) (5)
 
 ## Certified nursing assistants
 
-Every open job by city area, with pay and employers: [Jackson, MS](https://nursingjobs.now/occupations/certified-nursing-assistant/in/jackson-ms?utm_source=github&utm_medium=cna-jobs-list) (28), [Memphis, TN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/memphis-tn?utm_source=github&utm_medium=cna-jobs-list) (28), [Gulfport, MS](https://nursingjobs.now/occupations/certified-nursing-assistant/in/gulfport-ms?utm_source=github&utm_medium=cna-jobs-list) (9), [Hattiesburg, MS](https://nursingjobs.now/occupations/certified-nursing-assistant/in/hattiesburg-ms?utm_source=github&utm_medium=cna-jobs-list) (6).
+Every open job by city area, with pay and employers: [Jackson, MS](https://nursingjobs.now/occupations/certified-nursing-assistant/in/jackson-ms?utm_source=github&utm_medium=cna-jobs-list) (26), [Memphis, TN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/memphis-tn?utm_source=github&utm_medium=cna-jobs-list) (26), [Gulfport, MS](https://nursingjobs.now/occupations/certified-nursing-assistant/in/gulfport-ms?utm_source=github&utm_medium=cna-jobs-list) (9), [Hattiesburg, MS](https://nursingjobs.now/occupations/certified-nursing-assistant/in/hattiesburg-ms?utm_source=github&utm_medium=cna-jobs-list) (6).
 
-**83 open in Mississippi. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $14.00 and $18.70, with $15.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/mississippi?utm_source=github&utm_medium=cna-jobs-list).
+**81 open in Mississippi. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $14.00 and $18.70, with $15.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/mississippi?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -64,38 +64,36 @@ Every open job by city area, with pay and employers: [Jackson, MS](https://nursi
 
 ## Patient care technicians
 
-Every open job by city area, with pay and employers: [Gulfport, MS](https://nursingjobs.now/occupations/patient-care-technician/in/gulfport-ms?utm_source=github&utm_medium=cna-jobs-list) (52), [Jackson, MS](https://nursingjobs.now/occupations/patient-care-technician/in/jackson-ms?utm_source=github&utm_medium=cna-jobs-list) (21), [Memphis, TN](https://nursingjobs.now/occupations/patient-care-technician/in/memphis-tn?utm_source=github&utm_medium=cna-jobs-list) (19).
+Every open job by city area, with pay and employers: [Gulfport, MS](https://nursingjobs.now/occupations/patient-care-technician/in/gulfport-ms?utm_source=github&utm_medium=cna-jobs-list) (50), [Jackson, MS](https://nursingjobs.now/occupations/patient-care-technician/in/jackson-ms?utm_source=github&utm_medium=cna-jobs-list) (20), [Memphis, TN](https://nursingjobs.now/occupations/patient-care-technician/in/memphis-tn?utm_source=github&utm_medium=cna-jobs-list) (18).
 
-**97 open in Mississippi. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $12.88 and $15.00, with $15.00 in the middle. The 35 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/mississippi?utm_source=github&utm_medium=cna-jobs-list).
+**91 open in Mississippi. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $12.88 and $15.00, with $15.00 in the middle. The 33 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/mississippi?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Baptist Memorial Health Care | [Assistant-Patient Care](https://nursingjobs.now/jobs/baptist-memorial-health-care/assistant-patient-care?utm_source=github&utm_medium=cna-jobs-list) | Yazoo City, Oxford and 4 more, MS |  | Dec 30 |
+| DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Jackson and Pascagoula, MS |  | Dec 30 |
 | Encompass Health | [Patient Care Technician](https://nursingjobs.now/jobs/encompass-health/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Gulfport, MS |  | Dec 29 |
 | Baptist Memorial Health Care | [Assistant-Patient Care PRN II](https://nursingjobs.now/jobs/baptist-memorial-health-care/assistant-patient-care-prn-ii?utm_source=github&utm_medium=cna-jobs-list) | Yazoo City, Oxford and 1 more, MS |  | Dec 29 |
 | Right at Home Mississippi Delta | [PCA Worker - 40 Hours](https://nursingjobs.now/jobs/right-at-home-mississippi-delta/pca-worker-40-hours?utm_source=github&utm_medium=cna-jobs-list) | Horn Lake, MS |  | Dec 29 |
 | Right at Home Mississippi Delta | [PCA Worker Weekend and PM Shifts](https://nursingjobs.now/jobs/right-at-home-mississippi-delta/pca-worker-weekend-and-pm-shifts?utm_source=github&utm_medium=cna-jobs-list) | Ruleville, MS |  | Dec 29 |
 | University of Mississippi Medical Center | [Patient Care Associate - Lexington - Part Time](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/patient-care-associate-lexington-part-time?utm_source=github&utm_medium=cna-jobs-list) | Lexington, MS |  | Dec 29 |
-| University of Mississippi Medical Center | [Patient Care Technician - Nursing Resource Team (Float Pool)](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/patient-care-technician-nursing-resource-team-float-pool?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 29 |
 | University of Mississippi Medical Center | [UMMC Greenwood - Nursing - Patient Care Tech](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/ummc-greenwood-nursing-patient-care-tech?utm_source=github&utm_medium=cna-jobs-list) | Greenwood, MS |  | Dec 29 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Rolling Fork, MS](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-rolling-fork-ms?utm_source=github&utm_medium=cna-jobs-list) | Rolling Fork, MS |  | Dec 28 |
-| Right at Home Mississippi Delta | [PCA](https://nursingjobs.now/jobs/right-at-home-mississippi-delta/pca?utm_source=github&utm_medium=cna-jobs-list) | Ridgeland, Philadelphia and 16 more, MS |  | Dec 27 |
+| University of Mississippi Medical Center | [Patient Care Technician - Adult Progressive Care Unit - Part Time](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/patient-care-technician-adult-progressive-care-unit-part-time?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 28 |
+| Right at Home Mississippi Delta | [PCA](https://nursingjobs.now/jobs/right-at-home-mississippi-delta/pca?utm_source=github&utm_medium=cna-jobs-list) | Water Valley, Ridgeland and 16 more, MS |  | Dec 27 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Jackson, MS](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-jackson-ms?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 24 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Clinton, MS](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-clinton-ms?utm_source=github&utm_medium=cna-jobs-list) | Clinton, MS |  | Dec 23 |
 | Baptist Memorial Health Care | [Assistant-Patient Care - FT - Nights 6p-6a](https://nursingjobs.now/jobs/baptist-memorial-health-care/assistant-patient-care-ft-nights-6p-6a?utm_source=github&utm_medium=cna-jobs-list) | Columbus, MS |  | Dec 23 |
 | CHS (Community Health Systems) | [PCT Med Surg Days](https://nursingjobs.now/jobs/chs-community-health-systems/pct-med-surg-days?utm_source=github&utm_medium=cna-jobs-list) | Hattiesburg, MS |  | Dec 22 |
-| Baptist Memorial Health Care | [Assistant-Patient Care](https://nursingjobs.now/jobs/baptist-memorial-health-care/assistant-patient-care?utm_source=github&utm_medium=cna-jobs-list) | Oxford, Starkville and 3 more, MS |  | Dec 22 |
-| DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Jackson and Pascagoula, MS |  | Dec 20 |
 | AFNB Home Care | [PCA (Patient Care Assistant))](https://nursingjobs.now/jobs/afnb-home-care/pca-patient-care-assistant?utm_source=github&utm_medium=cna-jobs-list) | Picayune, Starkville and 2 more, MS | $10.50-$11/hr | Dec 18 |
 | Fast Pace Health | [Clinical Tech. (Medical Assistant)](https://nursingjobs.now/jobs/fast-pace-health/clinical-tech-medical-assistant?utm_source=github&utm_medium=cna-jobs-list) | Newton, Hazlehurst and 1 more, MS |  | Dec 17 |
-| Memorial Health System (Gulfport) | [Clinical Technician - Emergency Services Medical - Variable - WKND](https://nursingjobs.now/jobs/memorial-health-system-gulfport/clinical-technician-emergency-services-medical-variable-wknd?utm_source=github&utm_medium=cna-jobs-list) | Gulfport and Biloxi, MS |  | Dec 16 |
 | Memorial Health System (Gulfport) | [Clinical Technician - Emergency Services Medical - Variable - MFT](https://nursingjobs.now/jobs/memorial-health-system-gulfport/clinical-technician-emergency-services-medical-variable-mft?utm_source=github&utm_medium=cna-jobs-list) | Gulfport and Biloxi, MS |  | Dec 16 |
-| Memorial Health System (Gulfport) | [Patient Care Technician - Med/Surg - Days - PRN - Biloxi Location](https://nursingjobs.now/jobs/memorial-health-system-gulfport/patient-care-technician-med-surg-days-prn-biloxi-location?utm_source=github&utm_medium=cna-jobs-list) | Biloxi, MS |  | Dec 16 |
+| Memorial Health System (Gulfport) | [Patient Care Technician - Med/Surg - Nights - PRN - Biloxi Location](https://nursingjobs.now/jobs/memorial-health-system-gulfport/patient-care-technician-med-surg-nights-prn-biloxi-location?utm_source=github&utm_medium=cna-jobs-list) | Biloxi, MS |  | Dec 16 |
 | Singing River Health System | [Nurse Technician / Comprehensive Rehab Center (CRC) / Part-Time / Days](https://nursingjobs.now/jobs/singing-river-health-system/nurse-technician-comprehensive-rehab-center-crc-part-time-days?utm_source=github&utm_medium=cna-jobs-list) | Pascagoula, MS |  | Dec 16 |
 | Singing River Health System | [Nurse Technician - Comprehensive Rehab Center (CRC) / Part Time / Days or Nights](https://nursingjobs.now/jobs/singing-river-health-system/nurse-technician-comprehensive-rehab-center-crc-part-time-days-or-nights?utm_source=github&utm_medium=cna-jobs-list) | Pascagoula, MS |  | Dec 16 |
 | Singing River Health System | [Nurse Technician - Comprehensive Rehab Center (CRC) / PT / Nights](https://nursingjobs.now/jobs/singing-river-health-system/nurse-technician-comprehensive-rehab-center-crc-pt-nights?utm_source=github&utm_medium=cna-jobs-list) | Pascagoula, MS |  | Dec 16 |
 | Healthier Mississippi People | [Patient Care Technician](https://nursingjobs.now/jobs/healthier-mississippi-people/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Jackson and Grenada, MS |  | Dec 10 |
 | FMOL Health | [Nurse Technician- Cardiac 1](https://nursingjobs.now/jobs/fmol-health/nurse-technician-cardiac-1?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 8 |
-| Magnolia Regional Health Center | [Staff - Patient Care Tech](https://nursingjobs.now/jobs/magnolia-regional-health-center/staff-patient-care-tech?utm_source=github&utm_medium=cna-jobs-list) | Corinth, MS |  | Dec 2 |
 | South Central Regional Medical Center | [Nurse Tech II - Med Surg](https://nursingjobs.now/jobs/south-central-regional-medical-center/nurse-tech-ii-med-surg?utm_source=github&utm_medium=cna-jobs-list) | Laurel, MS |  | Nov 20 |
 | Comfort Keepers - Gulfport, MS | [Caregiver/PCA/CNA](https://nursingjobs.now/jobs/comfort-keepers-gulfport-ms/caregiver-pca-cna?utm_source=github&utm_medium=cna-jobs-list) | Moss Point, Pass Christian and 20 more, MS |  | Nov 13 |
 | Healthier Mississippi People | [Patient Care Technician, Part-time](https://nursingjobs.now/jobs/healthier-mississippi-people/patient-care-technician-part-time?utm_source=github&utm_medium=cna-jobs-list) | Canton, MS |  | Nov 11 |

@@ -5,9 +5,9 @@ description: "Open CNA and patient care technician jobs at Sunrise Senior Living
 
 # Sunrise Senior Living: CNA and patient care technician jobs (2027)
 
-**11 open CNA and patient care technician jobs at Sunrise Senior Living, from its own job site. Updated Dec 30, 2026.** [Sunrise Senior Living on NursingJobs.Now](https://nursingjobs.now/employers/sunrise-senior-living?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**11 open CNA and patient care technician jobs at Sunrise Senior Living, from its own job site. Updated Dec 31, 2026.** [Sunrise Senior Living on NursingJobs.Now](https://nursingjobs.now/employers/sunrise-senior-living?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All CNA and patient care technician jobs](../README.md)
 

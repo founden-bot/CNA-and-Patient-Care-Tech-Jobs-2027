@@ -1,13 +1,13 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Wyoming (2027)"
-description: "43 open CNA and patient care technician jobs in Wyoming, at Cheyenne Regional Medical Center, Banner Health, Cody Regional Health and others, with the pay each posting states. Updated every day."
+description: "43 open CNA and patient care technician jobs in Wyoming, at Symbii Home Health, Village Caregiving, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Wyoming (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New CNA and patient care technician jobs in Wyoming by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=WY&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,11 +17,13 @@ By city: [Casper](../cities/casper-wy.md) (5), [Gillette](../cities/gillette-wy.
 
 Every open job by city area, with pay and employers: [Cheyenne, WY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/cheyenne-wy?utm_source=github&utm_medium=cna-jobs-list) (13).
 
-**36 open in Wyoming. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.56 and $20.00, with $20.00 in the middle. The 28 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/wyoming?utm_source=github&utm_medium=cna-jobs-list).
+**37 open in Wyoming. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $19.56 and $20.00, with $20.00 in the middle. The 29 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/wyoming?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Sheridan, Casper and 1 more, WY |  | Dec 29 |
+| Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Sheridan, Casper and 1 more, WY |  | Dec 31 |
+| Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) | Newcastle and Saratoga, WY |  | Dec 31 |
+| Clear Choice Resources | [Travel CNA/PCT - LTC](https://nursingjobs.now/jobs/clear-choice-resources/travel-cna-pct-ltc?utm_source=github&utm_medium=cna-jobs-list) | Weston County, WY |  | Dec 30 |
 | Cheyenne Regional Medical Center | [Certified Nursing Assistant - Medical Unit - Days](https://nursingjobs.now/jobs/cheyenne-regional-medical-center/certified-nursing-assistant-medical-unit-days?utm_source=github&utm_medium=cna-jobs-list) | Cheyenne, WY |  | Dec 29 |
 | Cheyenne Regional Medical Center | [Certified Nursing Assistant - Medical Unit - Part-Time - Days](https://nursingjobs.now/jobs/cheyenne-regional-medical-center/certified-nursing-assistant-medical-unit-part-time-days?utm_source=github&utm_medium=cna-jobs-list) | Cheyenne, WY |  | Dec 29 |
 | Cheyenne Regional Medical Center | [Certified Nursing Assistant - Medical Imaging - PRN](https://nursingjobs.now/jobs/cheyenne-regional-medical-center/certified-nursing-assistant-medical-imaging-prn?utm_source=github&utm_medium=cna-jobs-list) | Cheyenne, WY |  | Dec 28 |
@@ -31,7 +33,6 @@ Every open job by city area, with pay and employers: [Cheyenne, WY](https://nurs
 | Prime Time Healthcare | [Travel CNA LTC - Gillette, WY](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-gillette-wy?utm_source=github&utm_medium=cna-jobs-list) | Gillette, WY | $1093.44-$1222.08/wk | Dec 20 |
 | Triage Staffing | [Travel Certified Nursing Assistant CNA - Torrington, WY](https://nursingjobs.now/jobs/triage-staffing/travel-certified-nursing-assistant-cna-torrington-wy?utm_source=github&utm_medium=cna-jobs-list) | Torrington, WY | $1176/wk | Dec 20 |
 | Triage Staffing | [Travel Certified Nursing Assistant CNA - Sundance, WY](https://nursingjobs.now/jobs/triage-staffing/travel-certified-nursing-assistant-cna-sundance-wy?utm_source=github&utm_medium=cna-jobs-list) | Sundance, WY | $1148/wk | Dec 19 |
-| Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) | Newcastle and Saratoga, WY |  | Dec 18 |
 | Campbell County Health | [CNA](https://nursingjobs.now/jobs/campbell-county-health/cna?utm_source=github&utm_medium=cna-jobs-list) | Gillette, WY |  | Dec 17 |
 | Cody Regional Health | [CNA (Certified Nursing Assistant) - LTCC (FT-Nights)](https://nursingjobs.now/jobs/cody-regional-health/cna-certified-nursing-assistant-ltcc-ft-nights?utm_source=github&utm_medium=cna-jobs-list) | Cody, WY | $17.8-$21.31/hr | Dec 16 |
 | Enhabit Home Health & Hospice | [Hospice CNA - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/hospice-cna-prn?utm_source=github&utm_medium=cna-jobs-list) | Lander, WY |  | Dec 16 |
@@ -52,11 +53,11 @@ Every open job by city area, with pay and employers: [Cheyenne, WY](https://nurs
 
 ## Patient care technicians
 
-**7 open in Wyoming. Updated Dec 30, 2026.** The 3 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/wyoming?utm_source=github&utm_medium=cna-jobs-list).
+**6 open in Wyoming. Updated Dec 31, 2026.** The 3 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/wyoming?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Banner Health | [Certified Patient Care Assistant](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant?utm_source=github&utm_medium=cna-jobs-list) | Casper and Torrington, WY |  | Dec 23 |
 | Banner Health | [Certified Patient Care Assistant CNA Surgical Unit Days](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant-cna-surgical-unit-days?utm_source=github&utm_medium=cna-jobs-list) | Casper, WY |  | Dec 17 |
-| Banner Health | [Certified Patient Care Assistant CNA Discharge Lounge](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant-cna-discharge-lounge?utm_source=github&utm_medium=cna-jobs-list) | Casper, WY |  | Dec 10 |
+| Banner Health | [Certified Patient Care Assistant CNA CCO Float Team Days](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant-cna-cco-float-team-days?utm_source=github&utm_medium=cna-jobs-list) | Casper, WY |  | Oct 21 |
 
