@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Wisconsin (2027)"
-description: "391 open CNA and patient care technician jobs in Wisconsin, at Ascension, Sanford Health, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "391 open CNA and patient care technician jobs in Wisconsin, at Ascension, Sanford Health, United Pioneer Home and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Wisconsin (2027)

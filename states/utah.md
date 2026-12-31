@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Utah (2027)"
-description: "142 open CNA and patient care technician jobs in Utah, at Intermountain Health, Tide Group, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
+description: "142 open CNA and patient care technician jobs in Utah, at Intermountain Health, MBK Senior Living, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Utah (2027)

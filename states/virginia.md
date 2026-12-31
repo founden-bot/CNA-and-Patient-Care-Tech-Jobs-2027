@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Virginia (2027)"
-description: "699 open CNA and patient care technician jobs in Virginia, at Riverside Health, Assisting Hands Home Care, AmeriCare Plus and others, with the pay each posting states. Updated every day."
+description: "699 open CNA and patient care technician jobs in Virginia, at Assisting Hands Home Care, Riverside Health, AmeriCare Plus and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Virginia (2027)

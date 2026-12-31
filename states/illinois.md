@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Illinois (2027)"
-description: "786 open CNA and patient care technician jobs in Illinois, at Northwestern Medicine, Endeavor Health, BJC HealthCare and others, with the pay each posting states. Updated every day."
+description: "786 open CNA and patient care technician jobs in Illinois, at Northwestern Medicine, Ignite Medical Resorts, Hospital Sisters Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Illinois (2027)

@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Maine (2027)"
-description: "151 open CNA and patient care technician jobs in Maine, at Malone Healthcare, Tact Medical Staffing, Nursa and others, with the pay each posting states. Updated every day."
+description: "151 open CNA and patient care technician jobs in Maine, at MaineTouch, Tact Medical Staffing, Cell Staff and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Maine (2027)

@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Florida (2027)"
-description: "1,556 open CNA and patient care technician jobs in Florida, at Brookdale Senior Living, Jackson Health System, DaVita and others, with the pay each posting states. Updated every day."
+description: "1,556 open CNA and patient care technician jobs in Florida, at Brookdale Senior Living, Ascension, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Florida (2027)

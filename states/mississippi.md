@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Mississippi (2027)"
-description: "180 open CNA and patient care technician jobs in Mississippi, at Memorial Health System (Gulfport), Baptist Memorial Health Care, Right at Home Mississippi Gulf Coast, MS and others, with the pay each posting states. Updated every day."
+description: "180 open CNA and patient care technician jobs in Mississippi, at Baptist Memorial Health Care, Memorial Health System (Gulfport), Right at Home Mississippi Gulf Coast, MS and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Mississippi (2027)
@@ -21,7 +21,6 @@ Every open job by city area, with pay and employers: [Jackson, MS](https://nursi
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Baptist Memorial Health Care | [Certified Nursing Assistant- 6A Medsurg Days](https://nursingjobs.now/jobs/baptist-memorial-health-care/certified-nursing-assistant-6a-medsurg-days?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 28 |
 | FMOL Health | [Certified Nursing Assistant - Cardiac 2 (Days 7A - 7P)](https://nursingjobs.now/jobs/fmol-health/certified-nursing-assistant-cardiac-2-days-7a-7p?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 29 |
 | FMOL Health | [Certified Nursing Assistant - NEUROLOGY (DAYS 7A - 7P)](https://nursingjobs.now/jobs/fmol-health/certified-nursing-assistant-neurology-days-7a-7p?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 29 |
 | FMOL Health | [Certified Nursing Assistant - Med Surg 1 (Nights 7P - 7A)](https://nursingjobs.now/jobs/fmol-health/certified-nursing-assistant-med-surg-1-nights-7p-7a?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 29 |
@@ -29,6 +28,7 @@ Every open job by city area, with pay and employers: [Jackson, MS](https://nursi
 | UnitedHealth Group | [Hospice CNA](https://nursingjobs.now/jobs/unitedhealth-group/hospice-cna?utm_source=github&utm_medium=cna-jobs-list) | Brookhaven and Natchez, MS | $14-$26.35/hr | Dec 29 |
 | Baptist Memorial Health Care | [Certified Nursing Assistant- 1N Nights](https://nursingjobs.now/jobs/baptist-memorial-health-care/certified-nursing-assistant-1n-nights?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 28 |
 | Baptist Memorial Health Care | [Certified Nursing Assistant- 5C Medsurg Nights](https://nursingjobs.now/jobs/baptist-memorial-health-care/certified-nursing-assistant-5c-medsurg-nights?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 28 |
+| Baptist Memorial Health Care | [Certified Nursing Assistant- 6A Medsurg Days](https://nursingjobs.now/jobs/baptist-memorial-health-care/certified-nursing-assistant-6a-medsurg-days?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 28 |
 | North Mississippi Health Services | [Certified Nursing Assistant](https://nursingjobs.now/jobs/north-mississippi-health-services/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Baldwyn, MS | $16.62 - $20.78/hour | Dec 28 |
 | Nexion Health | [Restorative Aide (CNA): The Bluffs Rehabilitation and Healthcare Center](https://nursingjobs.now/jobs/nexion-health/restorative-aide-cna-the-bluffs-rehabilitation-and-healthcare-center?utm_source=github&utm_medium=cna-jobs-list) | Vicksburg, MS |  | Dec 23 |
 | Healogics | [Clinical Patient Navigator Part-Time- CMA- CNA- EMT](https://nursingjobs.now/jobs/healogics/clinical-patient-navigator-part-time-cma-cna-emt?utm_source=github&utm_medium=cna-jobs-list) | West Point, MS | $16.17-$19.84 Per Hour | Dec 21 |

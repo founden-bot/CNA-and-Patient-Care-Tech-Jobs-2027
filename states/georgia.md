@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Georgia (2027)"
-description: "532 open CNA and patient care technician jobs in Georgia, at Wellstar Health System, Emory Healthcare, Northeast Georgia Health System and others, with the pay each posting states. Updated every day."
+description: "532 open CNA and patient care technician jobs in Georgia, at Wellstar Health System, Fresenius Medical Care, Piedmont Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Georgia (2027)

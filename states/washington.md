@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Washington (2027)"
-description: "494 open CNA and patient care technician jobs in Washington, at Cogir Management, USA, MultiCare Health System, Brookdale Senior Living and others, with the pay each posting states. Updated every day."
+description: "494 open CNA and patient care technician jobs in Washington, at Cogir Management, USA, MultiCare Health System, Providence and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Washington (2027)

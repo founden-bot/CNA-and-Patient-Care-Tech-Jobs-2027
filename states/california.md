@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in California (2027)"
-description: "858 open CNA and patient care technician jobs in California, at Cogir Management, USA, Providence, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "858 open CNA and patient care technician jobs in California, at Cogir Management, USA, Providence, Adventist Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in California (2027)

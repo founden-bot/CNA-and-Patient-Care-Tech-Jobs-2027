@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in New Hampshire (2027)"
-description: "237 open CNA and patient care technician jobs in New Hampshire, at Whole Hearted Home Care, Benchmark Senior Living, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
+description: "237 open CNA and patient care technician jobs in New Hampshire, at Whole Hearted Home Care, Fresenius Medical Care, Benchmark Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in New Hampshire (2027)

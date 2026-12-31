@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in North Dakota (2027)"
-description: "178 open CNA and patient care technician jobs in North Dakota, at Sanford Health, Essentia Health, Vibra Healthcare and others, with the pay each posting states. Updated every day."
+description: "178 open CNA and patient care technician jobs in North Dakota, at Sanford Health, Vibra Healthcare, Cassia and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in North Dakota (2027)

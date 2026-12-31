@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Missouri (2027)"
-description: "555 open CNA and patient care technician jobs in Missouri, at Mercy, Saint Francis Healthcare System, Freeman Health System and others, with the pay each posting states. Updated every day."
+description: "555 open CNA and patient care technician jobs in Missouri, at CHS (Community Health Systems), University Health (Kansas City), Fresenius Medical Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Missouri (2027)

@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Connecticut (2027)"
-description: "347 open CNA and patient care technician jobs in Connecticut, at Masonicare, Hartford HealthCare, Monarch Communities and others, with the pay each posting states. Updated every day."
+description: "347 open CNA and patient care technician jobs in Connecticut, at Masonicare, Hartford HealthCare, Trinity Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Connecticut (2027)

@@ -13,13 +13,13 @@ description: "12 open CNA and patient care technician jobs in Jackson, Mississip
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Baptist Memorial Health Care | [Certified Nursing Assistant- 6A Medsurg Days](https://nursingjobs.now/jobs/baptist-memorial-health-care/certified-nursing-assistant-6a-medsurg-days?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 28 |
 | FMOL Health | [Certified Nursing Assistant - Cardiac 2 (Days 7A - 7P)](https://nursingjobs.now/jobs/fmol-health/certified-nursing-assistant-cardiac-2-days-7a-7p?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 29 |
 | FMOL Health | [Certified Nursing Assistant - Med Surg 1 (Nights 7P - 7A)](https://nursingjobs.now/jobs/fmol-health/certified-nursing-assistant-med-surg-1-nights-7p-7a?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 29 |
 | FMOL Health | [Certified Nursing Assistant - NEUROLOGY (DAYS 7A - 7P)](https://nursingjobs.now/jobs/fmol-health/certified-nursing-assistant-neurology-days-7a-7p?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 29 |
 | University of Mississippi Medical Center | [Patient Care Technician - Nursing Resource Team (Float Pool)](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/patient-care-technician-nursing-resource-team-float-pool?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 29 |
 | Baptist Memorial Health Care | [Certified Nursing Assistant- 1N Nights](https://nursingjobs.now/jobs/baptist-memorial-health-care/certified-nursing-assistant-1n-nights?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 28 |
 | Baptist Memorial Health Care | [Certified Nursing Assistant- 5C Medsurg Nights](https://nursingjobs.now/jobs/baptist-memorial-health-care/certified-nursing-assistant-5c-medsurg-nights?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 28 |
+| Baptist Memorial Health Care | [Certified Nursing Assistant- 6A Medsurg Days](https://nursingjobs.now/jobs/baptist-memorial-health-care/certified-nursing-assistant-6a-medsurg-days?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 28 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Jackson, MS](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-jackson-ms?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 24 |
 | DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 20 |
 | Healthier Mississippi People | [Patient Care Technician](https://nursingjobs.now/jobs/healthier-mississippi-people/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 10 |

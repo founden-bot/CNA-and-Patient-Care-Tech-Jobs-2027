@@ -302,11 +302,11 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Ochsner Health | [Certified Nursing Assistant - Med/Surg - Ochsner Westbank - Nights](https://nursingjobs.now/jobs/ochsner-health/certified-nursing-assistant-med-surg-ochsner-westbank-nights?utm_source=github&utm_medium=cna-jobs-list) | Terrytown, LA |  | Dec 14 |
-| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Hammond, LA | $17.35-$30/hr | Dec 29 |
 | Carpenter Health Network | [Hospice Aide (CNA)](https://nursingjobs.now/jobs/carpenter-health-network/hospice-aide-cna?utm_source=github&utm_medium=cna-jobs-list) | Shreveport, Alexandria and 2 more, LA |  | Dec 30 |
-| LCMC Health | [PCT Spinal Cord Injury Rehab PRN](https://nursingjobs.now/jobs/lcmc-health/pct-spinal-cord-injury-rehab-prn?utm_source=github&utm_medium=cna-jobs-list) | New Orleans, LA |  | Dec 29 |
+| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Hammond, LA | $17.35-$30/hr | Dec 29 |
 | Lake Charles Memorial Health System | [Nursing Assistant / Nights & Weekends](https://nursingjobs.now/jobs/lake-charles-memorial-health-system/nursing-assistant-nights-weekends?utm_source=github&utm_medium=cna-jobs-list) | Lake Charles, LA |  | Dec 30 |
+| LCMC Health | [PCT Spinal Cord Injury Rehab PRN](https://nursingjobs.now/jobs/lcmc-health/pct-spinal-cord-injury-rehab-prn?utm_source=github&utm_medium=cna-jobs-list) | New Orleans, LA |  | Dec 29 |
+| Brookdale Senior Living | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/brookdale-senior-living/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Bossier City and Lafayette, LA |  | Dec 29 |
 
 ### Maine
 
@@ -362,9 +362,9 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Baptist Memorial Health Care | [Certified Nursing Assistant- 6A Medsurg Days](https://nursingjobs.now/jobs/baptist-memorial-health-care/certified-nursing-assistant-6a-medsurg-days?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 28 |
-| Encompass Health | [Patient Care Technician](https://nursingjobs.now/jobs/encompass-health/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Gulfport, MS |  | Dec 29 |
 | FMOL Health | [Certified Nursing Assistant - Cardiac 2 (Days 7A - 7P)](https://nursingjobs.now/jobs/fmol-health/certified-nursing-assistant-cardiac-2-days-7a-7p?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 29 |
+| Encompass Health | [Patient Care Technician](https://nursingjobs.now/jobs/encompass-health/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Gulfport, MS |  | Dec 29 |
+| Baptist Memorial Health Care | [Assistant-Patient Care PRN II](https://nursingjobs.now/jobs/baptist-memorial-health-care/assistant-patient-care-prn-ii?utm_source=github&utm_medium=cna-jobs-list) | Yazoo City, Oxford and 1 more, MS |  | Dec 29 |
 | Right at Home Mississippi Delta | [PCA Worker - 40 Hours](https://nursingjobs.now/jobs/right-at-home-mississippi-delta/pca-worker-40-hours?utm_source=github&utm_medium=cna-jobs-list) | Horn Lake, MS |  | Dec 29 |
 | ScionHealth | [Certified Nursing Assistant-Med/Surg Full Time Days](https://nursingjobs.now/jobs/scionhealth/certified-nursing-assistant-med-surg-full-time-days?utm_source=github&utm_medium=cna-jobs-list) | Cleveland, MS |  | Dec 29 |
 

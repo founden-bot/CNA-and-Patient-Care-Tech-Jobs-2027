@@ -13,10 +13,10 @@ description: "Open CNA and patient care technician jobs at Baptist Memorial Heal
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Certified Nursing Assistant- 6A Medsurg Days](https://nursingjobs.now/jobs/baptist-memorial-health-care/certified-nursing-assistant-6a-medsurg-days?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 28 |
 | [Assistant-Patient Care PRN II](https://nursingjobs.now/jobs/baptist-memorial-health-care/assistant-patient-care-prn-ii?utm_source=github&utm_medium=cna-jobs-list) | Paragould and Jonesboro, AR |  | Dec 29 |
 | [Certified Nursing Assistant- 1N Nights](https://nursingjobs.now/jobs/baptist-memorial-health-care/certified-nursing-assistant-1n-nights?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 28 |
 | [Certified Nursing Assistant- 5C Medsurg Nights](https://nursingjobs.now/jobs/baptist-memorial-health-care/certified-nursing-assistant-5c-medsurg-nights?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 28 |
+| [Certified Nursing Assistant- 6A Medsurg Days](https://nursingjobs.now/jobs/baptist-memorial-health-care/certified-nursing-assistant-6a-medsurg-days?utm_source=github&utm_medium=cna-jobs-list) | Jackson, MS |  | Dec 28 |
 | [Assistant-Patient Care - FT - Nights 6p-6a](https://nursingjobs.now/jobs/baptist-memorial-health-care/assistant-patient-care-ft-nights-6p-6a?utm_source=github&utm_medium=cna-jobs-list) | Columbus, MS |  | Dec 23 |
 | [Assistant-Patient Care](https://nursingjobs.now/jobs/baptist-memorial-health-care/assistant-patient-care?utm_source=github&utm_medium=cna-jobs-list) | Jonesboro and Paragould, AR |  | Dec 22 |
 | [Technician-Patient Care](https://nursingjobs.now/jobs/baptist-memorial-health-care/technician-patient-care?utm_source=github&utm_medium=cna-jobs-list) | West Memphis, AR |  | Dec 22 |

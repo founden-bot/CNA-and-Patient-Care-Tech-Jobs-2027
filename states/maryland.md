@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Maryland (2027)"
-description: "479 open CNA and patient care technician jobs in Maryland, at Adventist HealthCare, Cogir Management, USA, University of Maryland Medical System and others, with the pay each posting states. Updated every day."
+description: "479 open CNA and patient care technician jobs in Maryland, at Adventist HealthCare, Cogir Management, USA, Allegro Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Maryland (2027)

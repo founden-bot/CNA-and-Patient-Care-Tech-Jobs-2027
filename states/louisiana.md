@@ -21,7 +21,6 @@ Every open job by city area, with pay and employers: [Shreveport, LA](https://nu
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Ochsner Health | [Certified Nursing Assistant - Med/Surg - Ochsner Westbank - Nights](https://nursingjobs.now/jobs/ochsner-health/certified-nursing-assistant-med-surg-ochsner-westbank-nights?utm_source=github&utm_medium=cna-jobs-list) | Terrytown, LA |  | Dec 14 |
 | Carpenter Health Network | [Hospice Aide (CNA)](https://nursingjobs.now/jobs/carpenter-health-network/hospice-aide-cna?utm_source=github&utm_medium=cna-jobs-list) | Shreveport, Alexandria and 2 more, LA |  | Dec 30 |
 | Lake Charles Memorial Health System | [Nursing Assistant / Nights & Weekends](https://nursingjobs.now/jobs/lake-charles-memorial-health-system/nursing-assistant-nights-weekends?utm_source=github&utm_medium=cna-jobs-list) | Lake Charles, LA |  | Dec 30 |
 | Brookdale Senior Living | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/brookdale-senior-living/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Bossier City and Lafayette, LA |  | Dec 29 |
@@ -54,6 +53,7 @@ Every open job by city area, with pay and employers: [Shreveport, LA](https://nu
 | Onyx Care (Farmerville, LA) | [Certified Nursing Assistant (CNA) 7a-7p/ NEW SIGN ON BONUS!](https://nursingjobs.now/jobs/onyx-care-farmerville-la/certified-nursing-assistant-cna-7a-7p-new-sign-on-bonus?utm_source=github&utm_medium=cna-jobs-list) | Farmerville, LA |  | Dec 15 |
 | Willis-Knighton Health System | [Nurse Assistant](https://nursingjobs.now/jobs/willis-knighton-health-system/nurse-assistant?utm_source=github&utm_medium=cna-jobs-list) | Shreveport, LA |  | Dec 15 |
 | CHRISTUS Health | [Certified Nursing Assistant - Acute MedSurgical A - Coushatta, LA](https://nursingjobs.now/jobs/christus-health/certified-nursing-assistant-acute-medsurgical-a-coushatta-la?utm_source=github&utm_medium=cna-jobs-list) | Coushatta, LA |  | Dec 14 |
+| Ochsner Health | [Certified Nursing Assistant - Med/Surg - Ochsner Westbank - Nights](https://nursingjobs.now/jobs/ochsner-health/certified-nursing-assistant-med-surg-ochsner-westbank-nights?utm_source=github&utm_medium=cna-jobs-list) | Terrytown, LA |  | Dec 14 |
 | Onyx Care (Ringgold, LA) | [Certified Nursing Assistant 6a-6p](https://nursingjobs.now/jobs/onyx-care-ringgold-la/certified-nursing-assistant-6a-6p?utm_source=github&utm_medium=cna-jobs-list) | Ringgold, LA |  | Dec 12 |
 | Onyx Care | [Certified Nurse Assistant (CNA)](https://nursingjobs.now/jobs/onyx-care/certified-nurse-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Ruston, LA |  | Dec 12 |
 | CHRISTUS Health | [Certified Nursing Assistant - ICU MedSurgical A - Alexandria, LA](https://nursingjobs.now/jobs/christus-health/certified-nursing-assistant-icu-medsurgical-a-alexandria-la?utm_source=github&utm_medium=cna-jobs-list) | Alexandria, LA |  | Dec 11 |

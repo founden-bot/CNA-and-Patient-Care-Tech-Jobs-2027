@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in New Jersey (2027)"
-description: "472 open CNA and patient care technician jobs in New Jersey, at Atlantic Health, Sunrise Senior Living, Monarch Communities and others, with the pay each posting states. Updated every day."
+description: "472 open CNA and patient care technician jobs in New Jersey, at Sunrise Senior Living, Atlantic Health, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in New Jersey (2027)
