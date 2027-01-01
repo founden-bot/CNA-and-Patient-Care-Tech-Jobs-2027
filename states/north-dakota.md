@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in North Dakota (2027)"
-description: "181 open CNA and patient care technician jobs in North Dakota, at Sanford Health, CommonSpirit Health, Cassia and others, with the pay each posting states. Updated every day."
+description: "181 open CNA and patient care technician jobs in North Dakota, at Sanford Health, Triage Staffing, Cassia and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in North Dakota (2027)
@@ -11,16 +11,17 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New CNA and patient care technician jobs in North Dakota by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=ND&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Fargo](../cities/fargo-nd.md) (12), [Bismarck](../cities/bismarck-nd.md) (5), [Grand Forks](../cities/grand-forks-nd.md) (5), [Mandan](../cities/mandan-nd.md) (5)
+By city: [Fargo](../cities/fargo-nd.md) (12), [Mandan](../cities/mandan-nd.md) (6), [Bismarck](../cities/bismarck-nd.md) (5), [Grand Forks](../cities/grand-forks-nd.md) (5)
 
 ## Certified nursing assistants
 
 Every open job by city area, with pay and employers: [Bismarck, ND](https://nursingjobs.now/occupations/certified-nursing-assistant/in/bismarck-nd?utm_source=github&utm_medium=cna-jobs-list) (56), [Fargo, ND](https://nursingjobs.now/occupations/certified-nursing-assistant/in/fargo-nd?utm_source=github&utm_medium=cna-jobs-list) (33), [Grand Forks, ND](https://nursingjobs.now/occupations/certified-nursing-assistant/in/grand-forks-nd?utm_source=github&utm_medium=cna-jobs-list) (24).
 
-**136 open in North Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.25 and $22.50, with $21.34 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/north-dakota?utm_source=github&utm_medium=cna-jobs-list).
+**136 open in North Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.25 and $22.50, with $21.34 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/north-dakota?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sanford Health | [CNA - Part Time Evenings](https://nursingjobs.now/jobs/sanford-health/cna-part-time-evenings?utm_source=github&utm_medium=cna-jobs-list) | Larimore and Mandan, ND | $19-$29.50/hr | Dec 18 |
 | Sanford Health | [CNA - Full Time Overnights](https://nursingjobs.now/jobs/sanford-health/cna-full-time-overnights?utm_source=github&utm_medium=cna-jobs-list) | Mandan, ND | $17-$25.50/hr | Dec 1 |
 | Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) | Mandan, Bottineau and 4 more, ND |  | Dec 31 |
 | Griswold Home Care | [- Certified Nursing Assistant / CNA](https://nursingjobs.now/jobs/griswold-home-care/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | West Fargo, ND |  | Dec 30 |

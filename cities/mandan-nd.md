@@ -1,11 +1,11 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Mandan, ND (2027)"
-description: "5 open CNA and patient care technician jobs in Mandan, North Dakota, with the pay each posting states. Updated every day."
+description: "6 open CNA and patient care technician jobs in Mandan, North Dakota, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Mandan, ND (2027)
 
-**5 open CNA and patient care technician jobs in Mandan, ND, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in North Dakota, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/north-dakota?utm_source=github&utm_medium=cna-jobs-list).
+**6 open CNA and patient care technician jobs in Mandan, ND, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in North Dakota, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/north-dakota?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -13,6 +13,7 @@ description: "5 open CNA and patient care technician jobs in Mandan, North Dakot
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Sanford Health | [CNA - Part Time Evenings](https://nursingjobs.now/jobs/sanford-health/cna-part-time-evenings?utm_source=github&utm_medium=cna-jobs-list) | $19-$29.50/hr | Dec 18 |
 | Sanford Health | [CNA - Full Time Overnights](https://nursingjobs.now/jobs/sanford-health/cna-full-time-overnights?utm_source=github&utm_medium=cna-jobs-list) | $17-$25.50/hr | Dec 1 |
 | Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 31 |
 | Prime Time Healthcare | [Travel CNA LTC - Mandan, ND](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-mandan-nd?utm_source=github&utm_medium=cna-jobs-list) | $956.76-$1069.32/wk | Dec 20 |

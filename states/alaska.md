@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Alaska (2027)"
-description: "69 open CNA and patient care technician jobs in Alaska, at Alaska Native Tribal Health Consortium, Providence, OneStaff Medical and others, with the pay each posting states. Updated every day."
+description: "69 open CNA and patient care technician jobs in Alaska, at Providence, Alaska Native Tribal Health Consortium, OneStaff Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Alaska (2027)
@@ -11,17 +11,20 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New CNA and patient care technician jobs in Alaska by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=AK&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Anchorage](../cities/anchorage-ak.md) (12), [Valdez](../cities/valdez-ak.md) (11), [Wrangell](../cities/wrangell-ak.md) (11), [Fairbanks](../cities/fairbanks-ak.md) (6)
+By city: [Anchorage](../cities/anchorage-ak.md) (15), [Valdez](../cities/valdez-ak.md) (11), [Wrangell](../cities/wrangell-ak.md) (11), [Fairbanks](../cities/fairbanks-ak.md) (6)
 
 ## Certified nursing assistants
 
 Every open job by city area, with pay and employers: [Anchorage, AK](https://nursingjobs.now/occupations/certified-nursing-assistant/in/anchorage-ak?utm_source=github&utm_medium=cna-jobs-list) (17).
 
-**63 open in Alaska. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $24.75 and $27.61, with $26.30 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/alaska?utm_source=github&utm_medium=cna-jobs-list).
+**63 open in Alaska. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $24.75 and $27.61, with $26.30 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/alaska?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [Nursing Assistant - Providence Alaska Medical Center](https://nursingjobs.now/jobs/providence/nursing-assistant-providence-alaska-medical-center?utm_source=github&utm_medium=cna-jobs-list) | Anchorage, AK | $19.4-$27.9/hr | Nov 19 |
 | Providence | [CNA - Providence Alaska Medical Center](https://nursingjobs.now/jobs/providence/cna-providence-alaska-medical-center?utm_source=github&utm_medium=cna-jobs-list) | Anchorage, AK | $21.16-$32.37/hr | Nov 19 |
+| Providence | [Nursing Assistant - Constant Observer](https://nursingjobs.now/jobs/providence/nursing-assistant-constant-observer?utm_source=github&utm_medium=cna-jobs-list) | Anchorage, AK | $19.4-$29.08/hr | Aug 26 |
+| Providence | [Nursing Assistant - Nursing Resource Pool - Temporary](https://nursingjobs.now/jobs/providence/nursing-assistant-nursing-resource-pool-temporary?utm_source=github&utm_medium=cna-jobs-list) | Anchorage, AK | $19.4-$29.08/hr | Jul 23 |
 | Prime Time Healthcare | [Travel CNA LTC - Seward, AK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-seward-ak?utm_source=github&utm_medium=cna-jobs-list) | Seward, AK | $1093.44-$1222.08/wk | Dec 31 |
 | Pulse Healthcare Services | [Certified Nursing Assistant, Med/Surg](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-med-surg?utm_source=github&utm_medium=cna-jobs-list) | Fairbanks, AK |  | Dec 31 |
 | Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) | Wrangell, Valdez and 1 more, AK |  | Dec 31 |

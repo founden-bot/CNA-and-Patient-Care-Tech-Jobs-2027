@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Oregon (2027)"
-description: "316 open CNA and patient care technician jobs in Oregon, at Brookdale Senior Living, Cogir Management, USA, PACS Group and others, with the pay each posting states. Updated every day."
+description: "316 open CNA and patient care technician jobs in Oregon, at Brookdale Senior Living, Providence, Cogir Management, USA and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Oregon (2027)
@@ -17,10 +17,11 @@ By city: [Portland](../cities/portland-or.md) (17), [Salem](../cities/salem-or.m
 
 Every open job by city area, with pay and employers: [Portland, OR](https://nursingjobs.now/occupations/certified-nursing-assistant/in/portland-or?utm_source=github&utm_medium=cna-jobs-list) (194), [Salem, OR](https://nursingjobs.now/occupations/certified-nursing-assistant/in/salem-or?utm_source=github&utm_medium=cna-jobs-list) (42), [Eugene, OR](https://nursingjobs.now/occupations/certified-nursing-assistant/in/eugene-or?utm_source=github&utm_medium=cna-jobs-list) (20), [Albany, OR](https://nursingjobs.now/occupations/certified-nursing-assistant/in/albany-or?utm_source=github&utm_medium=cna-jobs-list) (17), [Medford, OR](https://nursingjobs.now/occupations/certified-nursing-assistant/in/medford-or?utm_source=github&utm_medium=cna-jobs-list) (12), [Bend, OR](https://nursingjobs.now/occupations/certified-nursing-assistant/in/bend-or?utm_source=github&utm_medium=cna-jobs-list) (10).
 
-**295 open in Oregon. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $25.25 and $28.84, with $27.37 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/oregon?utm_source=github&utm_medium=cna-jobs-list).
+**295 open in Oregon. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $25.25 and $28.84, with $27.37 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/oregon?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [Nursing Assistant - Emergency Services](https://nursingjobs.now/jobs/providence/nursing-assistant-emergency-services?utm_source=github&utm_medium=cna-jobs-list) | Seaside, OR | $20-$27.1/hr | Dec 16 |
 | Providence | [CNA - Cardiac Telemetry](https://nursingjobs.now/jobs/providence/cna-cardiac-telemetry?utm_source=github&utm_medium=cna-jobs-list) | Portland, OR | $21.16-$32.37/hr | Dec 31 |
 | Pulse Healthcare Services | [Certified Nursing Assistant, Med/Surg](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-med-surg?utm_source=github&utm_medium=cna-jobs-list) | Salem, OR |  | Dec 31 |
 | Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Coos Bay, McMinnville and 1 more, OR |  | Dec 31 |

@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Texas (2027)"
-description: "1,038 open CNA and patient care technician jobs in Texas, at Brookdale Senior Living, Texas Health Resources, Texas Children's and others, with the pay each posting states. Updated every day."
+description: "1,038 open CNA and patient care technician jobs in Texas, at Brookdale Senior Living, CHS (Community Health Systems), Methodist Health System (Dallas) and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Texas (2027)

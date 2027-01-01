@@ -14,8 +14,8 @@ description: "Open CNA and patient care technician jobs at Sanford Health, with 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Nursing Assistant, Certified Woodland LTC PRN](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-certified-woodland-ltc-prn?utm_source=github&utm_medium=cna-jobs-list) | Brainerd, MN | $24.11 - $25.50/hour | Dec 29 |
+| [CNA - Part Time Evenings](https://nursingjobs.now/jobs/sanford-health/cna-part-time-evenings?utm_source=github&utm_medium=cna-jobs-list) | Larimore and Mandan, ND | $19-$29.50/hr | Dec 18 |
 | [CNA - Certified Nursing Assistant - Bath Aide - PT Days - Woodland](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-bath-aide-pt-days-woodland?utm_source=github&utm_medium=cna-jobs-list) | Brainerd, MN | $24.11 - $29.50/hour | Dec 16 |
-| [CNA - Certified Nursing Assistant - PT Days - Woodland](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-pt-days-woodland?utm_source=github&utm_medium=cna-jobs-list) | Brainerd, MN | $24.11 - $29.50/hour | Dec 16 |
 | [CNA - Certified Nursing Assistant - PT Evenings - Woodland](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-pt-evenings-woodland?utm_source=github&utm_medium=cna-jobs-list) | Brainerd, MN | $24.11 - $29.50/hour | Dec 16 |
 | [CNA - Full Time Overnights](https://nursingjobs.now/jobs/sanford-health/cna-full-time-overnights?utm_source=github&utm_medium=cna-jobs-list) | Mandan, ND | $17-$25.50/hr | Dec 1 |
 | [CNA - Part Time Straight Nights, Straight Weekends - LTC](https://nursingjobs.now/jobs/sanford-health/cna-part-time-straight-nights-straight-weekends-ltc?utm_source=github&utm_medium=cna-jobs-list) | Luverne, MN | $24.11 - $24.97/hour | Dec 30 |

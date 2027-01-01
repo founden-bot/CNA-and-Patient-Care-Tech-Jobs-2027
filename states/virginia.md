@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Virginia (2027)"
-description: "706 open CNA and patient care technician jobs in Virginia, at Riverside Health, AmeriCare Plus, Allegro Senior Living and others, with the pay each posting states. Updated every day."
+description: "706 open CNA and patient care technician jobs in Virginia, at Riverside Health, Allegro Senior Living, Assisting Hands Home Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Virginia (2027)

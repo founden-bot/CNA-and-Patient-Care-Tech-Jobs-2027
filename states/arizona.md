@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Arizona (2027)"
-description: "309 open CNA and patient care technician jobs in Arizona, at Cogir Management, USA, CHS (Community Health Systems), PACS Group and others, with the pay each posting states. Updated every day."
+description: "309 open CNA and patient care technician jobs in Arizona, at CHS (Community Health Systems), Cogir Management, USA, Banner Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Arizona (2027)
@@ -21,7 +21,6 @@ Every open job by city area, with pay and employers: [Phoenix, AZ](https://nursi
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| BAYADA Home Health Care | [DCW/ Direct Care Worker and CNA/ Certified Nursing Assistant](https://nursingjobs.now/jobs/bayada/dcw-direct-care-worker-and-cna-certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Tucson, AZ | $16.50/hr | Dec 23 |
 | UnitedHealth Group | [Hospice CNA PRN Weekends- Cottonwood, AZ](https://nursingjobs.now/jobs/unitedhealth-group/hospice-cna-prn-weekends-cottonwood-az?utm_source=github&utm_medium=cna-jobs-list) | Cottonwood, AZ | $16.00 to $23.85 per hour | Dec 1 |
 | Ro Health | [CNA - Flagstaff VA](https://nursingjobs.now/jobs/ro-health/cna-flagstaff-va?utm_source=github&utm_medium=cna-jobs-list) | Flagstaff, AZ |  | Jul 11, 2025 |
 | Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Phoenix, Mesa and 8 more, AZ |  | Dec 31 |
@@ -55,6 +54,7 @@ Every open job by city area, with pay and employers: [Phoenix, AZ](https://nursi
 | Addus HomeCare | [Certified Nurse Aide](https://nursingjobs.now/jobs/addus-homecare/certified-nurse-aide?utm_source=github&utm_medium=cna-jobs-list) | Phoenix, AZ |  | Dec 24 |
 | AdvisaCare | [Full Time Hospice Certified Nursing Assistant](https://nursingjobs.now/jobs/advisacare/full-time-hospice-certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Glendale and Casa Grande, AZ |  | Dec 24 |
 | AdvisaCare | [Per Diem Hospice Certified Nursing Assistant](https://nursingjobs.now/jobs/advisacare/per-diem-hospice-certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Apache Junction and Glendale, AZ |  | Dec 24 |
+| BAYADA Home Health Care | [DCW/ Direct Care Worker and CNA/ Certified Nursing Assistant](https://nursingjobs.now/jobs/bayada/dcw-direct-care-worker-and-cna-certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Tucson, AZ | $16.50/hr | Dec 23 |
 | LifePoint Health | [Multiskilled Technician (CNA) - Med Surg/Tele](https://nursingjobs.now/jobs/lifepoint-health/multiskilled-technician-cna-med-surg-tele?utm_source=github&utm_medium=cna-jobs-list) | Lake Havasu City, AZ |  | Dec 22 |
 | Synergy HomeCare (Yuma, AZ) | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/synergy-homecare-yuma-az/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Fortuna Foothills, Wellton and 2 more, AZ | $17.5-$18.35/hr | Dec 22 |
 | Synergy HomeCare (Yuma, AZ) | [Licensed Nursing Assistant (LNA)](https://nursingjobs.now/jobs/synergy-homecare-yuma-az/licensed-nursing-assistant-lna?utm_source=github&utm_medium=cna-jobs-list) | Yuma, AZ | $17.5-$18.35/hr | Dec 22 |

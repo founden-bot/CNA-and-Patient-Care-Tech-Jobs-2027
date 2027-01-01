@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Ohio (2027)"
-description: "703 open CNA and patient care technician jobs in Ohio, at Cleveland Clinic, PACS Group, Premier Health and others, with the pay each posting states. Updated every day."
+description: "703 open CNA and patient care technician jobs in Ohio, at Cleveland Clinic, The Christ Hospital Health Network, UC Health (Cincinnati) and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Ohio (2027)

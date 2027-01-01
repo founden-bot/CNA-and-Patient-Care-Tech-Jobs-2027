@@ -13,13 +13,13 @@ description: "11 open CNA and patient care technician jobs in Tucson, Arizona, w
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| BAYADA Home Health Care | [DCW/ Direct Care Worker and CNA/ Certified Nursing Assistant](https://nursingjobs.now/jobs/bayada/dcw-direct-care-worker-and-cna-certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | $16.50/hr | Dec 23 |
 | Agape Hospice | [Certified Nursing Assistant](https://nursingjobs.now/jobs/agape-hospice/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 30 |
 | AdvisaCare | [Home Health Certified Nursing Assistant](https://nursingjobs.now/jobs/advisacare/home-health-certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 29 |
 | CHS (Community Health Systems) | [Patient Care Technician MS3 Days](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician-ms3-days?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 29 |
 | CHS (Community Health Systems) | [Patient Care Technician- FT Days](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician-ft-days?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 29 |
 | Cogir Management, USA | [Care Partner](https://nursingjobs.now/jobs/cogir-management-usa/care-partner?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 29 |
 | Senior Helpers | [Certified Nursing Assistant](https://nursingjobs.now/jobs/senior-helpers/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 29 |
+| BAYADA Home Health Care | [DCW/ Direct Care Worker and CNA/ Certified Nursing Assistant](https://nursingjobs.now/jobs/bayada/dcw-direct-care-worker-and-cna-certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | $16.50/hr | Dec 23 |
 | Nutex Health | [Patient Care Technician](https://nursingjobs.now/jobs/nutex-health/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 23 |
 | Tucson Medical Center | [Patient Care Tech II - Peds - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/patient-care-tech-ii-peds-tucson-az?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 11 |
 | Tucson Medical Center | [Patient Care Tech II - TMC Rincon - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/patient-care-tech-ii-tmc-rincon-tucson-az?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 10 |

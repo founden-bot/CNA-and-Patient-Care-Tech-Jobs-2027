@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in South Dakota (2027)"
-description: "176 open CNA and patient care technician jobs in South Dakota, at Sanford Health, Avera Health, Triage Staffing and others, with the pay each posting states. Updated every day."
+description: "176 open CNA and patient care technician jobs in South Dakota, at Sanford Health, Avera Health, Peaceful Pines Senior Living - Madison and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in South Dakota (2027)

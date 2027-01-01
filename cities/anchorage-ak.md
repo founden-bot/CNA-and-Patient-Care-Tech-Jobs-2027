@@ -1,11 +1,11 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Anchorage, AK (2027)"
-description: "12 open CNA and patient care technician jobs in Anchorage, Alaska, with the pay each posting states. Updated every day."
+description: "15 open CNA and patient care technician jobs in Anchorage, Alaska, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Anchorage, AK (2027)
 
-**12 open CNA and patient care technician jobs in Anchorage, AK, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 17 certified nursing assistant jobs in the Anchorage, AK area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/anchorage-ak?utm_source=github&utm_medium=cna-jobs-list) and [all 5 patient care technician jobs in the Anchorage, AK area](https://nursingjobs.now/occupations/patient-care-technician/in/anchorage-ak?utm_source=github&utm_medium=cna-jobs-list).
+**15 open CNA and patient care technician jobs in Anchorage, AK, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 17 certified nursing assistant jobs in the Anchorage, AK area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/anchorage-ak?utm_source=github&utm_medium=cna-jobs-list) and [all 5 patient care technician jobs in the Anchorage, AK area](https://nursingjobs.now/occupations/patient-care-technician/in/anchorage-ak?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -14,6 +14,9 @@ description: "12 open CNA and patient care technician jobs in Anchorage, Alaska,
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Providence | [CNA - Providence Alaska Medical Center](https://nursingjobs.now/jobs/providence/cna-providence-alaska-medical-center?utm_source=github&utm_medium=cna-jobs-list) | $21.16-$32.37/hr | Nov 19 |
+| Providence | [Nursing Assistant - Providence Alaska Medical Center](https://nursingjobs.now/jobs/providence/nursing-assistant-providence-alaska-medical-center?utm_source=github&utm_medium=cna-jobs-list) | $19.4-$27.9/hr | Nov 19 |
+| Providence | [Nursing Assistant - Constant Observer](https://nursingjobs.now/jobs/providence/nursing-assistant-constant-observer?utm_source=github&utm_medium=cna-jobs-list) | $19.4-$29.08/hr | Aug 26 |
+| Providence | [Nursing Assistant - Nursing Resource Pool - Temporary](https://nursingjobs.now/jobs/providence/nursing-assistant-nursing-resource-pool-temporary?utm_source=github&utm_medium=cna-jobs-list) | $19.4-$29.08/hr | Jul 23 |
 | PACS Group | [CNA](https://nursingjobs.now/jobs/pacs-group/cna?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 30 |
 | Alaska Native Tribal Health Consortium | [Certified Nursing Assistant I, II, or III - Internal Medicine Inpatient](https://nursingjobs.now/jobs/alaska-native-tribal-health-consortium/certified-nursing-assistant-i-ii-or-iii-internal-medicine-inpatient?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 29 |
 | Providence | [CNA - St Elias](https://nursingjobs.now/jobs/providence/cna-st-elias?utm_source=github&utm_medium=cna-jobs-list) | $21.16-$32.37/hr | Dec 29 |

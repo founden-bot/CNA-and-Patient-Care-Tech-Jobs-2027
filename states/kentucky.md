@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Kentucky (2027)"
-description: "209 open CNA and patient care technician jobs in Kentucky, at Baptist Health (Kentucky), St. Elizabeth Healthcare, Ephraim McDowell Health and others, with the pay each posting states. Updated every day."
+description: "209 open CNA and patient care technician jobs in Kentucky, at Baptist Health (Kentucky), Ephraim McDowell Health, St. Elizabeth Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Kentucky (2027)

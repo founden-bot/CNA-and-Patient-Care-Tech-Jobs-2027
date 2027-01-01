@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Vermont (2027)"
-description: "52 open CNA and patient care technician jobs in Vermont, at Rutland Regional Medical Center, Triage Staffing, Benchmark Senior Living and others, with the pay each posting states. Updated every day."
+description: "52 open CNA and patient care technician jobs in Vermont, at Central Vermont Medical Center, Rutland Regional Medical Center, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Vermont (2027)

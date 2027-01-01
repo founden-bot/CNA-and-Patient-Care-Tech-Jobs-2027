@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Colorado (2027)"
-description: "369 open CNA and patient care technician jobs in Colorado, at AdventHealth, CommonSpirit Health, Cogir Management, USA and others, with the pay each posting states. Updated every day."
+description: "369 open CNA and patient care technician jobs in Colorado, at AdventHealth, Banner Health, Brookdale Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Colorado (2027)
@@ -21,8 +21,8 @@ Every open job by city area, with pay and employers: [Denver, CO](https://nursin
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Lakewood, Aurora and 13 more, CO |  | Dec 31 |
 | BAYADA Home Health Care | [Certified Nurse Aide's - CNA's Private Home Care Clients](https://nursingjobs.now/jobs/bayada/certified-nurse-aide-s-cna-s-private-home-care-clients?utm_source=github&utm_medium=cna-jobs-list) | Castle Rock and Littleton, CO |  | Dec 23 |
+| Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Lakewood, Aurora and 13 more, CO |  | Dec 31 |
 | Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) | Meeker, CO |  | Dec 31 |
 | Brookdale Senior Living | [Medication Technician](https://nursingjobs.now/jobs/brookdale-senior-living/medication-technician?utm_source=github&utm_medium=cna-jobs-list) | Littleton, Colorado Springs and 5 more, CO |  | Dec 30 |
 | Brookdale Senior Living | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/brookdale-senior-living/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Colorado Springs and Englewood, CO |  | Dec 30 |

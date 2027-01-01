@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Hawaii (2027)"
-description: "205 open CNA and patient care technician jobs in Hawaii, at Adventist Health, Hawaii Health Systems, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
+description: "205 open CNA and patient care technician jobs in Hawaii, at Adventist Health, Hawaii Health Systems, Aegis Therapies and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Hawaii (2027)

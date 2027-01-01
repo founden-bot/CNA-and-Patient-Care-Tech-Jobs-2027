@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Nevada (2027)"
-description: "128 open CNA and patient care technician jobs in Nevada, at PACS Group, BAYADA Home Health Care, DaVita and others, with the pay each posting states. Updated every day."
+description: "128 open CNA and patient care technician jobs in Nevada, at Universal Health Services, Nursa, PACS Group and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Nevada (2027)

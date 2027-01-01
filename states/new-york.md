@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in New York (2027)"
-description: "863 open CNA and patient care technician jobs in New York, at Rochester Regional Health, Northwell Health, Right at Home Westchester and others, with the pay each posting states. Updated every day."
+description: "863 open CNA and patient care technician jobs in New York, at Rochester Regional Health, Northwell Health, Brookdale Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in New York (2027)

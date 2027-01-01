@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Indiana (2027)"
-description: "621 open CNA and patient care technician jobs in Indiana, at Parkview Health, Good Samaritan Hospital (Vincennes), Trinity Health and others, with the pay each posting states. Updated every day."
+description: "621 open CNA and patient care technician jobs in Indiana, at Parkview Health, CHS (Community Health Systems), Life Care Centers of America and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Indiana (2027)

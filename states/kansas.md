@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Kansas (2027)"
-description: "270 open CNA and patient care technician jobs in Kansas, at The University of Kansas Health System, Brookdale Senior Living, ClearSky Health and others, with the pay each posting states. Updated every day."
+description: "270 open CNA and patient care technician jobs in Kansas, at The University of Kansas Health System, AdventHealth, Brookdale Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Kansas (2027)

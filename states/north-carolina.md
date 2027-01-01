@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in North Carolina (2027)"
-description: "873 open CNA and patient care technician jobs in North Carolina, at Duke Health, Cone Health, Brookdale Senior Living and others, with the pay each posting states. Updated every day."
+description: "873 open CNA and patient care technician jobs in North Carolina, at Cone Health, Duke Health, Brookdale Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in North Carolina (2027)

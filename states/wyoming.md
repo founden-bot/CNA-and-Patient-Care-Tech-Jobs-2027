@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Wyoming (2027)"
-description: "43 open CNA and patient care technician jobs in Wyoming, at Symbii Home Health, Village Caregiving, Triage Staffing and others, with the pay each posting states. Updated every day."
+description: "43 open CNA and patient care technician jobs in Wyoming, at Banner Health, Village Caregiving, Cody Regional Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Wyoming (2027)

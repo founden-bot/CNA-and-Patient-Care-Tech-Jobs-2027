@@ -14,7 +14,6 @@ description: "Open CNA and patient care technician jobs at BAYADA Home Health Ca
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Certified Nurse Aide's - CNA's Private Home Care Clients](https://nursingjobs.now/jobs/bayada/certified-nurse-aide-s-cna-s-private-home-care-clients?utm_source=github&utm_medium=cna-jobs-list) | Castle Rock and Littleton, CO |  | Dec 23 |
-| [DCW/ Direct Care Worker and CNA/ Certified Nursing Assistant](https://nursingjobs.now/jobs/bayada/dcw-direct-care-worker-and-cna-certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Tucson, AZ | $16.50/hr | Dec 23 |
 | [Advanced PCA/Caregiver/Home Health Aide/CNA](https://nursingjobs.now/jobs/bayada/advanced-pca-caregiver-home-health-aide-cna?utm_source=github&utm_medium=cna-jobs-list) | Marshfield, MO | $16.00/hr | Dec 30 |
 | [Certified Nursing Assistant -Home Care Aide](https://nursingjobs.now/jobs/bayada/certified-nursing-assistant-home-care-aide?utm_source=github&utm_medium=cna-jobs-list) | Longboat Key, FL | $17-19/hour | Dec 30 |
 | [Home Care Assistant – HHA, CNA](https://nursingjobs.now/jobs/bayada/home-care-assistant-hha-cna?utm_source=github&utm_medium=cna-jobs-list) | Lakewood Ranch, FL | $17-19/hour | Dec 30 |
@@ -28,6 +27,7 @@ description: "Open CNA and patient care technician jobs at BAYADA Home Health Ca
 | [Home Health Aide or Certified Nursing Assistant](https://nursingjobs.now/jobs/bayada/home-health-aide-or-certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Wilmington, DE |  | Dec 29 |
 | [CNA/Personal Care Attendant (PCA) / Caregiver](https://nursingjobs.now/jobs/bayada/cna-personal-care-attendant-pca-caregiver?utm_source=github&utm_medium=cna-jobs-list) | Las Vegas, NV |  | Dec 24 |
 | [CNA/Personal Support Assistant - Special Needs Caregiver](https://nursingjobs.now/jobs/bayada/cna-personal-support-assistant-special-needs-caregiver?utm_source=github&utm_medium=cna-jobs-list) | Lihue, HI | $21/Hour | Dec 24 |
+| [DCW/ Direct Care Worker and CNA/ Certified Nursing Assistant](https://nursingjobs.now/jobs/bayada/dcw-direct-care-worker-and-cna-certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Tucson, AZ | $16.50/hr | Dec 23 |
 | [Certified Nursing Assistant (CNA) - Home Care](https://nursingjobs.now/jobs/bayada/certified-nursing-assistant-cna-home-care?utm_source=github&utm_medium=cna-jobs-list) | Dover and Ocean View, DE | $17-$20/hr | Dec 21 |
 | [Home Care Aide/PCA/CNA](https://nursingjobs.now/jobs/bayada/home-care-aide-pca-cna?utm_source=github&utm_medium=cna-jobs-list) | Rutherfordton, NC | $16.50 PER HOUR | Dec 21 |
 | [PCA's /Certified CNA for Home Care](https://nursingjobs.now/jobs/bayada/pca-s-certified-cna-for-home-care?utm_source=github&utm_medium=cna-jobs-list) | Forest City, NC | $19 / HOUR | Dec 21 |

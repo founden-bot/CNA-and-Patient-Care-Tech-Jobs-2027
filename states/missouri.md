@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Missouri (2027)"
-description: "565 open CNA and patient care technician jobs in Missouri, at PACS Group, CHS (Community Health Systems), BJC HealthCare and others, with the pay each posting states. Updated every day."
+description: "565 open CNA and patient care technician jobs in Missouri, at CHS (Community Health Systems), BJC HealthCare, Freeman Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Missouri (2027)
