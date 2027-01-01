@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Oklahoma (2027)"
-description: "232 open CNA and patient care technician jobs in Oklahoma, at ComForCare, Right at Home Edmond, INTEGRIS Health and others, with the pay each posting states. Updated every day."
+description: "232 open CNA and patient care technician jobs in Oklahoma, at ComForCare, Ardent Health, Comfort Keepers and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Oklahoma (2027)

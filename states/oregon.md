@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Oregon (2027)"
-description: "279 open CNA and patient care technician jobs in Oregon, at Brookdale Senior Living, Providence, Cogir Management, USA and others, with the pay each posting states. Updated every day."
+description: "279 open CNA and patient care technician jobs in Oregon, at Brookdale Senior Living, Cogir Management, USA, Providence and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Oregon (2027)

@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Pennsylvania (2027)"
-description: "938 open CNA and patient care technician jobs in Pennsylvania, at UPMC, Pleasant View Retirement Community, Geisinger and others, with the pay each posting states. Updated every day."
+description: "938 open CNA and patient care technician jobs in Pennsylvania, at UPMC, Geisinger, Pleasant View Retirement Community and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Pennsylvania (2027)

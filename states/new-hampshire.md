@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in New Hampshire (2027)"
-description: "247 open CNA and patient care technician jobs in New Hampshire, at Whole Hearted Home Care, Covenant Health (New England), Benchmark Senior Living and others, with the pay each posting states. Updated every day."
+description: "247 open CNA and patient care technician jobs in New Hampshire, at Whole Hearted Home Care, Benchmark Senior Living, Covenant Health (New England) and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in New Hampshire (2027)

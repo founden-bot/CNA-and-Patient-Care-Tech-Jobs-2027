@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Colorado (2027)"
-description: "355 open CNA and patient care technician jobs in Colorado, at AdventHealth, Christian Living Communities, Innovative Renal Care and others, with the pay each posting states. Updated every day."
+description: "355 open CNA and patient care technician jobs in Colorado, at AdventHealth, Banner Health, Christian Living Communities and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Colorado (2027)

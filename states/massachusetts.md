@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Massachusetts (2027)"
-description: "780 open CNA and patient care technician jobs in Massachusetts, at Beth Israel Lahey Health, Tufts Medicine, SYNERGY HomeCare (Holbrook, MA) and others, with the pay each posting states. Updated every day."
+description: "780 open CNA and patient care technician jobs in Massachusetts, at Beth Israel Lahey Health, Tufts Medicine, Concentric Healthcare Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Massachusetts (2027)

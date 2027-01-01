@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Illinois (2027)"
-description: "791 open CNA and patient care technician jobs in Illinois, at Shirley Ryan AbilityLab, Endeavor Health, CareDiem Home Care and others, with the pay each posting states. Updated every day."
+description: "791 open CNA and patient care technician jobs in Illinois, at Shirley Ryan AbilityLab, AdventHealth, BJC HealthCare and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Illinois (2027)

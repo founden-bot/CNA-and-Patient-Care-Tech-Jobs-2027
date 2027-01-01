@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Idaho (2027)"
-description: "95 open CNA and patient care technician jobs in Idaho, at Prime Time Healthcare, Nursa, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
+description: "95 open CNA and patient care technician jobs in Idaho, at Fresenius Medical Care, Nursa, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Idaho (2027)

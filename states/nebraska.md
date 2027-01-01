@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Nebraska (2027)"
-description: "275 open CNA and patient care technician jobs in Nebraska, at Sanford Health, Nebraska Medicine, Right at Home Northeast & Central Nebraska and others, with the pay each posting states. Updated every day."
+description: "275 open CNA and patient care technician jobs in Nebraska, at Sanford Health, Avera Health, Bryan Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Nebraska (2027)

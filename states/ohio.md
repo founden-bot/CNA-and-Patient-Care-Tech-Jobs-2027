@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Ohio (2027)"
-description: "695 open CNA and patient care technician jobs in Ohio, at Cleveland Clinic, Brookdale Senior Living, The Christ Hospital Health Network and others, with the pay each posting states. Updated every day."
+description: "695 open CNA and patient care technician jobs in Ohio, at Cleveland Clinic, Brookdale Senior Living, Cincinnati Children's Hospital Medical Center and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Ohio (2027)

@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Mississippi (2027)"
-description: "169 open CNA and patient care technician jobs in Mississippi, at Memorial Health System (Gulfport), Right at Home Mississippi Gulf Coast, MS, Right at Home Mississippi Delta and others, with the pay each posting states. Updated every day."
+description: "169 open CNA and patient care technician jobs in Mississippi, at Memorial Health System (Gulfport), Right at Home Mississippi Gulf Coast, MS, Baptist Memorial Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Mississippi (2027)

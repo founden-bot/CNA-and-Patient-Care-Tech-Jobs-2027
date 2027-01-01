@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Alabama (2027)"
-description: "163 open CNA and patient care technician jobs in Alabama, at Helping Hearts USA, Infirmary Health, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
+description: "163 open CNA and patient care technician jobs in Alabama, at Helping Hearts USA, CHS (Community Health Systems), Infirmary Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Alabama (2027)

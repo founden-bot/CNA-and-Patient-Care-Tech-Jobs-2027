@@ -1,11 +1,11 @@
 ---
 title: "Med Aide Jobs (2027)"
-description: "133 open jobs whose title says Med aide, with the place and the pay each posting states. Updated every day."
+description: "134 open jobs whose title says Med aide, with the place and the pay each posting states. Updated every day."
 ---
 
 # Med Aide Jobs (2027)
 
-**133 open jobs whose title names this work, in 41 states. Updated Jan 1, 2027.**
+**134 open jobs whose title names this work, in 41 states. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -15,6 +15,8 @@ Every open job by city area, with pay and employers: [Indianapolis, IN](https://
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Liberty Healthcare Management | [Medication Technician (CNA) - The Kempton](https://nursingjobs.now/jobs/liberty-healthcare-management/medication-technician-cna-the-kempton?utm_source=github&utm_medium=cna-jobs-list) | Wilmington, NC |  | Dec 31 |
+| Liberty Healthcare Management | [Medication Technician (CNA) - Templeton of Cary](https://nursingjobs.now/jobs/liberty-healthcare-management/medication-technician-cna-templeton-of-cary?utm_source=github&utm_medium=cna-jobs-list) | Cary, NC |  | Dec 30 |
 | Charter Senior Living | [Certified Kentucky Medication Aide KMA CMA](https://nursingjobs.now/jobs/charter-senior-living/certified-kentucky-medication-aide-kma-cma?utm_source=github&utm_medium=cna-jobs-list) | Paducah, KY | $18-$22/hr | Dec 15 |
 | Sanford Health | [CMA - Certified Medication Assistant - PT Days](https://nursingjobs.now/jobs/sanford-health/cma-certified-medication-assistant-pt-days?utm_source=github&utm_medium=cna-jobs-list) | Bloomfield and Auburn, NE | $18.50-$28/hr | Dec 15 |
 | Charter Senior Living | [Certified Medication Aide](https://nursingjobs.now/jobs/charter-senior-living/certified-medication-aide?utm_source=github&utm_medium=cna-jobs-list) | Sioux City, IA | $17-$19/hr | Dec 3 |
@@ -38,7 +40,6 @@ Every open job by city area, with pay and employers: [Indianapolis, IN](https://
 | Frontline Management | [Advanced Certified Medication Aide (ACMA)](https://nursingjobs.now/jobs/frontline-management/advanced-certified-medication-aide-acma?utm_source=github&utm_medium=cna-jobs-list) | Lawton, OK |  | Dec 31 |
 | HRW Companies | [Level One Med Aide](https://nursingjobs.now/jobs/hrw-companies/level-one-med-aide?utm_source=github&utm_medium=cna-jobs-list) | Seneca, Carl Junction and 2 more, MO |  | Dec 31 |
 | Harmony Senior Services | [Medication Tech (Med Tech) / Full-Time / 3p-11p](https://nursingjobs.now/jobs/harmony-senior-services/medication-tech-med-tech-full-time-3p-11p?utm_source=github&utm_medium=cna-jobs-list) | Roanoke, VA |  | Dec 31 |
-| Liberty Healthcare Management | [Medication Technician (CNA) - The Kempton](https://nursingjobs.now/jobs/liberty-healthcare-management/medication-technician-cna-the-kempton?utm_source=github&utm_medium=cna-jobs-list) | Wilmington, NC |  | Dec 31 |
 | MBK Senior Living | [PT Evening QMAP - Friday & Saturday (4PM-8.30PM)](https://nursingjobs.now/jobs/mbk-senior-living/pt-evening-qmap-friday-saturday-4pm-8-30pm?utm_source=github&utm_medium=cna-jobs-list) | Loveland: Seven Lakes, CO | $ 21.00 - $ 22.00 Per hour | Dec 31 |
 | Nursa | [Per Diem QMAP - Assisted Living $19.50 per hour - Lakewood Molholm/Two Creeks, CO](https://nursingjobs.now/jobs/nursa/per-diem-qmap-assisted-living-19-50-per-hour-lakewood-molholm-two-creeks-co?utm_source=github&utm_medium=cna-jobs-list) | Lakewood Molholm/Two Creeks, CO | $19.5/hr | Dec 31 |
 | Oakmont Senior Living | [Medication Technician- Med Tech](https://nursingjobs.now/jobs/oakmont-senior-living/medication-technician-med-tech?utm_source=github&utm_medium=cna-jobs-list) | El Dorado Hills, Fair Oaks and 8 more, CA |  | Dec 31 |

@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in New York (2027)"
-description: "855 open CNA and patient care technician jobs in New York, at Malone Healthcare, Rochester Regional Health, Northwell Health and others, with the pay each posting states. Updated every day."
+description: "855 open CNA and patient care technician jobs in New York, at Malone Healthcare, Northwell Health, Rochester Regional Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in New York (2027)

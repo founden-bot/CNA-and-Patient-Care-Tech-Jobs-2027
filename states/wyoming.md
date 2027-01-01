@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Wyoming (2027)"
-description: "43 open CNA and patient care technician jobs in Wyoming, at Cheyenne Regional Medical Center, Symbii Home Health, Banner Health and others, with the pay each posting states. Updated every day."
+description: "43 open CNA and patient care technician jobs in Wyoming, at Banner Health, Cheyenne Regional Medical Center, Cody Regional Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Wyoming (2027)

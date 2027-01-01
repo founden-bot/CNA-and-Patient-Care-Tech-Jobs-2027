@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Wisconsin (2027)"
-description: "398 open CNA and patient care technician jobs in Wisconsin, at Mayo Clinic, Ascension, United Pioneer Home and others, with the pay each posting states. Updated every day."
+description: "398 open CNA and patient care technician jobs in Wisconsin, at Mayo Clinic, Ascension, Aspirus Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Wisconsin (2027)
@@ -17,10 +17,12 @@ By city: [Madison](../cities/madison-wi.md) (11), [Eau Claire](../cities/eau-cla
 
 Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=cna-jobs-list) (183), [Madison, WI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/madison-wi?utm_source=github&utm_medium=cna-jobs-list) (64), [Milwaukee, WI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/milwaukee-wi?utm_source=github&utm_medium=cna-jobs-list) (59), [Duluth, MN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/duluth-mn?utm_source=github&utm_medium=cna-jobs-list) (46), [Wausau, WI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/wausau-wi?utm_source=github&utm_medium=cna-jobs-list) (27), [Appleton, WI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/appleton-wi?utm_source=github&utm_medium=cna-jobs-list) (15), [Oshkosh, WI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/oshkosh-wi?utm_source=github&utm_medium=cna-jobs-list) (14), [Kenosha, WI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/kenosha-wi?utm_source=github&utm_medium=cna-jobs-list) (13), [Fond du Lac, WI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/fond-du-lac-wi?utm_source=github&utm_medium=cna-jobs-list) (11), [Green Bay, WI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/green-bay-wi?utm_source=github&utm_medium=cna-jobs-list) (11), [Janesville, WI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/janesville-wi?utm_source=github&utm_medium=cna-jobs-list) (10), [Racine, WI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/racine-wi?utm_source=github&utm_medium=cna-jobs-list) (6), [Sheboygan, WI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/sheboygan-wi?utm_source=github&utm_medium=cna-jobs-list) (5).
 
-**329 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.50 and $23.88, with $21.29 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/wisconsin?utm_source=github&utm_medium=cna-jobs-list).
+**329 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.50 and $23.88, with $21.29 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/wisconsin?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Burnett Medical Center | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/burnett-medical-center/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Grantsburg, WI |  | Nov 13 |
+| Burnett Medical Center | [Certified Nursing Assistant](https://nursingjobs.now/jobs/burnett-medical-center/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Grantsburg, WI |  | Aug 26 |
 | Converdia Health Staffing | [Travel CNA - LTC](https://nursingjobs.now/jobs/converdia-health-staffing/travel-cna-ltc?utm_source=github&utm_medium=cna-jobs-list) | Marshfield, WI | $536-$1,358/wk | Jan 1 |
 | Talent4Health | [Travel CNA](https://nursingjobs.now/jobs/talent4health/travel-cna?utm_source=github&utm_medium=cna-jobs-list) | Rhinelander and Portage, WI | $920-$1,581/wk | Jan 1 |
 | Convergence Medical Staffing | [Travel CNA - Long Term Care](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-cna-long-term-care?utm_source=github&utm_medium=cna-jobs-list) | New Lisbon, WI | $999-$1,551/wk | Jan 1 |

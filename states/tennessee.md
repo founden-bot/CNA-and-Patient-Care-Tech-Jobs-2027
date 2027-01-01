@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Tennessee (2027)"
-description: "322 open CNA and patient care technician jobs in Tennessee, at LifePoint Health, Ascension, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "322 open CNA and patient care technician jobs in Tennessee, at Ascension, LifePoint Health, Baptist Memorial Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Tennessee (2027)

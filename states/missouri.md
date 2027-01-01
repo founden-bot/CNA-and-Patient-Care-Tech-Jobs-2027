@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Missouri (2027)"
-description: "568 open CNA and patient care technician jobs in Missouri, at Mercy, MU Health Care, Presbyterian Manors of Mid-America and others, with the pay each posting states. Updated every day."
+description: "568 open CNA and patient care technician jobs in Missouri, at Mercy, BJC HealthCare, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Missouri (2027)

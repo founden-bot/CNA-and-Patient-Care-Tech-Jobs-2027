@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Arizona (2027)"
-description: "281 open CNA and patient care technician jobs in Arizona, at CHS (Community Health Systems), Cogir Management, USA, PACS Group and others, with the pay each posting states. Updated every day."
+description: "281 open CNA and patient care technician jobs in Arizona, at CHS (Community Health Systems), Cogir Management, USA, AdvisaCare and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Arizona (2027)

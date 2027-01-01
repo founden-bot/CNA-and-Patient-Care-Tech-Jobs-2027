@@ -5,7 +5,7 @@ description: "Open CNA and patient care technician jobs at Sanford Health, with 
 
 # Sanford Health: CNA and patient care technician jobs (2027)
 
-**46 open CNA and patient care technician jobs at Sanford Health, from its own job site. Updated Jan 1, 2027.** [Sanford Health on NursingJobs.Now](https://nursingjobs.now/employers/sanford-health?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**45 open CNA and patient care technician jobs at Sanford Health, from its own job site. Updated Jan 1, 2027.** [Sanford Health on NursingJobs.Now](https://nursingjobs.now/employers/sanford-health?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -21,7 +21,6 @@ description: "Open CNA and patient care technician jobs at Sanford Health, with 
 | [CNA - Certified Nursing Assistant - PT Days](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-pt-days?utm_source=github&utm_medium=cna-jobs-list) | Alma, Syracuse and 1 more, NE | $17-$25.50/hr | Dec 22 |
 | [CNA - Part Time Evenings](https://nursingjobs.now/jobs/sanford-health/cna-part-time-evenings?utm_source=github&utm_medium=cna-jobs-list) | Larimore and Mandan, ND | $19-$29.50/hr | Dec 18 |
 | [CNA - PT Evenings - Cedar Lake Village - AL](https://nursingjobs.now/jobs/sanford-health/cna-pt-evenings-cedar-lake-village-al?utm_source=github&utm_medium=cna-jobs-list) | Olathe, KS | $17.00 - $25.50/hour | Dec 17 |
-| [CNA - Certified Nursing Assistant - Bath Aide - PT Days - Woodland](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-bath-aide-pt-days-woodland?utm_source=github&utm_medium=cna-jobs-list) | Brainerd, MN | $24.11 - $29.50/hour | Dec 16 |
 | [CNA - Certified Nursing Assistant - PT Evenings - Woodland](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-pt-evenings-woodland?utm_source=github&utm_medium=cna-jobs-list) | Brainerd, MN | $24.11 - $29.50/hour | Dec 16 |
 | [CMA - Certified Medication Assistant - PT Days](https://nursingjobs.now/jobs/sanford-health/cma-certified-medication-assistant-pt-days?utm_source=github&utm_medium=cna-jobs-list) | Bloomfield and Auburn, NE | $18.50-$28/hr | Dec 15 |
 | [Senior CNA / Certified Nursing Assistant - FT - Evenings](https://nursingjobs.now/jobs/sanford-health/senior-cna-certified-nursing-assistant-ft-evenings?utm_source=github&utm_medium=cna-jobs-list) | Tyndall, SD | $19.00 - $25.50/hour | Dec 15 |

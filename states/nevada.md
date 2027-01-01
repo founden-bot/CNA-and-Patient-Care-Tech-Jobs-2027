@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Nevada (2027)"
-description: "124 open CNA and patient care technician jobs in Nevada, at PACS Group, DaVita, Nursa and others, with the pay each posting states. Updated every day."
+description: "124 open CNA and patient care technician jobs in Nevada, at Chapters Health System, DaVita, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Nevada (2027)

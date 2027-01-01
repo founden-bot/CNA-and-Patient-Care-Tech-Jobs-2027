@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in California (2027)"
-description: "832 open CNA and patient care technician jobs in California, at Providence, Compassus, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "832 open CNA and patient care technician jobs in California, at Providence, Adventist Health, Cedars-Sinai and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in California (2027)

@@ -11,17 +11,19 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New CNA and patient care technician jobs in Michigan by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=MI&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Bad Axe](../cities/bad-axe-mi.md) (9), [Grand Rapids](../cities/grand-rapids-mi.md) (7), [Ann Arbor](../cities/ann-arbor-mi.md) (6), [Traverse City](../cities/traverse-city-mi.md) (6)
+By city: [Bad Axe](../cities/bad-axe-mi.md) (9), [Grand Rapids](../cities/grand-rapids-mi.md) (9), [Ann Arbor](../cities/ann-arbor-mi.md) (6), [Traverse City](../cities/traverse-city-mi.md) (6)
 
 ## Certified nursing assistants
 
 Every open job by city area, with pay and employers: [Detroit, MI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/detroit-mi?utm_source=github&utm_medium=cna-jobs-list) (154), [Traverse City, MI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/traverse-city-mi?utm_source=github&utm_medium=cna-jobs-list) (47), [Grand Rapids, MI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/grand-rapids-mi?utm_source=github&utm_medium=cna-jobs-list) (46), [South Bend, IN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/south-bend-in?utm_source=github&utm_medium=cna-jobs-list) (31), [Lansing, MI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lansing-mi?utm_source=github&utm_medium=cna-jobs-list) (12), [Jackson, MI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/jackson-mi?utm_source=github&utm_medium=cna-jobs-list) (10), [Ann Arbor, MI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/ann-arbor-mi?utm_source=github&utm_medium=cna-jobs-list) (8), [Flint, MI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/flint-mi?utm_source=github&utm_medium=cna-jobs-list) (7), [Muskegon, MI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/muskegon-mi?utm_source=github&utm_medium=cna-jobs-list) (7).
 
-**348 open in Michigan. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.50 and $22.00, with $19.00 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/michigan?utm_source=github&utm_medium=cna-jobs-list).
+**348 open in Michigan. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.50 and $22.00, with $19.00 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/michigan?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Residential Home Health and Hospice | [Hospice Certified Nursing Assistant](https://nursingjobs.now/jobs/residential-home-health-and-hospice/hospice-certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | West Bloomfield Township, MI |  | Dec 21 |
+| Emmanuel Hospice | [Hospice Aide (CNA), Full Time- Montcalm County Sign-On Bonus](https://nursingjobs.now/jobs/emmanuel-hospice/hospice-aide-cna-full-time-montcalm-county-sign-on-bonus?utm_source=github&utm_medium=cna-jobs-list) | Grand Rapids, MI | $20-$24/hr | Dec 18 |
+| Emmanuel Hospice | [Hospice Aide (CNA), Full Time- Ottawa County Sign-On Bonus](https://nursingjobs.now/jobs/emmanuel-hospice/hospice-aide-cna-full-time-ottawa-county-sign-on-bonus?utm_source=github&utm_medium=cna-jobs-list) | Grand Rapids, MI | $20-$24/hr | Nov 4 |
 | Voca Healthcare | [Travel CNA - Long Term Care](https://nursingjobs.now/jobs/voca-healthcare/travel-cna-long-term-care?utm_source=github&utm_medium=cna-jobs-list) | Bad Axe, MI | $31.40-$41.71/hr | Jan 1 |
 | Converdia Health Staffing | [Travel CNA - LTC](https://nursingjobs.now/jobs/converdia-health-staffing/travel-cna-ltc?utm_source=github&utm_medium=cna-jobs-list) | Bad Axe, MI | $536-$1,358/wk | Jan 1 |
 | Talent4Health | [Travel CNA - Long Term Care](https://nursingjobs.now/jobs/talent4health/travel-cna-long-term-care?utm_source=github&utm_medium=cna-jobs-list) | Bad Axe, MI | $1,075-$1,502/wk | Jan 1 |

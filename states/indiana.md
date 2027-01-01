@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Indiana (2027)"
-description: "626 open CNA and patient care technician jobs in Indiana, at Union Health, Good Samaritan Hospital (Vincennes), Life Care Centers of America and others, with the pay each posting states. Updated every day."
+description: "626 open CNA and patient care technician jobs in Indiana, at Ascension, CHS (Community Health Systems), Deaconess Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Indiana (2027)

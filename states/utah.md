@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Utah (2027)"
-description: "141 open CNA and patient care technician jobs in Utah, at Intermountain Health, ComForCare, MBK Senior Living and others, with the pay each posting states. Updated every day."
+description: "141 open CNA and patient care technician jobs in Utah, at Intermountain Health, Assisting Hands Home Care, ComForCare and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Utah (2027)
@@ -21,7 +21,6 @@ Every open job by city area, with pay and employers: [Salt Lake City, UT](https:
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Prairie Band, LLC & Subsidiaries | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/prairie-band-llc-and-subsidiaries/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Fort Duchesne, UT |  | Dec 14 |
 | Talent4Health | [Travel CNA - Med/Surg](https://nursingjobs.now/jobs/talent4health/travel-cna-med-surg?utm_source=github&utm_medium=cna-jobs-list) | Salt Lake City, UT | $672-$1,493/wk | Jan 1 |
 | Intermountain Health | [Home Services Aide (CNA) Senior - Heber Utah Area](https://nursingjobs.now/jobs/intermountain-health/home-services-aide-cna-senior-heber-utah-area?utm_source=github&utm_medium=cna-jobs-list) | Heber, UT | $19.50 - $26.48/hour | Dec 31 |
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Long Term Care, Skilled Nursing $22.88 per hour - Salt Lake City, UT](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-long-term-care-skilled-nursing-22-88-per-hour?utm_source=github&utm_medium=cna-jobs-list) | Salt Lake City, UT | $22.88/hr | Dec 31 |
@@ -43,6 +42,7 @@ Every open job by city area, with pay and employers: [Salt Lake City, UT](https:
 | Enhabit Home Health & Hospice | [Hospice CNA - PRN](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/hospice-cna-prn?utm_source=github&utm_medium=cna-jobs-list) | Logan and Heber, UT |  | Dec 16 |
 | CommonSpirit Health | [CNA Medical Surgical](https://nursingjobs.now/jobs/commonspirit-health/cna-medical-surgical?utm_source=github&utm_medium=cna-jobs-list) | West Jordan, Lehi and 1 more, UT | $17-$28.13/hr | Dec 15 |
 | Valley Behavioral Health | [Medication Technician / Supportive Housing Services](https://nursingjobs.now/jobs/valley-behavioral-health/medication-technician-supportive-housing-services?utm_source=github&utm_medium=cna-jobs-list) | Salt Lake City, UT | $18-$20.25/hr | Dec 14 |
+| Prairie Band, LLC & Subsidiaries | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/prairie-band-llc-and-subsidiaries/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Fort Duchesne, UT |  | Dec 14 |
 | MBK Senior Living | [CNA-Caregiver -PM shift - Part time](https://nursingjobs.now/jobs/mbk-senior-living/cna-caregiver-pm-shift-part-time?utm_source=github&utm_medium=cna-jobs-list) | Utah |  | Dec 14 |
 | Abbington Senior Living | [CNA Coordinator (CNA) - Abbington Manor Assisted Living in Lehi](https://nursingjobs.now/jobs/abbington-senior-living/cna-coordinator-cna-abbington-manor-assisted-living-in-lehi?utm_source=github&utm_medium=cna-jobs-list) | Lehi, UT |  | Dec 11 |
 | CommonSpirit Health | [CNA Surgery](https://nursingjobs.now/jobs/commonspirit-health/cna-surgery?utm_source=github&utm_medium=cna-jobs-list) | West Jordan, UT | $17-$23.34/hr | Dec 11 |

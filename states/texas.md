@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Texas (2027)"
-description: "1,034 open CNA and patient care technician jobs in Texas, at Brookdale Senior Living, Ascension, Copperfield Healthcare and Rehabilitation and others, with the pay each posting states. Updated every day."
+description: "1,034 open CNA and patient care technician jobs in Texas, at Ascension, Brookdale Senior Living, AdventHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Texas (2027)

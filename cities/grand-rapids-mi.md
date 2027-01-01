@@ -1,11 +1,11 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Grand Rapids, MI (2027)"
-description: "7 open CNA and patient care technician jobs in Grand Rapids, Michigan, with the pay each posting states. Updated every day."
+description: "9 open CNA and patient care technician jobs in Grand Rapids, Michigan, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Grand Rapids, MI (2027)
 
-**7 open CNA and patient care technician jobs in Grand Rapids, MI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 46 certified nursing assistant jobs in the Grand Rapids, MI area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/grand-rapids-mi?utm_source=github&utm_medium=cna-jobs-list) and [all 62 patient care technician jobs in the Grand Rapids, MI area](https://nursingjobs.now/occupations/patient-care-technician/in/grand-rapids-mi?utm_source=github&utm_medium=cna-jobs-list).
+**9 open CNA and patient care technician jobs in Grand Rapids, MI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 46 certified nursing assistant jobs in the Grand Rapids, MI area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/grand-rapids-mi?utm_source=github&utm_medium=cna-jobs-list) and [all 62 patient care technician jobs in the Grand Rapids, MI area](https://nursingjobs.now/occupations/patient-care-technician/in/grand-rapids-mi?utm_source=github&utm_medium=cna-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,8 @@ description: "7 open CNA and patient care technician jobs in Grand Rapids, Michi
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Emmanuel Hospice | [Hospice Aide (CNA), Full Time- Montcalm County Sign-On Bonus](https://nursingjobs.now/jobs/emmanuel-hospice/hospice-aide-cna-full-time-montcalm-county-sign-on-bonus?utm_source=github&utm_medium=cna-jobs-list) | $20-$24/hr | Dec 18 |
+| Emmanuel Hospice | [Hospice Aide (CNA), Full Time- Ottawa County Sign-On Bonus](https://nursingjobs.now/jobs/emmanuel-hospice/hospice-aide-cna-full-time-ottawa-county-sign-on-bonus?utm_source=github&utm_medium=cna-jobs-list) | $20-$24/hr | Nov 4 |
 | DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) |  | Jan 1 |
 | Corewell Health | [Nurse Tech](https://nursingjobs.now/jobs/corewell-health/nurse-tech?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 31 |
 | Corewell Health | [Nurse Tech Advanced Cardiopulmonary Unit](https://nursingjobs.now/jobs/corewell-health/nurse-tech-advanced-cardiopulmonary-unit?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 31 |

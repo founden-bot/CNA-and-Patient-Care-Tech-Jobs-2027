@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Kansas (2027)"
-description: "274 open CNA and patient care technician jobs in Kansas, at Sanford Health, The University of Kansas Health System, Presbyterian Manors of Mid-America and others, with the pay each posting states. Updated every day."
+description: "274 open CNA and patient care technician jobs in Kansas, at Sanford Health, The University of Kansas Health System, AdventHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Kansas (2027)

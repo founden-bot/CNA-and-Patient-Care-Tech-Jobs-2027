@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Iowa (2027)"
-description: "296 open CNA and patient care technician jobs in Iowa, at University of Iowa Health Care, Trinity Health, Great River Health and others, with the pay each posting states. Updated every day."
+description: "296 open CNA and patient care technician jobs in Iowa, at Trinity Health, University of Iowa Health Care, Great River Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Iowa (2027)
