@@ -5,9 +5,9 @@ description: "6 open CNA and patient care technician jobs in Florence, South Car
 
 # CNA and Patient Care Tech Jobs in Florence, SC (2027)
 
-**6 open CNA and patient care technician jobs in Florence, SC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 27 certified nursing assistant jobs in the Florence, SC area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/florence-sc?utm_source=github&utm_medium=cna-jobs-list) and [all 6 patient care technician jobs in the Florence, SC area](https://nursingjobs.now/occupations/patient-care-technician/in/florence-sc?utm_source=github&utm_medium=cna-jobs-list).
+**6 open CNA and patient care technician jobs in Florence, SC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 27 certified nursing assistant jobs in the Florence, SC area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/florence-sc?utm_source=github&utm_medium=cna-jobs-list) and [all 6 patient care technician jobs in the Florence, SC area](https://nursingjobs.now/occupations/patient-care-technician/in/florence-sc?utm_source=github&utm_medium=cna-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in South Carolina](../states/south-carolina.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=SC&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
 

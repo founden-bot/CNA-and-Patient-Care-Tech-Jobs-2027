@@ -5,9 +5,9 @@ description: "10 open CNA and patient care technician jobs in Lincoln, Nebraska,
 
 # CNA and Patient Care Tech Jobs in Lincoln, NE (2027)
 
-**10 open CNA and patient care technician jobs in Lincoln, NE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 30 certified nursing assistant jobs in the Lincoln, NE area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lincoln-ne?utm_source=github&utm_medium=cna-jobs-list).
+**10 open CNA and patient care technician jobs in Lincoln, NE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 30 certified nursing assistant jobs in the Lincoln, NE area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lincoln-ne?utm_source=github&utm_medium=cna-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Nebraska](../states/nebraska.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=NE&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
 

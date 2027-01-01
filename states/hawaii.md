@@ -1,42 +1,41 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Hawaii (2027)"
-description: "205 open CNA and patient care technician jobs in Hawaii, at Adventist Health, Hawaii Health Systems, Aegis Therapies and others, with the pay each posting states. Updated every day."
+description: "203 open CNA and patient care technician jobs in Hawaii, at Aegis Therapies, Hawaii Health Systems, Adventist Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Hawaii (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New CNA and patient care technician jobs in Hawaii by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=HI&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Honolulu](../cities/honolulu-hi.md) (8), [Kapaa](../cities/kapaa-hi.md) (8), [Kealakekua](../cities/kealakekua-hi.md) (6), [Kailua](../cities/kailua-hi.md) (5), [Kaneohe](../cities/kaneohe-hi.md) (5)
+By city: [Kapaa](../cities/kapaa-hi.md) (8), [Honolulu](../cities/honolulu-hi.md) (7), [Kealakekua](../cities/kealakekua-hi.md) (7)
 
-## Certified nursing assistants
+Every open job by city area, with pay and employers: [Honolulu, HI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/honolulu-hi?utm_source=github&utm_medium=cna-jobs-list) (170).
 
-Every open job by city area, with pay and employers: [Honolulu, HI](https://nursingjobs.now/occupations/certified-nursing-assistant/in/honolulu-hi?utm_source=github&utm_medium=cna-jobs-list) (169).
-
-**200 open in Hawaii. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.00 and $25.50, with $23.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/hawaii?utm_source=github&utm_medium=cna-jobs-list).
+**203 open in Hawaii. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.00 and $25.50, with $23.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/hawaii?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Prime Time Healthcare | [Travel CNA LTC - Kapaa, HI](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-kapaa-hi?utm_source=github&utm_medium=cna-jobs-list) | Kapaa, HI | $1929.6-$2144/wk | Dec 31 |
 | Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Kailua-Kona, Kapolei and 1 more, HI |  | Dec 31 |
-| Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) | Kapaa, HI |  | Dec 31 |
-| Convergence Medical Staffing | [Travel CNA - Long Term Care](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-cna-long-term-care?utm_source=github&utm_medium=cna-jobs-list) | Kealakekua, HI | $999-$1,551/wk | Dec 30 |
-| Clear Choice Resources | [Travel CNA/PCT - LTC](https://nursingjobs.now/jobs/clear-choice-resources/travel-cna-pct-ltc?utm_source=github&utm_medium=cna-jobs-list) | Kapaa, HI |  | Dec 30 |
+| Life Care Centers of America | [Restorative Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/restorative-certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Kailua-Kona, HI |  | Dec 28 |
+| Convergence Medical Staffing | [Travel CNA - Long Term Care](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-cna-long-term-care?utm_source=github&utm_medium=cna-jobs-list) | Kealakekua, HI | $999-$1,551/wk | Jan 1 |
+| Clear Choice Resources | [Travel CNA/PCT - LTC](https://nursingjobs.now/jobs/clear-choice-resources/travel-cna-pct-ltc?utm_source=github&utm_medium=cna-jobs-list) | Kapaa, HI |  | Jan 1 |
+| Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) | Kapaa, HI |  | Jan 1 |
+| Adventist Health | [Unit Associate / Nursing Assistant / Monitor Technician Academy, PT No Benefits, Nights](https://nursingjobs.now/jobs/adventist-health/unit-associate-nursing-assistant-monitor-technician-academy-pt-no-benefits-nights?utm_source=github&utm_medium=cna-jobs-list) | Kailua, HI | $23.37-$30.49/hr | Dec 31 |
+| Senior Helpers | [Certified Nursing Assistant](https://nursingjobs.now/jobs/senior-helpers/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Kapolei, HI |  | Dec 31 |
+| Prime Time Healthcare | [Travel CNA LTC - Kapaa, HI](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-kapaa-hi?utm_source=github&utm_medium=cna-jobs-list) | Kapaa, HI | $1929.6-$2144/wk | Dec 31 |
+| Sanford Health | [CNA - Certified Nursing Assistant - PRN](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn?utm_source=github&utm_medium=cna-jobs-list) | Kaneohe, HI |  | Dec 31 |
 | Always Best Care Senior Services | [Nurse Aide / CNA - Liliha ($21-$30/hr) / Afternoon Shift](https://nursingjobs.now/jobs/always-best-care-senior-services/nurse-aide-cna-liliha-21-30-hr-afternoon-shift?utm_source=github&utm_medium=cna-jobs-list) | Honolulu, HI | $21-$30/hr | Dec 30 |
-| Senior Helpers | [Certified Nursing Assistant](https://nursingjobs.now/jobs/senior-helpers/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Kapolei, HI |  | Dec 29 |
 | Always Best Care Senior Services | [Nurse Aide / CNA - McCully ($21-$30/hr) / Evening Shift](https://nursingjobs.now/jobs/always-best-care-senior-services/nurse-aide-cna-mccully-21-30-hr-evening-shift?utm_source=github&utm_medium=cna-jobs-list) | Honolulu, HI | $21-$30/hr | Dec 29 |
 | Hawaii Health Systems | [Nurse Aide Entry Level](https://nursingjobs.now/jobs/hawaii-health-systems/nurse-aide-entry-level?utm_source=github&utm_medium=cna-jobs-list) | Big Island, HI |  | Dec 29 |
-| Life Care Centers of America | [Restorative Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/restorative-certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Kailua-Kona, HI |  | Dec 28 |
+| Malone Healthcare | [acute care - CNA](https://nursingjobs.now/jobs/malone-healthcare/acute-care-cna?utm_source=github&utm_medium=cna-jobs-list) | Kealakekua, HI |  | Dec 28 |
 | Wellspring One | [Travel CNA: LTC - Kapaa, HI](https://nursingjobs.now/jobs/wellspring-one/travel-cna-ltc-kapaa-hi?utm_source=github&utm_medium=cna-jobs-list) | Kapaa, HI | $2276/wk | Dec 28 |
 | Always Best Care Senior Services | [Nurse Aide / CNA - Haleiwa ($21-$30/hr) / Night Shift](https://nursingjobs.now/jobs/always-best-care-senior-services/nurse-aide-cna-haleiwa-21-30-hr-night-shift?utm_source=github&utm_medium=cna-jobs-list) | Haleiwa, HI | $21-$30/hr | Dec 26 |
-| Malone Healthcare | [acute care - CNA](https://nursingjobs.now/jobs/malone-healthcare/acute-care-cna?utm_source=github&utm_medium=cna-jobs-list) | Kealakekua, HI |  | Dec 24 |
 | BAYADA Home Health Care | [CNA/Personal Support Assistant - Special Needs Caregiver](https://nursingjobs.now/jobs/bayada/cna-personal-support-assistant-special-needs-caregiver?utm_source=github&utm_medium=cna-jobs-list) | Lihue, HI | $21/Hour | Dec 24 |
 | Cross Country Healthcare | [Travel Certified Nursing Assistant - Certified Nurse Assistant - Kapaa, HI](https://nursingjobs.now/jobs/cross-country-healthcare/travel-certified-nursing-assistant-certified-nurse-assistant-kapaa-hi?utm_source=github&utm_medium=cna-jobs-list) | Kapaa, HI | $2178/wk | Dec 23 |
-| Sanford Health | [CNA - Certified Nursing Assistant - PRN](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn?utm_source=github&utm_medium=cna-jobs-list) | Kaneohe, HI |  | Dec 23 |
 | The Plaza Assisted Living | [Resident Care Aides (RCAs) or Certified Nurse Aides (CNAs)](https://nursingjobs.now/jobs/the-plaza-assisted-living/resident-care-aides-rcas-or-certified-nurse-aides-cnas?utm_source=github&utm_medium=cna-jobs-list) | Mililani, Honolulu and 1 more, HI | $17.50 per hour | Dec 23 |
 | Aegis Therapies | [CNA Restorative - PRN](https://nursingjobs.now/jobs/aegis-therapies/cna-restorative-prn?utm_source=github&utm_medium=cna-jobs-list) | Hilo and Kaneohe, HI |  | Dec 21 |
 | Prime Time Healthcare | [Travel CNA LTC - Honolulu, HI](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-honolulu-hi?utm_source=github&utm_medium=cna-jobs-list) | Honolulu, HI | $1616.04-$1795.6/wk | Dec 20 |
@@ -54,22 +53,10 @@ Every open job by city area, with pay and employers: [Honolulu, HI](https://nurs
 | Adventist Health | [Nursing Assistant, Telemetry, PT No Benefits, Day shift](https://nursingjobs.now/jobs/adventist-health/nursing-assistant-telemetry-pt-no-benefits-day-shift?utm_source=github&utm_medium=cna-jobs-list) | Kailua, HI | $20.76-$27.09/hr | Dec 10 |
 | Sanford Health | [CNA - Certified Nursing Assistant - PRN - SNF - Pohai Nani](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn-snf-pohai-nani?utm_source=github&utm_medium=cna-jobs-list) | Kaneohe, HI | $20.50 - $30.75/hour | Dec 10 |
 | The Plaza Assisted Living | [Resident Care Aides (RCAs) or Certified Nurse Aides (CNAs) - Kaneohe](https://nursingjobs.now/jobs/the-plaza-assisted-living/resident-care-aides-rcas-or-certified-nurse-aides-cnas-kaneohe?utm_source=github&utm_medium=cna-jobs-list) | Aiea, Honolulu and 3 more, HI | $17.50 per hour | Dec 8 |
-| Adventist Health | [Unit Associate/Nursing Assistant/Monitor Technician Academy, FT, Days](https://nursingjobs.now/jobs/adventist-health/unit-associate-nursing-assistant-monitor-technician-academy-ft-days?utm_source=github&utm_medium=cna-jobs-list) | Kailua, HI | $23.37-$30.49/hr | Dec 3 |
 | Hale Ho Aloha Nursing Home | [Certified Nursing Assistant (CNA) Various Shifts](https://nursingjobs.now/jobs/hale-ho-aloha-nursing-home/certified-nursing-assistant-cna-various-shifts?utm_source=github&utm_medium=cna-jobs-list) | Honolulu, HI |  | Dec 2 |
 | REHAB Hospital of the Pacific | [\*CERTIFIED NURSE AIDE (CNA) - All Shifts, Regular Full/Part-Time and Call-in](https://nursingjobs.now/jobs/rehab-hospital-of-the-pacific/certified-nurse-aide-cna-all-shifts-regular-full-part-time-and-call-in?utm_source=github&utm_medium=cna-jobs-list) | Honolulu, HI | $21.77/hour | Dec 1 |
 | Hawaii Health Systems | [Cert Nurse Aide FP (NSS)](https://nursingjobs.now/jobs/hawaii-health-systems/cert-nurse-aide-fp-nss?utm_source=github&utm_medium=cna-jobs-list) | Big Island, HI |  | Nov 18 |
 | OneStaff Medical | [Travel Certified Nursing Assistant CNA Long Term Acute Care Unit LTAC - Kealakekua, HI](https://nursingjobs.now/jobs/onestaff-medical/travel-certified-nursing-assistant-cna-long-term-acute-care-unit-ltac-kealakekua-hi?utm_source=github&utm_medium=cna-jobs-list) | Kealakekua, HI | $950.42/wk | Nov 17 |
+| Bluebird Staffing | [Travel Certified Nurses Assistant - Kealakekua, HI](https://nursingjobs.now/jobs/bluebird-staffing/travel-certified-nurses-assistant-kealakekua-hi?utm_source=github&utm_medium=cna-jobs-list) | Kealakekua, HI |  | Nov 17 |
 | Aegis Therapies | [Restorative CNA](https://nursingjobs.now/jobs/aegis-therapies/restorative-cna?utm_source=github&utm_medium=cna-jobs-list) | Lihue and Koloa, HI |  | Nov 16 |
-| Sanford Health | [CNA - Certified Nursing Assistant - PRN - AL - Pohai Nani](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn-al-pohai-nani?utm_source=github&utm_medium=cna-jobs-list) | Kaneohe, HI | $20.50 - $30.75/hour | Nov 16 |
-
-## Patient care technicians
-
-**5 open in Hawaii. Updated Dec 31, 2026.** The 4 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/hawaii?utm_source=github&utm_medium=cna-jobs-list).
-
-| Employer | Job | Where | Pay in the posting | Posted on |
-|---|---|---|---|---|
-| Fresenius Medical Care | [Patient Care Technician - PCT - Honolulu, HI](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-honolulu-hi?utm_source=github&utm_medium=cna-jobs-list) | Honolulu, HI |  | Dec 17 |
-| Fresenius Medical Care | [Patient Care Technician - PCT - Waianae, HI](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-waianae-hi?utm_source=github&utm_medium=cna-jobs-list) | Waianae, HI | $25 - $31/hour | Dec 11 |
-| Fresenius Medical Care | [Patient Care Technician - PCT - Kailua, HI](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-kailua-hi?utm_source=github&utm_medium=cna-jobs-list) | Kailua, HI | $25 - $31/hour | Dec 1 |
-| Adventist Health | [Critical Care Technician, Full-time, Night shift](https://nursingjobs.now/jobs/adventist-health/critical-care-technician-full-time-night-shift?utm_source=github&utm_medium=cna-jobs-list) | Kailua, HI | $22.03-$28.74/hr | Oct 9 |
 

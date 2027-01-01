@@ -5,9 +5,9 @@ description: "Open CNA and patient care technician jobs at Johns Hopkins Medicin
 
 # Johns Hopkins Medicine: CNA and patient care technician jobs (2027)
 
-**7 open CNA and patient care technician jobs at Johns Hopkins Medicine, from its own job site. Updated Dec 31, 2026.** [Johns Hopkins Medicine on NursingJobs.Now](https://nursingjobs.now/employers/johns-hopkins-medicine?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**7 open CNA and patient care technician jobs at Johns Hopkins Medicine, from its own job site. Updated Jan 1, 2027.** [Johns Hopkins Medicine on NursingJobs.Now](https://nursingjobs.now/employers/johns-hopkins-medicine?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All CNA and patient care technician jobs](../README.md)
 

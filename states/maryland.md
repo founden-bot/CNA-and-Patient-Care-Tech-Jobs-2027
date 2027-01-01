@@ -1,41 +1,43 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Maryland (2027)"
-description: "478 open CNA and patient care technician jobs in Maryland, at Adventist HealthCare, Allegro Senior Living, University of Maryland Medical System and others, with the pay each posting states. Updated every day."
+description: "478 open CNA and patient care technician jobs in Maryland, at Adventist HealthCare, Johns Hopkins Medicine, University of Maryland Medical System and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Maryland (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New CNA and patient care technician jobs in Maryland by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=MD&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Baltimore](../cities/baltimore-md.md) (13), [Annapolis](../cities/annapolis-md.md) (8), [Rockville](../cities/rockville-md.md) (5), [Silver Spring](../cities/silver-spring-md.md) (5)
+By city: [Baltimore](../cities/baltimore-md.md) (13), [Annapolis](../cities/annapolis-md.md) (7), [Rockville](../cities/rockville-md.md) (5), [Silver Spring](../cities/silver-spring-md.md) (5)
 
 ## Certified nursing assistants
 
-Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/philadelphia-pa?utm_source=github&utm_medium=cna-jobs-list) (269), [Washington, DC](https://nursingjobs.now/occupations/certified-nursing-assistant/in/washington-dc?utm_source=github&utm_medium=cna-jobs-list) (225), [Baltimore, MD](https://nursingjobs.now/occupations/certified-nursing-assistant/in/baltimore-md?utm_source=github&utm_medium=cna-jobs-list) (126), [Hagerstown, MD](https://nursingjobs.now/occupations/certified-nursing-assistant/in/hagerstown-md?utm_source=github&utm_medium=cna-jobs-list) (16), [Salisbury, MD](https://nursingjobs.now/occupations/certified-nursing-assistant/in/salisbury-md?utm_source=github&utm_medium=cna-jobs-list) (11), [Lexington Park, MD](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lexington-park-md?utm_source=github&utm_medium=cna-jobs-list) (10).
+Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/philadelphia-pa?utm_source=github&utm_medium=cna-jobs-list) (278), [Washington, DC](https://nursingjobs.now/occupations/certified-nursing-assistant/in/washington-dc?utm_source=github&utm_medium=cna-jobs-list) (224), [Baltimore, MD](https://nursingjobs.now/occupations/certified-nursing-assistant/in/baltimore-md?utm_source=github&utm_medium=cna-jobs-list) (125), [Hagerstown, MD](https://nursingjobs.now/occupations/certified-nursing-assistant/in/hagerstown-md?utm_source=github&utm_medium=cna-jobs-list) (16), [Salisbury, MD](https://nursingjobs.now/occupations/certified-nursing-assistant/in/salisbury-md?utm_source=github&utm_medium=cna-jobs-list) (11), [Lexington Park, MD](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lexington-park-md?utm_source=github&utm_medium=cna-jobs-list) (10).
 
-**291 open in Maryland. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.75 and $21.50, with $20.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/maryland?utm_source=github&utm_medium=cna-jobs-list).
+**292 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.75 and $21.50, with $20.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/maryland?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Convergence Medical Staffing | [Travel CNA - Long Term Care](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-cna-long-term-care?utm_source=github&utm_medium=cna-jobs-list) | Baltimore, MD | $999-$1,551/wk | Jan 1 |
+| Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) | Bowie and Baltimore, MD |  | Jan 1 |
+| Senior Helpers | [CNA / Caregiver – Morning & Afternoon Shifts Available](https://nursingjobs.now/jobs/senior-helpers/cna-caregiver-morning-afternoon-shifts-available?utm_source=github&utm_medium=cna-jobs-list) | La Plata, MD | $16.00-$19.00/hour | Dec 31 |
+| Cogir Management, USA | [Medication Technician](https://nursingjobs.now/jobs/cogir-management-usa/medication-technician?utm_source=github&utm_medium=cna-jobs-list) | Potomac, MD |  | Dec 31 |
+| Senior Helpers | [Certified Nursing Assistant](https://nursingjobs.now/jobs/senior-helpers/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Odenton, Laurel and 3 more, MD |  | Dec 31 |
+| UPMC | [Certified Nursing Assistant-Observation Unit](https://nursingjobs.now/jobs/upmc/certified-nursing-assistant-observation-unit?utm_source=github&utm_medium=cna-jobs-list) | Cumberland, MD | $19.99-$29.65/hr | Dec 31 |
 | Prime Time Healthcare | [Travel CNA LTC - Baltimore, MD](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-baltimore-md?utm_source=github&utm_medium=cna-jobs-list) | Baltimore, MD | $911.2-$1018.4/wk | Dec 31 |
-| Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) | Baltimore, MD |  | Dec 31 |
 | Griswold Home Care | [- Certified Nursing Assistant / CNA](https://nursingjobs.now/jobs/griswold-home-care/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Kensington, MD |  | Dec 30 |
 | Encompass Health | [Nursing Assistant](https://nursingjobs.now/jobs/encompass-health/nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Bowie and Salisbury, MD |  | Dec 30 |
 | Silverado | [Full Time Certified Nursing Assistant, CNA (NOC)](https://nursingjobs.now/jobs/silverado/full-time-certified-nursing-assistant-cna-noc?utm_source=github&utm_medium=cna-jobs-list) | Frederick, MD | $21 - $23/hour | Dec 30 |
 | Pulse Healthcare Services | [Certified Nursing Assistant, Long-Term Care](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-long-term-care?utm_source=github&utm_medium=cna-jobs-list) | Oakland, MD |  | Dec 30 |
-| Convergence Medical Staffing | [Travel CNA - Long Term Care](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-cna-long-term-care?utm_source=github&utm_medium=cna-jobs-list) | Baltimore, MD | $999-$1,551/wk | Dec 30 |
 | Amare Medical Network | [Travel CNA - LTC](https://nursingjobs.now/jobs/amare-medical-network/travel-cna-ltc?utm_source=github&utm_medium=cna-jobs-list) | Oakland and Boonsboro, MD | $20.50-$30.95/hr | Dec 30 |
 | Visiting Angels (Washington, DC) | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/visiting-angels-washington-dc/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Edgewater, Rockville and 16 more, MD |  | Dec 30 |
 | Adventist HealthCare | [Certified Nursing Assistant (CNA), Per Diem Day Shift, Float Pool ll](https://nursingjobs.now/jobs/adventist-healthcare/certified-nursing-assistant-cna-per-diem-day-shift-float-pool-ll?utm_source=github&utm_medium=cna-jobs-list) | Rockville, MD | $26/hr | Dec 30 |
 | Johns Hopkins Medicine | [Patient Aide CNA - Vent/Rehab Unit - 36 Hours/Week 7pm-730am - Baltimore, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/patient-aide-cna-vent-rehab-unit-36-hours-week-7pm-730am-baltimore-md?utm_source=github&utm_medium=cna-jobs-list) | Baltimore, MD |  | Dec 30 |
 | University of Maryland Medical System | [Certified Nursing Assistant (CNA) • Telemetry](https://nursingjobs.now/jobs/university-of-maryland-medical-system/certified-nursing-assistant-cna-telemetry?utm_source=github&utm_medium=cna-jobs-list) | La Plata, MD | $17.68 - $24.76 per hour | Dec 30 |
-| Cogir Management, USA | [Medication Technician](https://nursingjobs.now/jobs/cogir-management-usa/medication-technician?utm_source=github&utm_medium=cna-jobs-list) | Potomac, MD |  | Dec 29 |
 | Senior Helpers | [CNA](https://nursingjobs.now/jobs/senior-helpers/cna?utm_source=github&utm_medium=cna-jobs-list) | Annapolis and Churchton, MD |  | Dec 29 |
-| Senior Helpers | [Certified Nursing Assistant](https://nursingjobs.now/jobs/senior-helpers/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Odenton, Laurel and 3 more, MD |  | Dec 29 |
 | Allegro Senior Living | [Caregiver / CNA / PCA – Part-Time & PRN](https://nursingjobs.now/jobs/allegro-senior-living/caregiver-cna-pca-part-time-prn?utm_source=github&utm_medium=cna-jobs-list) | Frederick, Middletown and 1 more, MD | $18.83/hour | Dec 29 |
 | Allegro Senior Living | [Med Tech/RA-(CMT)](https://nursingjobs.now/jobs/allegro-senior-living/med-tech-ra-cmt?utm_source=github&utm_medium=cna-jobs-list) | Crofton and Annapolis, MD | $19.97/hr | Dec 29 |
 | Right at Home Anne Arundel | [Great Care Starts With Great Caregivers! We're Hiring CNAs & Caregivers in Annapolis](https://nursingjobs.now/jobs/right-at-home-anne-arundel/great-care-starts-with-great-caregivers-we-re-hiring-cnas-caregivers-in-annapolis?utm_source=github&utm_medium=cna-jobs-list) | Annapolis, MD | $17-$20/hr | Dec 29 |
@@ -59,25 +61,24 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 | Gaudenzia | [Certified Medication Technician - Part Time](https://nursingjobs.now/jobs/gaudenzia/certified-medication-technician-part-time?utm_source=github&utm_medium=cna-jobs-list) | Baltimore, MD |  | Dec 27 |
 | Assisting Hands Home Care | [Certified Nursing Assistant](https://nursingjobs.now/jobs/assisting-hands-home-care/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Pikesville, MD |  | Dec 27 |
 | Comfort Keepers (Centreville, MD) | [Certified Nursing Assistant](https://nursingjobs.now/jobs/comfort-keepers-centreville-md/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Greensboro, Ridgely and 2 more, MD | $17.50-$19.50/hr | Dec 27 |
-| Complete Care at Annapolis | [CNA1 Certified Nursing Assistant GNA](https://nursingjobs.now/jobs/complete-care-at-annapolis/cna1-certified-nursing-assistant-gna?utm_source=github&utm_medium=cna-jobs-list) | Annapolis, MD | $21-$24/hr | Dec 27 |
-| Complete Care at La Plata | [CNA1 Certified Nursing Assistant GNA](https://nursingjobs.now/jobs/complete-care-at-la-plata/cna1-certified-nursing-assistant-gna?utm_source=github&utm_medium=cna-jobs-list) | La Plata, MD | $21-$30.5/hr | Dec 27 |
 
 ## Patient care technicians
 
-Every open job by city area, with pay and employers: [Baltimore, MD](https://nursingjobs.now/occupations/patient-care-technician/in/baltimore-md?utm_source=github&utm_medium=cna-jobs-list) (128), [Philadelphia, PA](https://nursingjobs.now/occupations/patient-care-technician/in/philadelphia-pa?utm_source=github&utm_medium=cna-jobs-list) (117), [Washington, DC](https://nursingjobs.now/occupations/patient-care-technician/in/washington-dc?utm_source=github&utm_medium=cna-jobs-list) (87).
+Every open job by city area, with pay and employers: [Baltimore, MD](https://nursingjobs.now/occupations/patient-care-technician/in/baltimore-md?utm_source=github&utm_medium=cna-jobs-list) (128), [Philadelphia, PA](https://nursingjobs.now/occupations/patient-care-technician/in/philadelphia-pa?utm_source=github&utm_medium=cna-jobs-list) (120), [Washington, DC](https://nursingjobs.now/occupations/patient-care-technician/in/washington-dc?utm_source=github&utm_medium=cna-jobs-list) (83).
 
-**187 open in Maryland. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.03 and $22.58, with $21.95 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/maryland?utm_source=github&utm_medium=cna-jobs-list).
+**186 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.97 and $22.60, with $21.95 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/maryland?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Columbia, Lutherville Timonium and 13 more, MD |  | Jan 1 |
+| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Salisbury and Cottage City, MD |  | Dec 31 |
+| Cogir Management, USA | [Care Partner - Memory Care](https://nursingjobs.now/jobs/cogir-management-usa/care-partner-memory-care?utm_source=github&utm_medium=cna-jobs-list) | Potomac, MD |  | Dec 31 |
+| Cogir Management, USA | [Care Partner](https://nursingjobs.now/jobs/cogir-management-usa/care-partner?utm_source=github&utm_medium=cna-jobs-list) | Potomac, MD |  | Dec 31 |
 | University of Maryland Medical System | [Patient Care Technician II (Full-time/Nights) Emergency Department](https://nursingjobs.now/jobs/university-of-maryland-medical-system/patient-care-technician-ii-full-time-nights-emergency-department?utm_source=github&utm_medium=cna-jobs-list) | Queenstown, MD | $19.50 - $27.31/hr | Dec 30 |
-| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Salisbury and Cottage City, MD |  | Dec 30 |
 | HarborChase | [Care Partner](https://nursingjobs.now/jobs/harborchase/care-partner?utm_source=github&utm_medium=cna-jobs-list) | Olney, MD |  | Dec 30 |
 | Ascension | [Patient Care Tech Med Surg Observation](https://nursingjobs.now/jobs/ascension/patient-care-tech-med-surg-observation?utm_source=github&utm_medium=cna-jobs-list) | Baltimore, MD | $16.10-$24.32/hr | Dec 30 |
-| DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Oxon Hill, La Plata and 11 more, MD |  | Dec 30 |
 | University of Maryland Medical System | [Patient Care Technician II, Stroke](https://nursingjobs.now/jobs/university-of-maryland-medical-system/patient-care-technician-ii-stroke?utm_source=github&utm_medium=cna-jobs-list) | Baltimore, MD |  | Dec 30 |
 | University of Maryland Medical System | [Patient Care Technician, Telemetry](https://nursingjobs.now/jobs/university-of-maryland-medical-system/patient-care-technician-telemetry?utm_source=github&utm_medium=cna-jobs-list) | Easton, MD | $17.68 - $24.76/hour | Dec 30 |
-| Cogir Management, USA | [Care Partner](https://nursingjobs.now/jobs/cogir-management-usa/care-partner?utm_source=github&utm_medium=cna-jobs-list) | Potomac, MD |  | Dec 29 |
 | Allegro Senior Living | [Caregivers, PCA & CNA](https://nursingjobs.now/jobs/allegro-senior-living/caregivers-pca-cna?utm_source=github&utm_medium=cna-jobs-list) | Crofton, Edgewater and 2 more, MD | $18.83/hr | Dec 29 |
 | Johns Hopkins Medicine | [Patient Care Tech I - PCT - Emergency Dept - Baltimore, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/patient-care-tech-i-pct-emergency-dept-baltimore-md?utm_source=github&utm_medium=cna-jobs-list) | Baltimore, MD |  | Dec 29 |
 | Johns Hopkins Medicine | [Patient Care Tech I - Surgery - Columbia, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/patient-care-tech-i-surgery-columbia-md?utm_source=github&utm_medium=cna-jobs-list) | Columbia, MD |  | Dec 29 |
@@ -91,7 +92,6 @@ Every open job by city area, with pay and employers: [Baltimore, MD](https://nur
 | Ascension | [Patient Care Tech Med Surg Ortho](https://nursingjobs.now/jobs/ascension/patient-care-tech-med-surg-ortho?utm_source=github&utm_medium=cna-jobs-list) | Baltimore, MD | $19.68-$24.32/hr | Dec 22 |
 | Adventist HealthCare | [Patient Care Tech (CNA), Night Shift, Rehabilitation](https://nursingjobs.now/jobs/adventist-healthcare/patient-care-tech-cna-night-shift-rehabilitation?utm_source=github&utm_medium=cna-jobs-list) | Rockville, MD | $19.64 - $25.84/hour | Dec 21 |
 | ChristianaCare | [Patient Care Technician II/Certified Nursing Assistant 2 (PCT)(CNA) - Full Time and Part Time Day/Eve and Eve/Mid Opportunities (Union/Elkton)](https://nursingjobs.now/jobs/christianacare/patient-care-technician-ii-certified-nursing-assistant-2-pct-cna-full-time-and-part-time?utm_source=github&utm_medium=cna-jobs-list) | Elkton, MD | $19.48 - $28.24/hour | Dec 21 |
-| Cogir Management, USA | [Care Partner - Memory Care](https://nursingjobs.now/jobs/cogir-management-usa/care-partner-memory-care?utm_source=github&utm_medium=cna-jobs-list) | Potomac, MD |  | Dec 18 |
 | Allegro Senior Living | [Caregiver / PCA / CNA – Assisted Living](https://nursingjobs.now/jobs/allegro-senior-living/caregiver-pca-cna-assisted-living?utm_source=github&utm_medium=cna-jobs-list) | Severna Park, Glen Burnie and 1 more, MD |  | Dec 18 |
 | Luminis Health | [Critical Care Technician (AAMC) - FT - Nights](https://nursingjobs.now/jobs/luminis-health/critical-care-technician-aamc-ft-nights?utm_source=github&utm_medium=cna-jobs-list) | Annapolis, MD | $20.74 - $24.46/hour | Dec 18 |
 | Luminis Health | [Patient Care Technician - ACE Unit - FT - D/N](https://nursingjobs.now/jobs/luminis-health/patient-care-technician-ace-unit-ft-d-n?utm_source=github&utm_medium=cna-jobs-list) | Annapolis, MD | $20.14 - $23.75/hour | Dec 18 |

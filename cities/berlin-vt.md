@@ -5,15 +5,15 @@ description: "7 open CNA and patient care technician jobs in Berlin, Vermont, wi
 
 # CNA and Patient Care Tech Jobs in Berlin, VT (2027)
 
-**7 open CNA and patient care technician jobs in Berlin, VT, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Vermont, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/vermont?utm_source=github&utm_medium=cna-jobs-list).
+**7 open CNA and patient care technician jobs in Berlin, VT, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Vermont, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/vermont?utm_source=github&utm_medium=cna-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Vermont](../states/vermont.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=VT&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Convergence Medical Staffing | [Travel CNA - Long Term Care](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-cna-long-term-care?utm_source=github&utm_medium=cna-jobs-list) | $999-$1,551/wk | Dec 30 |
+| Convergence Medical Staffing | [Travel CNA - Long Term Care](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-cna-long-term-care?utm_source=github&utm_medium=cna-jobs-list) | $999-$1,551/wk | Jan 1 |
 | OneStaff Medical | [Travel Certified Nursing Assistant CNA Skilled Nursing - Berlin, VT](https://nursingjobs.now/jobs/onestaff-medical/travel-certified-nursing-assistant-cna-skilled-nursing-berlin-vt?utm_source=github&utm_medium=cna-jobs-list) | $1222.28/wk | Dec 29 |
 | Triage Staffing | [Travel Certified Nursing Assistant CNA - Berlin, VT](https://nursingjobs.now/jobs/triage-staffing/travel-certified-nursing-assistant-cna-berlin-vt?utm_source=github&utm_medium=cna-jobs-list) | $1336/wk | Dec 29 |
 | Malone Healthcare | [No Specialty - CNA](https://nursingjobs.now/jobs/malone-healthcare/no-specialty-cna?utm_source=github&utm_medium=cna-jobs-list) | $641-$1,540/wk | Dec 24 |

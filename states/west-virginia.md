@@ -1,45 +1,47 @@
 ---
 title: "CNA and Patient Care Tech Jobs in West Virginia (2027)"
-description: "222 open CNA and patient care technician jobs in West Virginia, at Marshall Health Network, WVU Medicine, ScionHealth and others, with the pay each posting states. Updated every day."
+description: "221 open CNA and patient care technician jobs in West Virginia, at WVU Medicine, Marshall Health Network, ScionHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in West Virginia (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New CNA and patient care technician jobs in West Virginia by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=WV&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Huntington](../cities/huntington-wv.md) (10), [Charleston](../cities/charleston-wv.md) (7), [Martinsburg](../cities/martinsburg-wv.md) (5)
+By city: [Huntington](../cities/huntington-wv.md) (9), [Charleston](../cities/charleston-wv.md) (7), [Dunbar](../cities/dunbar-wv.md) (6)
 
 ## Certified nursing assistants
 
-Every open job by city area, with pay and employers: [Washington, DC](https://nursingjobs.now/occupations/certified-nursing-assistant/in/washington-dc?utm_source=github&utm_medium=cna-jobs-list) (225), [Winchester, VA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/winchester-va?utm_source=github&utm_medium=cna-jobs-list) (22), [Huntington, WV](https://nursingjobs.now/occupations/certified-nursing-assistant/in/huntington-wv?utm_source=github&utm_medium=cna-jobs-list) (21), [Charleston, WV](https://nursingjobs.now/occupations/certified-nursing-assistant/in/charleston-wv?utm_source=github&utm_medium=cna-jobs-list) (18), [Hagerstown, MD](https://nursingjobs.now/occupations/certified-nursing-assistant/in/hagerstown-md?utm_source=github&utm_medium=cna-jobs-list) (16), [Morgantown, WV](https://nursingjobs.now/occupations/certified-nursing-assistant/in/morgantown-wv?utm_source=github&utm_medium=cna-jobs-list) (12), [Wheeling, WV](https://nursingjobs.now/occupations/certified-nursing-assistant/in/wheeling-wv?utm_source=github&utm_medium=cna-jobs-list) (10).
+Every open job by city area, with pay and employers: [Washington, DC](https://nursingjobs.now/occupations/certified-nursing-assistant/in/washington-dc?utm_source=github&utm_medium=cna-jobs-list) (224), [Winchester, VA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/winchester-va?utm_source=github&utm_medium=cna-jobs-list) (22), [Huntington, WV](https://nursingjobs.now/occupations/certified-nursing-assistant/in/huntington-wv?utm_source=github&utm_medium=cna-jobs-list) (21), [Charleston, WV](https://nursingjobs.now/occupations/certified-nursing-assistant/in/charleston-wv?utm_source=github&utm_medium=cna-jobs-list) (20), [Hagerstown, MD](https://nursingjobs.now/occupations/certified-nursing-assistant/in/hagerstown-md?utm_source=github&utm_medium=cna-jobs-list) (16), [Morgantown, WV](https://nursingjobs.now/occupations/certified-nursing-assistant/in/morgantown-wv?utm_source=github&utm_medium=cna-jobs-list) (12), [Wheeling, WV](https://nursingjobs.now/occupations/certified-nursing-assistant/in/wheeling-wv?utm_source=github&utm_medium=cna-jobs-list) (10).
 
-**109 open in West Virginia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.00 and $19.55, with $18.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/west-virginia?utm_source=github&utm_medium=cna-jobs-list).
+**110 open in West Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $17.00 and $19.55, with $18.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/west-virginia?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) | Philippi, WV |  | Dec 31 |
-| Brookdale Senior Living | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/brookdale-senior-living/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Charleston, WV |  | Dec 30 |
+| Health Advocates Network | [CNA - LTC](https://nursingjobs.now/jobs/health-advocates-network/cna-ltc?utm_source=github&utm_medium=cna-jobs-list) | Elkins and Charleston, WV |  | Jan 1 |
+| Concentric Healthcare Solutions | [CNA - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/cna-medsurg?utm_source=github&utm_medium=cna-jobs-list) | Romney, WV |  | Jan 1 |
+| Clear Choice Resources | [Travel CNA/PCT - LTC](https://nursingjobs.now/jobs/clear-choice-resources/travel-cna-pct-ltc?utm_source=github&utm_medium=cna-jobs-list) | Wheeling, WV |  | Jan 1 |
+| Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) | Dunbar and Philippi, WV |  | Jan 1 |
+| Brookdale Senior Living | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/brookdale-senior-living/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Charleston, WV |  | Dec 31 |
+| Triage Staffing | [Travel Certified Nursing Assistant CNA - Dunbar, WV](https://nursingjobs.now/jobs/triage-staffing/travel-certified-nursing-assistant-cna-dunbar-wv?utm_source=github&utm_medium=cna-jobs-list) | Dunbar, WV |  | Dec 31 |
+| UnitedHealth Group | [CNA Hospice Aide](https://nursingjobs.now/jobs/unitedhealth-group/cna-hospice-aide?utm_source=github&utm_medium=cna-jobs-list) | Morgantown, WV | $14-$25.10/hr | Dec 31 |
+| Wellspring One | [Travel CNA: LTC - Dunbar, WV](https://nursingjobs.now/jobs/wellspring-one/travel-cna-ltc-dunbar-wv?utm_source=github&utm_medium=cna-jobs-list) | Dunbar, WV | $552/wk | Dec 31 |
+| Wellspring One | [Travel CNA: LTC - Philippi, WV](https://nursingjobs.now/jobs/wellspring-one/travel-cna-ltc-philippi-wv?utm_source=github&utm_medium=cna-jobs-list) | Philippi, WV | $1,033-$1,393/wk | Dec 31 |
 | Encompass Health | [Nursing Assistant](https://nursingjobs.now/jobs/encompass-health/nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Princeton, Parkersburg and 1 more, WV |  | Dec 30 |
-| Health Advocates Network | [CNA - LTC](https://nursingjobs.now/jobs/health-advocates-network/cna-ltc?utm_source=github&utm_medium=cna-jobs-list) | Elkins and Charleston, WV |  | Dec 30 |
 | Health Advocates Network | [CNA](https://nursingjobs.now/jobs/health-advocates-network/cna?utm_source=github&utm_medium=cna-jobs-list) | Weston, WV |  | Dec 30 |
 | Pulse Healthcare Services | [Certified Nursing Assistant, Long-Term Care](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-long-term-care?utm_source=github&utm_medium=cna-jobs-list) | Dunbar, WV |  | Dec 30 |
-| Clear Choice Resources | [Travel CNA/PCT - LTC](https://nursingjobs.now/jobs/clear-choice-resources/travel-cna-pct-ltc?utm_source=github&utm_medium=cna-jobs-list) | Wheeling, WV |  | Dec 30 |
-| Concentric Healthcare Solutions | [CNA - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/cna-medsurg?utm_source=github&utm_medium=cna-jobs-list) | Romney, WV |  | Dec 30 |
 | Marshall Health Network | [Nurse Aide - Emergency Department (Full Time) - 6230](https://nursingjobs.now/jobs/marshall-health-network/nurse-aide-emergency-department-full-time-6230?utm_source=github&utm_medium=cna-jobs-list) | Huntington, WV |  | Dec 30 |
 | Marshall Health Network | [Nurse Aide - PACU (Full Time) - 6218](https://nursingjobs.now/jobs/marshall-health-network/nurse-aide-pacu-full-time-6218?utm_source=github&utm_medium=cna-jobs-list) | Huntington, WV |  | Dec 30 |
 | Marshall Health Network | [Nurse Aide - Surgery (Casual) 6210](https://nursingjobs.now/jobs/marshall-health-network/nurse-aide-surgery-casual-6210?utm_source=github&utm_medium=cna-jobs-list) | Huntington, WV |  | Dec 30 |
 | Saber Health Group | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/saber-health-group/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Morgantown, WV |  | Dec 30 |
 | Tact Medical Staffing | [Travel CNA – LTC/SNF - Dunbar, WV](https://nursingjobs.now/jobs/tact-medical-staffing/travel-cna-ltc-snf-dunbar-wv?utm_source=github&utm_medium=cna-jobs-list) | Dunbar, WV | $599.76/wk | Dec 30 |
-| Triage Staffing | [Travel Certified Nursing Assistant CNA - Dunbar, WV](https://nursingjobs.now/jobs/triage-staffing/travel-certified-nursing-assistant-cna-dunbar-wv?utm_source=github&utm_medium=cna-jobs-list) | Dunbar, WV |  | Dec 30 |
-| UnitedHealth Group | [CNA Hospice Aide](https://nursingjobs.now/jobs/unitedhealth-group/cna-hospice-aide?utm_source=github&utm_medium=cna-jobs-list) | Morgantown, WV | $14-$25.10/hr | Dec 30 |
 | Tact Medical Staffing | [Travel CNA – LTC/SNF - Philippi, WV](https://nursingjobs.now/jobs/tact-medical-staffing/travel-cna-ltc-snf-philippi-wv?utm_source=github&utm_medium=cna-jobs-list) | Philippi, WV | $979.2/wk | Dec 29 |
 | Triage Staffing | [Travel Certified Nursing Assistant CNA - Philippi, WV](https://nursingjobs.now/jobs/triage-staffing/travel-certified-nursing-assistant-cna-philippi-wv?utm_source=github&utm_medium=cna-jobs-list) | Philippi, WV | $856/wk | Dec 29 |
 | Village Caregiving | [Caregiver/CNA](https://nursingjobs.now/jobs/village-caregiving/caregiver-cna?utm_source=github&utm_medium=cna-jobs-list) | Martinsburg, Ballard and 6 more, WV |  | Dec 28 |
-| Harmony Senior Services | [CNA / Full Time](https://nursingjobs.now/jobs/harmony-senior-services/cna-full-time?utm_source=github&utm_medium=cna-jobs-list) | Morgantown and Charleston, WV |  | Dec 28 |
+| Harmony Senior Services | [CNA / Full Time](https://nursingjobs.now/jobs/harmony-senior-services/cna-full-time?utm_source=github&utm_medium=cna-jobs-list) | Morgantown, Charleston and 1 more, WV |  | Dec 28 |
 | Complete Care at Dawnview | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/complete-care-at-dawnview/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Fort Ashby, WV |  | Dec 26 |
 | Prime Time Healthcare | [Travel CNA LTC - Charleston, WV](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-charleston-wv?utm_source=github&utm_medium=cna-jobs-list) | Charleston, WV | $820-$942/wk | Dec 23 |
 | WVU Medicine | [PRN CNA-Long Term Care](https://nursingjobs.now/jobs/wvu-medicine/prn-cna-long-term-care?utm_source=github&utm_medium=cna-jobs-list) | Buckhannon, WV |  | Dec 23 |
@@ -55,24 +57,22 @@ Every open job by city area, with pay and employers: [Washington, DC](https://nu
 | WVU Medicine | [CNA](https://nursingjobs.now/jobs/wvu-medicine/cna?utm_source=github&utm_medium=cna-jobs-list) | Moundsville, WV |  | Dec 15 |
 | Complete Care at Oak Ridge | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/complete-care-at-oak-ridge/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Charleston, WV |  | Dec 14 |
 | WVU Medicine | [CNA- Skilled Nursing Unit (FMC)](https://nursingjobs.now/jobs/wvu-medicine/cna-skilled-nursing-unit-fmc?utm_source=github&utm_medium=cna-jobs-list) | Fairmont, WV |  | Dec 14 |
-| Harmony Senior Services | [CNA- AL](https://nursingjobs.now/jobs/harmony-senior-services/cna-al?utm_source=github&utm_medium=cna-jobs-list) | Martinsburg, WV |  | Dec 11 |
 | Harmony Senior Services | [Resident Assistant or CNA / Full-Time / 3 p.m. - 11 p.m.](https://nursingjobs.now/jobs/harmony-senior-services/resident-assistant-or-cna-full-time-3-p-m-11-p-m?utm_source=github&utm_medium=cna-jobs-list) | Bridgeport, WV |  | Dec 11 |
 | Supplemental Health Care | [Travel Certified Nursing Assistant (CNA) - Long Term Acute Care Facility Setting - Charleston, WV](https://nursingjobs.now/jobs/supplemental-healthcare/travel-certified-nursing-assistant-cna-long-term-acute-care-facility-setting-charleston-wv?utm_source=github&utm_medium=cna-jobs-list) | Charleston, WV | $722-$818/wk | Dec 8 |
 | ScionHealth | [Nursing Assistant PRN Nights](https://nursingjobs.now/jobs/scionhealth/nursing-assistant-prn-nights?utm_source=github&utm_medium=cna-jobs-list) | Huntington, WV |  | Dec 8 |
 | CommuniCare Health Services | [CNA Certified Nursing Assistant Part Time](https://nursingjobs.now/jobs/communicare-health-services/cna-certified-nursing-assistant-part-time?utm_source=github&utm_medium=cna-jobs-list) | Rainelle, Summersville and 2 more, WV |  | Dec 5 |
-| ScionHealth | [Nursing Assistant - PRN Days](https://nursingjobs.now/jobs/scionhealth/nursing-assistant-prn-days?utm_source=github&utm_medium=cna-jobs-list) | Huntington, WV |  | Dec 4 |
 
 ## Patient care technicians
 
-Every open job by city area, with pay and employers: [Washington, DC](https://nursingjobs.now/occupations/patient-care-technician/in/washington-dc?utm_source=github&utm_medium=cna-jobs-list) (87), [Huntington, WV](https://nursingjobs.now/occupations/patient-care-technician/in/huntington-wv?utm_source=github&utm_medium=cna-jobs-list) (23), [Weirton, WV](https://nursingjobs.now/occupations/patient-care-technician/in/weirton-wv?utm_source=github&utm_medium=cna-jobs-list) (21), [Parkersburg, WV](https://nursingjobs.now/occupations/patient-care-technician/in/parkersburg-wv?utm_source=github&utm_medium=cna-jobs-list) (19), [Charleston, WV](https://nursingjobs.now/occupations/patient-care-technician/in/charleston-wv?utm_source=github&utm_medium=cna-jobs-list) (9), [Wheeling, WV](https://nursingjobs.now/occupations/patient-care-technician/in/wheeling-wv?utm_source=github&utm_medium=cna-jobs-list) (6).
+Every open job by city area, with pay and employers: [Washington, DC](https://nursingjobs.now/occupations/patient-care-technician/in/washington-dc?utm_source=github&utm_medium=cna-jobs-list) (83), [Huntington, WV](https://nursingjobs.now/occupations/patient-care-technician/in/huntington-wv?utm_source=github&utm_medium=cna-jobs-list) (23), [Weirton, WV](https://nursingjobs.now/occupations/patient-care-technician/in/weirton-wv?utm_source=github&utm_medium=cna-jobs-list) (21), [Parkersburg, WV](https://nursingjobs.now/occupations/patient-care-technician/in/parkersburg-wv?utm_source=github&utm_medium=cna-jobs-list) (19), [Charleston, WV](https://nursingjobs.now/occupations/patient-care-technician/in/charleston-wv?utm_source=github&utm_medium=cna-jobs-list) (9), [Wheeling, WV](https://nursingjobs.now/occupations/patient-care-technician/in/wheeling-wv?utm_source=github&utm_medium=cna-jobs-list) (6).
 
-**113 open in West Virginia. Updated Dec 31, 2026.** The 16 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/west-virginia?utm_source=github&utm_medium=cna-jobs-list).
+**111 open in West Virginia. Updated Jan 1, 2027.** The 16 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/west-virginia?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Parkersburg and Logan, WV |  | Jan 1 |
 | Marshall Health Network | [Patient Care Assistant - Float Pool](https://nursingjobs.now/jobs/marshall-health-network/patient-care-assistant-float-pool?utm_source=github&utm_medium=cna-jobs-list) | Huntington, WV |  | Dec 31 |
 | LifePoint Health | [Patient Care Technician (PCT) - Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/patient-care-technician-pct-emergency-services?utm_source=github&utm_medium=cna-jobs-list) | Beckley, WV |  | Dec 30 |
-| DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Parkersburg and Logan, WV |  | Dec 30 |
 | Marshall Health Network | [Patient Care Assistant - 4 North](https://nursingjobs.now/jobs/marshall-health-network/patient-care-assistant-4-north?utm_source=github&utm_medium=cna-jobs-list) | Huntington, WV |  | Dec 29 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Dunbar, WV](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-dunbar-wv?utm_source=github&utm_medium=cna-jobs-list) | Dunbar, WV |  | Dec 29 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Beckley, WV](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-beckley-wv?utm_source=github&utm_medium=cna-jobs-list) | Beckley, WV |  | Dec 29 |

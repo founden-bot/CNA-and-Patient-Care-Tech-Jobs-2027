@@ -1,34 +1,34 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Alabama (2027)"
-description: "164 open CNA and patient care technician jobs in Alabama, at Helping Hearts USA, CHS (Community Health Systems), Infirmary Health and others, with the pay each posting states. Updated every day."
+description: "163 open CNA and patient care technician jobs in Alabama, at Helping Hearts USA, Infirmary Health, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Alabama (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New CNA and patient care technician jobs in Alabama by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=AL&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Birmingham](../cities/birmingham-al.md) (11), [Montgomery](../cities/montgomery-al.md) (6), [Huntsville](../cities/huntsville-al.md) (5), [Tuscaloosa](../cities/tuscaloosa-al.md) (5)
+By city: [Birmingham](../cities/birmingham-al.md) (11), [Huntsville](../cities/huntsville-al.md) (5), [Montgomery](../cities/montgomery-al.md) (5), [Tuscaloosa](../cities/tuscaloosa-al.md) (5)
 
 ## Certified nursing assistants
 
 Every open job by city area, with pay and employers: [Birmingham, AL](https://nursingjobs.now/occupations/certified-nursing-assistant/in/birmingham-al?utm_source=github&utm_medium=cna-jobs-list) (31), [Columbus, GA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/columbus-ga?utm_source=github&utm_medium=cna-jobs-list) (15), [Huntsville, AL](https://nursingjobs.now/occupations/certified-nursing-assistant/in/huntsville-al?utm_source=github&utm_medium=cna-jobs-list) (8), [Daphne, AL](https://nursingjobs.now/occupations/certified-nursing-assistant/in/daphne-al?utm_source=github&utm_medium=cna-jobs-list) (5).
 
-**76 open in Alabama. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $14.00 and $15.00, with $15.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/alabama?utm_source=github&utm_medium=cna-jobs-list).
+**75 open in Alabama. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $14.00 and $15.00, with $15.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/alabama?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [CNA- Alabama Hospice Care Anniston](https://nursingjobs.now/jobs/unitedhealth-group/cna-alabama-hospice-care-anniston?utm_source=github&utm_medium=cna-jobs-list) | Anniston, AL | $14 to $17.00 per hour | Dec 2 |
-| Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) | Florence, AL |  | Dec 31 |
-| Brookdale Senior Living | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/brookdale-senior-living/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Homewood, AL |  | Dec 30 |
+| Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) | Florence, AL |  | Jan 1 |
+| Brookdale Senior Living | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/brookdale-senior-living/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Homewood, AL |  | Dec 31 |
 | Encompass Health | [Nursing Assistant](https://nursingjobs.now/jobs/encompass-health/nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Dothan, Phenix City and 1 more, AL |  | Dec 30 |
 | Preferred Care at Home | [Certified Nursing Assistants (CNA) Needed for Assignments!](https://nursingjobs.now/jobs/preferred-care-at-home/certified-nursing-assistants-cna-needed-for-assignments?utm_source=github&utm_medium=cna-jobs-list) | Huntsville, AL | $13-$15/hr | Dec 28 |
 | Bridge Senior Living | [Caregiver/CNA - Auburn, AL](https://nursingjobs.now/jobs/bridge-senior-living/caregiver-cna-auburn-al?utm_source=github&utm_medium=cna-jobs-list) | Auburn, AL |  | Dec 28 |
 | Helping Hearts USA | [Experienced Private Duty Caregiver or CNA](https://nursingjobs.now/jobs/helping-hearts-usa/experienced-private-duty-caregiver-or-cna?utm_source=github&utm_medium=cna-jobs-list) | Fairfield, Pleasant Grove and 9 more, AL | $14-$16/hr | Dec 28 |
-| Jackson Hospital and Clinic | [NST/CNA/PCT FT 7p- 7a L&D](https://nursingjobs.now/jobs/jackson-hospital-and-clinic/nst-cna-pct-ft-7p-7a-l-d?utm_source=github&utm_medium=cna-jobs-list) | Montgomery, AL |  | Dec 26 |
+| Right at Home Cullman | [Certified Nursing Assistant](https://nursingjobs.now/jobs/right-at-home-cullman/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Cullman, AL | $13-$15 per hour | Dec 27 |
+| Pathways Nursing and Rehabilitation Center | [TRAVEL CNA Sign on Bonus AL to Upstate NY](https://nursingjobs.now/jobs/pathways-nursing-and-rehabilitation-center/travel-cna-sign-on-bonus-al-to-upstate-ny?utm_source=github&utm_medium=cna-jobs-list) | Birmingham, AL | $20-$24/hr | Dec 26 |
 | Addus HomeCare | [Certified Nurse Aide](https://nursingjobs.now/jobs/addus-homecare/certified-nurse-aide?utm_source=github&utm_medium=cna-jobs-list) | Mobile and Montgomery, AL |  | Dec 24 |
 | Helping Hearts USA | [Advanced Caregiver and CNA Weekly Pay](https://nursingjobs.now/jobs/helping-hearts-usa/advanced-caregiver-and-cna-weekly-pay?utm_source=github&utm_medium=cna-jobs-list) | Leeds, AL | $14-$16/hr | Dec 23 |
 | Helping Hearts USA | [Awake Overnight Parkinsons Caregiver and CNA](https://nursingjobs.now/jobs/helping-hearts-usa/awake-overnight-parkinsons-caregiver-and-cna?utm_source=github&utm_medium=cna-jobs-list) | Birmingham, AL | $14-$16/hr | Dec 23 |
@@ -66,28 +66,28 @@ Every open job by city area, with pay and employers: [Birmingham, AL](https://nu
 
 Every open job by city area, with pay and employers: [Birmingham, AL](https://nursingjobs.now/occupations/patient-care-technician/in/birmingham-al?utm_source=github&utm_medium=cna-jobs-list) (28), [Montgomery, AL](https://nursingjobs.now/occupations/patient-care-technician/in/montgomery-al?utm_source=github&utm_medium=cna-jobs-list) (15), [Huntsville, AL](https://nursingjobs.now/occupations/patient-care-technician/in/huntsville-al?utm_source=github&utm_medium=cna-jobs-list) (6), [Daphne, AL](https://nursingjobs.now/occupations/patient-care-technician/in/daphne-al?utm_source=github&utm_medium=cna-jobs-list) (5).
 
-**88 open in Alabama. Updated Dec 31, 2026.** The 37 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/alabama?utm_source=github&utm_medium=cna-jobs-list).
+**88 open in Alabama. Updated Jan 1, 2027.** The 37 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/alabama?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Fresenius Medical Care | [Patient Care Technician - PCT - Birmingham, AL](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-birmingham-al?utm_source=github&utm_medium=cna-jobs-list) | Birmingham, AL |  | Dec 31 |
+| CHS (Community Health Systems) | [Patient Care Technician](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Foley, Gadsden and 2 more, AL |  | Dec 31 |
+| CHS (Community Health Systems) | [Patient Care Technician Ortho PRN](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician-ortho-prn?utm_source=github&utm_medium=cna-jobs-list) | Gadsden, AL |  | Dec 31 |
 | Jackson Hospital and Clinic | [3 Tower - NST/PCT 7p-7a](https://nursingjobs.now/jobs/jackson-hospital-and-clinic/3-tower-nst-pct-7p-7a?utm_source=github&utm_medium=cna-jobs-list) | Montgomery, AL |  | Dec 31 |
+| Baptist Health Montgomery | [Emergency Department PCT 7A PRN](https://nursingjobs.now/jobs/baptist-health-montgomery/emergency-department-pct-7a-prn?utm_source=github&utm_medium=cna-jobs-list) | Montgomery, AL |  | Dec 31 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Troy, AL](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-troy-al?utm_source=github&utm_medium=cna-jobs-list) | Troy, AL |  | Dec 30 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Auburn, AL](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-auburn-al?utm_source=github&utm_medium=cna-jobs-list) | Auburn, AL |  | Dec 30 |
-| Fresenius Medical Care | [Patient Care Technician - PCT - Bay Minette, AL](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-bay-minette-al?utm_source=github&utm_medium=cna-jobs-list) | Bay Minette, AL |  | Dec 30 |
 | HarborChase | [Care Partner](https://nursingjobs.now/jobs/harborchase/care-partner?utm_source=github&utm_medium=cna-jobs-list) | Jasper, AL |  | Dec 30 |
 | CHS (Community Health Systems) | [Patient Care Technician PRN Days](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician-prn-days?utm_source=github&utm_medium=cna-jobs-list) | Birmingham, AL |  | Dec 30 |
 | UAB Medicine | [PCT - Patient Care Technician - Acute Care Medicine Unit (W8N) - AM](https://nursingjobs.now/jobs/uab-medicine/pct-patient-care-technician-acute-care-medicine-unit-w8n-am?utm_source=github&utm_medium=cna-jobs-list) | Birmingham, AL | $15.50 - $19.50 / hour | Dec 30 |
 | UAB Medicine | [PCT - Patient Care Technician - GI Surgery Step-down Unit (GISU) - Multiple Shifts](https://nursingjobs.now/jobs/uab-medicine/pct-patient-care-technician-gi-surgery-step-down-unit-gisu-multiple-shifts?utm_source=github&utm_medium=cna-jobs-list) | Birmingham, AL | $15.50 - $19.50 / hour | Dec 30 |
 | UAB Medicine | [PCT - Patient Care Technician - Trauma Burn Nursing Unit (TBNU) - AM](https://nursingjobs.now/jobs/uab-medicine/pct-patient-care-technician-trauma-burn-nursing-unit-tbnu-am?utm_source=github&utm_medium=cna-jobs-list) | Birmingham, AL | $15.50 - $19.50 / hour | Dec 30 |
-| CHS (Community Health Systems) | [Patient Care Technician](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Birmingham, Dothan and 1 more, AL |  | Dec 29 |
-| CHS (Community Health Systems) | [Patient Care Tech Full Time Nights](https://nursingjobs.now/jobs/chs-community-health-systems/patient-care-tech-full-time-nights?utm_source=github&utm_medium=cna-jobs-list) | Birmingham, AL |  | Dec 29 |
 | DaVita | [Patient Care Technician/Administrative Assistant](https://nursingjobs.now/jobs/davita/patient-care-technician-administrative-assistant?utm_source=github&utm_medium=cna-jobs-list) | Marion, AL |  | Dec 29 |
 | Baptist Health Montgomery | [Patient Care Technician ED FT 2nd Shift](https://nursingjobs.now/jobs/baptist-health-montgomery/patient-care-technician-ed-ft-2nd-shift?utm_source=github&utm_medium=cna-jobs-list) | Montgomery, AL |  | Dec 28 |
 | Southeast Health | [Patient Care Assistant 7A Cardiology Med Surg](https://nursingjobs.now/jobs/southeast-health/patient-care-assistant-7a-cardiology-med-surg?utm_source=github&utm_medium=cna-jobs-list) | Alabama |  | Dec 28 |
 | Southeast Health | [Patient Care Assistant 7a, FT, Orthopedics/Med-Surg](https://nursingjobs.now/jobs/southeast-health/patient-care-assistant-7a-ft-orthopedics-med-surg?utm_source=github&utm_medium=cna-jobs-list) | Alabama |  | Dec 28 |
 | Whitfield Regional Hospital | [Patient Care Technician - Geri-Psych, FT (7pm - 7am)](https://nursingjobs.now/jobs/whitfield-regional-hospital/patient-care-technician-geri-psych-ft-7pm-7am?utm_source=github&utm_medium=cna-jobs-list) | Demopolis, AL |  | Dec 28 |
 | Baptist Health Montgomery | [Patient Care Technician FT Days CDU](https://nursingjobs.now/jobs/baptist-health-montgomery/patient-care-technician-ft-days-cdu?utm_source=github&utm_medium=cna-jobs-list) | Montgomery, AL |  | Dec 23 |
-| Baptist Health Montgomery | [Emergency Department PCT 7A Full Time](https://nursingjobs.now/jobs/baptist-health-montgomery/emergency-department-pct-7a-full-time?utm_source=github&utm_medium=cna-jobs-list) | Montgomery, AL |  | Dec 22 |
 | Southeast Health | [Patient Care Assistant 7a-7p Medical/Surgical Unit PT](https://nursingjobs.now/jobs/southeast-health/patient-care-assistant-7a-7p-medical-surgical-unit-pt?utm_source=github&utm_medium=cna-jobs-list) | Alabama |  | Dec 22 |
 | Brookdale Senior Living | [Care Partner](https://nursingjobs.now/jobs/brookdale-senior-living/care-partner?utm_source=github&utm_medium=cna-jobs-list) | Huntsville, AL |  | Dec 21 |
 | ScionHealth | [Patient Care Tech I PRN Days](https://nursingjobs.now/jobs/scionhealth/patient-care-tech-i-prn-days?utm_source=github&utm_medium=cna-jobs-list) | Selma, AL |  | Dec 21 |

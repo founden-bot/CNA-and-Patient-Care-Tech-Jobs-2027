@@ -1,33 +1,37 @@
 ---
 title: "CNA and Patient Care Tech Jobs in New Hampshire (2027)"
-description: "238 open CNA and patient care technician jobs in New Hampshire, at Whole Hearted Home Care, GreenTree Healthcare Management, Covenant Health (New England) and others, with the pay each posting states. Updated every day."
+description: "247 open CNA and patient care technician jobs in New Hampshire, at Whole Hearted Home Care, Covenant Health (New England), Benchmark Senior Living and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in New Hampshire (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New CNA and patient care technician jobs in New Hampshire by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=NH&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Nashua](../cities/nashua-nh.md) (7), [Portsmouth](../cities/portsmouth-nh.md) (7), [Claremont](../cities/claremont-nh.md) (6), [Rochester](../cities/rochester-nh.md) (6)
+By city: [Rochester](../cities/rochester-nh.md) (8), [Claremont](../cities/claremont-nh.md) (7), [Nashua](../cities/nashua-nh.md) (7), [Portsmouth](../cities/portsmouth-nh.md) (6)
 
 ## Certified nursing assistants
 
-Every open job by city area, with pay and employers: [Boston, MA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/boston-ma?utm_source=github&utm_medium=cna-jobs-list) (372), [Manchester, NH](https://nursingjobs.now/occupations/certified-nursing-assistant/in/manchester-nh?utm_source=github&utm_medium=cna-jobs-list) (67).
+Every open job by city area, with pay and employers: [Boston, MA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/boston-ma?utm_source=github&utm_medium=cna-jobs-list) (376), [Manchester, NH](https://nursingjobs.now/occupations/certified-nursing-assistant/in/manchester-nh?utm_source=github&utm_medium=cna-jobs-list) (68).
 
-**222 open in New Hampshire. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.44 and $25.34, with $23.94 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/new-hampshire?utm_source=github&utm_medium=cna-jobs-list).
+**231 open in New Hampshire. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.38 and $25.39, with $23.88 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/new-hampshire?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) | Rochester, Franconia and 3 more, NH |  | Dec 31 |
+| Voca Healthcare | [Travel CNA - Long Term Care](https://nursingjobs.now/jobs/voca-healthcare/travel-cna-long-term-care?utm_source=github&utm_medium=cna-jobs-list) | Claremont, NH | $31.40-$41.71/hr | Jan 1 |
+| Health Advocates Network | [CNA - LTC](https://nursingjobs.now/jobs/health-advocates-network/cna-ltc?utm_source=github&utm_medium=cna-jobs-list) | Franklin and Rochester, NH |  | Jan 1 |
+| Converdia Health Staffing | [Travel CNA - LTC](https://nursingjobs.now/jobs/converdia-health-staffing/travel-cna-ltc?utm_source=github&utm_medium=cna-jobs-list) | Claremont, NH | $536-$1,358/wk | Jan 1 |
+| Talent4Health | [Travel CNA - Long Term Care](https://nursingjobs.now/jobs/talent4health/travel-cna-long-term-care?utm_source=github&utm_medium=cna-jobs-list) | Claremont, NH | $1,075-$1,502/wk | Jan 1 |
+| Clear Choice Resources | [Travel CNA/PCT - LTC](https://nursingjobs.now/jobs/clear-choice-resources/travel-cna-pct-ltc?utm_source=github&utm_medium=cna-jobs-list) | Rochester, NH |  | Jan 1 |
+| Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) | Franconia, Rochester and 2 more, NH |  | Jan 1 |
+| Covenant Living | [Licensed Medication Nursing Aide, Full Time 3rd Shift](https://nursingjobs.now/jobs/covenant-living/licensed-medication-nursing-aide-full-time-3rd-shift?utm_source=github&utm_medium=cna-jobs-list) | Keene, NH |  | Jan 1 |
+| Pulse Healthcare Services | [Nursing Aide/Assistant, Nursing Aide/Assistant](https://nursingjobs.now/jobs/pulse-healthcare-services/nursing-aide-assistant-nursing-aide-assistant?utm_source=github&utm_medium=cna-jobs-list) | Claremont and Rochester, NH |  | Dec 31 |
+| Wellspring One | [Travel CNA: LTC - Franklin, NH](https://nursingjobs.now/jobs/wellspring-one/travel-cna-ltc-franklin-nh?utm_source=github&utm_medium=cna-jobs-list) | Franklin, NH | $826.5/wk | Dec 31 |
 | Encompass Health | [Nursing Assistant](https://nursingjobs.now/jobs/encompass-health/nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Concord, NH |  | Dec 30 |
-| Voca Healthcare | [Travel CNA - Long Term Care](https://nursingjobs.now/jobs/voca-healthcare/travel-cna-long-term-care?utm_source=github&utm_medium=cna-jobs-list) | Claremont, NH | $31.40-$31.56/hr | Dec 30 |
-| Converdia Health Staffing | [Travel CNA - LTC](https://nursingjobs.now/jobs/converdia-health-staffing/travel-cna-ltc?utm_source=github&utm_medium=cna-jobs-list) | Claremont, NH | $792-$1,358/wk | Dec 30 |
-| Talent4Health | [Travel CNA - Long Term Care](https://nursingjobs.now/jobs/talent4health/travel-cna-long-term-care?utm_source=github&utm_medium=cna-jobs-list) | Claremont, NH | $1,076-$1,502/wk | Dec 30 |
 | Clear Choice Resources | [CNA/PCT - LTC](https://nursingjobs.now/jobs/clear-choice-resources/cna-pct-ltc?utm_source=github&utm_medium=cna-jobs-list) | Rochester and Franklin, NH | $458-$850/wk | Dec 30 |
-| Clear Choice Resources | [Travel CNA/PCT - LTC](https://nursingjobs.now/jobs/clear-choice-resources/travel-cna-pct-ltc?utm_source=github&utm_medium=cna-jobs-list) | Rochester, NH |  | Dec 30 |
 | Covenant Health (New England) | [Lic Nursing Asst](https://nursingjobs.now/jobs/covenant-health-new-england/lic-nursing-asst?utm_source=github&utm_medium=cna-jobs-list) | Nashua, NH |  | Dec 30 |
 | Covenant Health (New England) | [Night Shift LNA for Progressive Care Unit](https://nursingjobs.now/jobs/covenant-health-new-england/night-shift-lna-for-progressive-care-unit?utm_source=github&utm_medium=cna-jobs-list) | Nashua, NH |  | Dec 30 |
 | Executive Home Care | [Experienced LNA/PCA Caregiver](https://nursingjobs.now/jobs/executive-home-care/experienced-lna-pca-caregiver?utm_source=github&utm_medium=cna-jobs-list) | Goffstown, Amherst and 9 more, NH | $19-$24/hr | Dec 30 |
@@ -35,12 +39,12 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | GreenTree Healthcare Management | [Medication Nursing Assistant (MNA)](https://nursingjobs.now/jobs/greentree-healthcare-management/medication-nursing-assistant-mna?utm_source=github&utm_medium=cna-jobs-list) | Portsmouth, NH |  | Dec 30 |
 | Cheshire Medical Center | [LNA - Med Surg - Part Time](https://nursingjobs.now/jobs/cheshire-medical-center/lna-med-surg-part-time?utm_source=github&utm_medium=cna-jobs-list) | Keene, NH | $20.68 - $32.05/hour | Dec 29 |
 | Northeast Rehabilitation Hospital Network | [Licensed Nurse Assistant](https://nursingjobs.now/jobs/northeast-rehabilitation-hospital-network/licensed-nurse-assistant?utm_source=github&utm_medium=cna-jobs-list) | Manchester, Nashua and 1 more, NH |  | Dec 29 |
-| Pulse Healthcare Services | [Nursing Aide/Assistant, Nursing Aide/Assistant](https://nursingjobs.now/jobs/pulse-healthcare-services/nursing-aide-assistant-nursing-aide-assistant?utm_source=github&utm_medium=cna-jobs-list) | Claremont and Rochester, NH |  | Dec 28 |
 | Pulse Healthcare Services | [Certified Nursing Assistant, Skilled Nursing](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-skilled-nursing?utm_source=github&utm_medium=cna-jobs-list) | Portsmouth, NH |  | Dec 28 |
 | OneStaff Medical | [Travel Certified Nursing Assistant CNA Skilled Nursing - Claremont, NH](https://nursingjobs.now/jobs/onestaff-medical/travel-certified-nursing-assistant-cna-skilled-nursing-claremont-nh?utm_source=github&utm_medium=cna-jobs-list) | Claremont, NH | $928.57/wk | Dec 28 |
 | Benchmark Senior Living | [LNA - Licensed Nursing Assistant](https://nursingjobs.now/jobs/benchmark-senior-living/lna-licensed-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Bedford, Nashua and 1 more, NH |  | Dec 28 |
 | Northbridge Communities | [Full-Time LNA, 11p-7a](https://nursingjobs.now/jobs/northbridge-communities/full-time-lna-11p-7a?utm_source=github&utm_medium=cna-jobs-list) | Milford, NH |  | Dec 28 |
 | Northbridge Communities | [LNA Full-Time, 7a-3p, $2, 000 Sign On Bonus!](https://nursingjobs.now/jobs/northbridge-communities/lna-full-time-7a-3p-2-000-sign-on-bonus?utm_source=github&utm_medium=cna-jobs-list) | Milford, NH |  | Dec 28 |
+| ProCare USA | [Travel CNA - Claremont, NH](https://nursingjobs.now/jobs/procare-usa/travel-cna-claremont-nh?utm_source=github&utm_medium=cna-jobs-list) | Claremont, NH | $1,120-$1,352/wk | Dec 28 |
 | Tact Medical Staffing | [Travel CNA – LTC/SNF - Claremont, NH](https://nursingjobs.now/jobs/tact-medical-staffing/travel-cna-ltc-snf-claremont-nh?utm_source=github&utm_medium=cna-jobs-list) | Claremont, NH |  | Dec 28 |
 | Whole Hearted Home Care | [Caregiver / Personal Care Aide / HHA / LNA](https://nursingjobs.now/jobs/whole-hearted-home-care/caregiver-personal-care-aide-hha-lna?utm_source=github&utm_medium=cna-jobs-list) | Alton, NH | $18-$24/hr | Dec 26 |
 | Benchmark Senior Living | [11pm-7am LNA Licensed Nursing Assistant](https://nursingjobs.now/jobs/benchmark-senior-living/11pm-7am-lna-licensed-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Bedford, NH |  | Dec 24 |
@@ -55,22 +59,18 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | SolutionHealth | [Visiting Nurse Association- Licensed Nursing Assistant I- Hospice Care- Full Time](https://nursingjobs.now/jobs/solutionhealth/visiting-nurse-association-licensed-nursing-assistant-i-hospice-care-full-time?utm_source=github&utm_medium=cna-jobs-list) | Manchester, NH |  | Dec 23 |
 | Tact Medical Staffing | [Travel CNA – LTC/SNF - Rochester, NH](https://nursingjobs.now/jobs/tact-medical-staffing/travel-cna-ltc-snf-rochester-nh?utm_source=github&utm_medium=cna-jobs-list) | Rochester, NH | $864-$932/wk | Dec 23 |
 | Triage Staffing | [Travel Certified Nursing Assistant CNA - Rochester, NH](https://nursingjobs.now/jobs/triage-staffing/travel-certified-nursing-assistant-cna-rochester-nh?utm_source=github&utm_medium=cna-jobs-list) | Rochester, NH |  | Dec 23 |
+| Wellspring One | [Travel CNA: LTC - Rochester, NH](https://nursingjobs.now/jobs/wellspring-one/travel-cna-ltc-rochester-nh?utm_source=github&utm_medium=cna-jobs-list) | Rochester, NH | $755-$827/wk | Dec 23 |
 | SolutionHealth | [Licensed Nursing Assistant I- Cardiac Intermediate Care Unit- Full Time- Days](https://nursingjobs.now/jobs/solutionhealth/licensed-nursing-assistant-i-cardiac-intermediate-care-unit-full-time-days?utm_source=github&utm_medium=cna-jobs-list) | Manchester, NH |  | Dec 22 |
-| North Country Healthcare | [LNA- Med/Surg- Nights (Full Time- Onsite)](https://nursingjobs.now/jobs/north-country-healthcare/lna-med-surg-nights-full-time-onsite?utm_source=github&utm_medium=cna-jobs-list) | Lancaster, NH | $17.34/hr | Dec 21 |
-| Alice Peck Day Memorial Hospital | [Licensed Nursing Assistant (LNA) - Harvest Hill](https://nursingjobs.now/jobs/alice-peck-day-memorial-hospital/licensed-nursing-assistant-lna-harvest-hill?utm_source=github&utm_medium=cna-jobs-list) | Lebanon, NH | $20.68 - $32.05/hour | Dec 21 |
-| Prime Time Healthcare | [Travel CNA LTC - Portsmouth, NH](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-portsmouth-nh?utm_source=github&utm_medium=cna-jobs-list) | Portsmouth, NH | $1480.7-$1654.9/wk | Dec 20 |
-| Concord Hospital | [LNA / Pre Surgical Testing / Per Diem](https://nursingjobs.now/jobs/concord-hospital/lna-pre-surgical-testing-per-diem?utm_source=github&utm_medium=cna-jobs-list) | Concord, NH |  | Dec 18 |
-| DMC Primary Care | [Medical Assistant or LNA for Primary Care](https://nursingjobs.now/jobs/dmc-primary-care/medical-assistant-or-lna-for-primary-care?utm_source=github&utm_medium=cna-jobs-list) | Derry, Londonderry and 2 more, NH |  | Dec 18 |
 
 ## Patient care technicians
 
-Every open job by city area, with pay and employers: [Boston, MA](https://nursingjobs.now/occupations/patient-care-technician/in/boston-ma?utm_source=github&utm_medium=cna-jobs-list) (204), [Manchester, NH](https://nursingjobs.now/occupations/patient-care-technician/in/manchester-nh?utm_source=github&utm_medium=cna-jobs-list) (5).
+Every open job by city area, with pay and employers: [Boston, MA](https://nursingjobs.now/occupations/patient-care-technician/in/boston-ma?utm_source=github&utm_medium=cna-jobs-list) (203), [Manchester, NH](https://nursingjobs.now/occupations/patient-care-technician/in/manchester-nh?utm_source=github&utm_medium=cna-jobs-list) (5).
 
-**16 open in New Hampshire. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.75 and $22.50, with $22.50 in the middle. The 10 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/new-hampshire?utm_source=github&utm_medium=cna-jobs-list).
+**16 open in New Hampshire. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.75 and $22.50, with $22.50 in the middle. The 10 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/new-hampshire?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Londonderry, Nashua and 1 more, NH |  | Dec 30 |
+| DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Londonderry, Nashua and 1 more, NH |  | Jan 1 |
 | Mass General Brigham | [Patient Care Assistant Neuro BWH](https://nursingjobs.now/jobs/mass-general-brigham/patient-care-assistant-neuro-bwh?utm_source=github&utm_medium=cna-jobs-list) | Bedford, NH | $20.58 - $26.58/Hourly | Dec 29 |
 | ConvenientMD | [EMT-B (Patient Care Technician) - Urgent Care](https://nursingjobs.now/jobs/convenientmd/emt-b-patient-care-technician-urgent-care?utm_source=github&utm_medium=cna-jobs-list) | Manchester, NH |  | Dec 24 |
 | Cedar Healthcare Center - | [Personal Care Assistant (PCA) to Licensed Nurse Assistant (LNA)](https://nursingjobs.now/jobs/cedar-healthcare-center/personal-care-assistant-pca-to-licensed-nurse-assistant-lna?utm_source=github&utm_medium=cna-jobs-list) | Portsmouth, NH | $19/hr | Dec 24 |

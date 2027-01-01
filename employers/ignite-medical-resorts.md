@@ -5,9 +5,9 @@ description: "Open CNA and patient care technician jobs at Ignite Medical Resort
 
 # Ignite Medical Resorts: CNA and patient care technician jobs (2027)
 
-**8 open CNA and patient care technician jobs at Ignite Medical Resorts, from its own job site. Updated Dec 31, 2026.** [Ignite Medical Resorts on NursingJobs.Now](https://nursingjobs.now/employers/ignite-medical-resorts?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**7 open CNA and patient care technician jobs at Ignite Medical Resorts, from its own job site. Updated Jan 1, 2027.** [Ignite Medical Resorts on NursingJobs.Now](https://nursingjobs.now/employers/ignite-medical-resorts?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All CNA and patient care technician jobs](../README.md)
 
@@ -19,5 +19,4 @@ description: "Open CNA and patient care technician jobs at Ignite Medical Resort
 | [Certified Nursing Assistant NIGHT SHIFT](https://nursingjobs.now/jobs/ignite-medical-resorts/certified-nursing-assistant-night-shift?utm_source=github&utm_medium=cna-jobs-list) | Chesterton, IN | $18-$20.75/hr | Dec 29 |
 | [Certified Nursing Assistant- 12 HOUR SHIFTS](https://nursingjobs.now/jobs/ignite-medical-resorts/certified-nursing-assistant-12-hour-shifts?utm_source=github&utm_medium=cna-jobs-list) | McHenry, IL | $19-$25/hr | Dec 29 |
 | [Rehab Tech with CNA](https://nursingjobs.now/jobs/ignite-medical-resorts/rehab-tech-with-cna?utm_source=github&utm_medium=cna-jobs-list) | Batavia, IL | $16-$20/hr | Dec 29 |
-| [Rehab Tech with CNA Required](https://nursingjobs.now/jobs/ignite-medical-resorts/rehab-tech-with-cna-required?utm_source=github&utm_medium=cna-jobs-list) | Huntersville, NC | $12-$28/hr | Dec 29 |
-| [CMA/CMT/QMA](https://nursingjobs.now/jobs/ignite-medical-resorts/cma-cmt-qma?utm_source=github&utm_medium=cna-jobs-list) | Norman and Oklahoma City, OK | $16-$20/hr | Dec 28 |
+| [CMA/CMT/QMA](https://nursingjobs.now/jobs/ignite-medical-resorts/cma-cmt-qma?utm_source=github&utm_medium=cna-jobs-list) | Norman, OK | $16-$20/hr | Dec 28 |

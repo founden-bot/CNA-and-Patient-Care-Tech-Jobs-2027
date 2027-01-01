@@ -1,34 +1,34 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Idaho (2027)"
-description: "103 open CNA and patient care technician jobs in Idaho, at Nursa, Trinity Health, ScionHealth and others, with the pay each posting states. Updated every day."
+description: "95 open CNA and patient care technician jobs in Idaho, at Prime Time Healthcare, Nursa, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Idaho (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New CNA and patient care technician jobs in Idaho by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=ID&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Boise](../cities/boise-id.md) (15), [Lewiston](../cities/lewiston-id.md) (7)
+By city: [Boise](../cities/boise-id.md) (16), [Lewiston](../cities/lewiston-id.md) (7)
 
 ## Certified nursing assistants
 
-Every open job by city area, with pay and employers: [Boise, ID](https://nursingjobs.now/occupations/certified-nursing-assistant/in/boise-id?utm_source=github&utm_medium=cna-jobs-list) (54), [Lewiston, ID](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lewiston-id?utm_source=github&utm_medium=cna-jobs-list) (34), [Pocatello, ID](https://nursingjobs.now/occupations/certified-nursing-assistant/in/pocatello-id?utm_source=github&utm_medium=cna-jobs-list) (7).
+Every open job by city area, with pay and employers: [Boise, ID](https://nursingjobs.now/occupations/certified-nursing-assistant/in/boise-id?utm_source=github&utm_medium=cna-jobs-list) (47), [Lewiston, ID](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lewiston-id?utm_source=github&utm_medium=cna-jobs-list) (33), [Pocatello, ID](https://nursingjobs.now/occupations/certified-nursing-assistant/in/pocatello-id?utm_source=github&utm_medium=cna-jobs-list) (7).
 
-**97 open in Idaho. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.50 and $31.05, with $28.11 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/idaho?utm_source=github&utm_medium=cna-jobs-list).
+**89 open in Idaho. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.50 and $31.05, with $26.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/idaho?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Boise, Post Falls and 5 more, ID |  | Dec 31 |
+| Brookdale Senior Living | [Medication Technician](https://nursingjobs.now/jobs/brookdale-senior-living/medication-technician?utm_source=github&utm_medium=cna-jobs-list) | Chubbuck, Lewiston and 1 more, ID |  | Dec 31 |
 | Prime Time Healthcare | [Travel CNA LTC - Boise, ID](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-boise-id?utm_source=github&utm_medium=cna-jobs-list) | Boise, ID | $1093.44-$1222.08/wk | Dec 31 |
 | Prime Time Healthcare | [Travel CNA LTC - Lewiston, ID](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-lewiston-id?utm_source=github&utm_medium=cna-jobs-list) | Lewiston, ID | $1,139-$2,037/wk | Dec 31 |
 | Prime Time Healthcare | [Travel CNA LTC - Pocatello, ID](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-pocatello-id?utm_source=github&utm_medium=cna-jobs-list) | Pocatello, ID | $1,139-$2,037/wk | Dec 31 |
-| Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Boise, Post Falls and 5 more, ID |  | Dec 31 |
-| Brookdale Senior Living | [Medication Technician](https://nursingjobs.now/jobs/brookdale-senior-living/medication-technician?utm_source=github&utm_medium=cna-jobs-list) | Chubbuck, Lewiston and 1 more, ID |  | Dec 30 |
+| PACS Group | [CNA](https://nursingjobs.now/jobs/pacs-group/cna?utm_source=github&utm_medium=cna-jobs-list) | Lewiston and Nampa, ID |  | Dec 31 |
 | Encompass Health | [Nursing Assistant](https://nursingjobs.now/jobs/encompass-health/nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Boise, ID |  | Dec 30 |
 | Amare Medical Network | [Travel CNA - LTC](https://nursingjobs.now/jobs/amare-medical-network/travel-cna-ltc?utm_source=github&utm_medium=cna-jobs-list) | St. Maries, ID | $20.50-$30.95/hr | Dec 30 |
-| PACS Group | [CNA](https://nursingjobs.now/jobs/pacs-group/cna?utm_source=github&utm_medium=cna-jobs-list) | Lewiston and Nampa, ID |  | Dec 30 |
 | Trinity Health | [CNA/Nursing Assistant - Ortho Med Surg (Days)](https://nursingjobs.now/jobs/trinity-health/cna-nursing-assistant-ortho-med-surg-days?utm_source=github&utm_medium=cna-jobs-list) | Nampa, ID |  | Dec 30 |
 | Trinity Health | [CNA/Nursing Assistant - Ortho Med Surg (Nights)](https://nursingjobs.now/jobs/trinity-health/cna-nursing-assistant-ortho-med-surg-nights?utm_source=github&utm_medium=cna-jobs-list) | Nampa, ID |  | Dec 30 |
 | Life Care Centers of America | [Certified Nursing Aide (CNA) Float Pool](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-aide-cna-float-pool?utm_source=github&utm_medium=cna-jobs-list) | Boise, ID | $24-$28/hr | Dec 29 |
@@ -37,11 +37,11 @@ Every open job by city area, with pay and employers: [Boise, ID](https://nursing
 | Nursa | [Per Diem Certified Nursing Assistant CNA - Skilled Nursing, Memory Care $28.80 per hour - Boise, ID](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-skilled-nursing-memory-care-28-80-per-hour-boise?utm_source=github&utm_medium=cna-jobs-list) | Boise, ID | $28.8/hr | Dec 29 |
 | Trinity Health | [CNA Trauma MedSurg (Nights)](https://nursingjobs.now/jobs/trinity-health/cna-trauma-medsurg-nights?utm_source=github&utm_medium=cna-jobs-list) | Boise, ID |  | Dec 29 |
 | Pulse Healthcare Services | [Certified Nursing Assistant, Skilled Nursing](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-skilled-nursing?utm_source=github&utm_medium=cna-jobs-list) | St. Maries, ID |  | Dec 28 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $28.11 per hour - Eagle, ID](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-28-11-per-hour-eagle-id?utm_source=github&utm_medium=cna-jobs-list) | Eagle, ID | $28.11/hr | Dec 28 |
-| Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $33.29 per hour - Eagle, ID](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-33-29-per-hour-eagle-id?utm_source=github&utm_medium=cna-jobs-list) | Eagle, ID | $33.29/hr | Dec 28 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Psychiatric Unit $24.66 per hour - Boise, ID](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-psychiatric-unit-24-66-per-hour-boise-id?utm_source=github&utm_medium=cna-jobs-list) | Boise, ID | $24.66/hr | Dec 28 |
 | PACS Group | [PRN CNA](https://nursingjobs.now/jobs/pacs-group/prn-cna?utm_source=github&utm_medium=cna-jobs-list) | Lewiston, ID |  | Dec 28 |
 | Pinnacle Senior Living | [Medication Aide](https://nursingjobs.now/jobs/pinnacle-senior-living/medication-aide?utm_source=github&utm_medium=cna-jobs-list) | Boise, ID |  | Dec 28 |
 | ScionHealth | [Certified Nursing Assistant (CNA) Behavioral Health PRN Nights](https://nursingjobs.now/jobs/scionhealth/certified-nursing-assistant-cna-behavioral-health-prn-nights?utm_source=github&utm_medium=cna-jobs-list) | Lewiston, ID |  | Dec 28 |
+| Nursa | [Per Diem Certified Nursing Assistant CNA - Assisted Living $30.83 per hour - Eagle, ID](https://nursingjobs.now/jobs/nursa/per-diem-certified-nursing-assistant-cna-assisted-living-30-83-per-hour-eagle-id?utm_source=github&utm_medium=cna-jobs-list) | Eagle, ID | $30.83/hr | Dec 27 |
 | Bingham Memorial Hospital | [Certified Nursing Assistant (CNA) - Med/Surg](https://nursingjobs.now/jobs/bingham-memorial-hospital/certified-nursing-assistant-cna-med-surg?utm_source=github&utm_medium=cna-jobs-list) | Idaho |  | Dec 23 |
 | Integral Senior Living | [Medication Tech - Boise, ID](https://nursingjobs.now/jobs/integral-senior-living/medication-tech-boise-id?utm_source=github&utm_medium=cna-jobs-list) | Boise, ID |  | Dec 23 |
 | Family Health Services | [Nursing Staff - (CNA, MA, CMA, LPN) - Burley Clinic](https://nursingjobs.now/jobs/family-health-services/nursing-staff-cna-ma-cma-lpn-burley-clinic?utm_source=github&utm_medium=cna-jobs-list) | Burley, ID |  | Dec 22 |
@@ -64,11 +64,11 @@ Every open job by city area, with pay and employers: [Boise, ID](https://nursing
 
 ## Patient care technicians
 
-**6 open in Idaho. Updated Dec 31, 2026.** The 5 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/idaho?utm_source=github&utm_medium=cna-jobs-list).
+**6 open in Idaho. Updated Jan 1, 2027.** The 5 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/idaho?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Hayden and Boise, ID |  | Dec 30 |
+| DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Hayden and Boise, ID |  | Jan 1 |
 | Energy Employee Services | [Patient Care Assistant (PCA)](https://nursingjobs.now/jobs/energy-employee-services/patient-care-assistant-pca?utm_source=github&utm_medium=cna-jobs-list) | Idaho Falls, ID |  | Dec 27 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Boise, ID](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-boise-id?utm_source=github&utm_medium=cna-jobs-list) | Boise, ID |  | Dec 18 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Moscow, ID](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-moscow-id?utm_source=github&utm_medium=cna-jobs-list) | Moscow, ID |  | Dec 8 |

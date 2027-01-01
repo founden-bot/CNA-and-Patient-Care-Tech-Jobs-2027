@@ -5,9 +5,9 @@ description: "5 open CNA and patient care technician jobs in Kansas City, Kansas
 
 # CNA and Patient Care Tech Jobs in Kansas City, KS (2027)
 
-**5 open CNA and patient care technician jobs in Kansas City, KS, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 143 certified nursing assistant jobs in the Kansas City, MO area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/kansas-city-mo?utm_source=github&utm_medium=cna-jobs-list) and [all 26 patient care technician jobs in the Kansas City, MO area](https://nursingjobs.now/occupations/patient-care-technician/in/kansas-city-mo?utm_source=github&utm_medium=cna-jobs-list).
+**5 open CNA and patient care technician jobs in Kansas City, KS, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 144 certified nursing assistant jobs in the Kansas City, MO area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/kansas-city-mo?utm_source=github&utm_medium=cna-jobs-list) and [all 27 patient care technician jobs in the Kansas City, MO area](https://nursingjobs.now/occupations/patient-care-technician/in/kansas-city-mo?utm_source=github&utm_medium=cna-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Kansas](../states/kansas.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=KS&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
 

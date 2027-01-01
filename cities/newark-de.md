@@ -5,15 +5,15 @@ description: "8 open CNA and patient care technician jobs in Newark, Delaware, w
 
 # CNA and Patient Care Tech Jobs in Newark, DE (2027)
 
-**8 open CNA and patient care technician jobs in Newark, DE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Delaware, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/delaware?utm_source=github&utm_medium=cna-jobs-list).
+**8 open CNA and patient care technician jobs in Newark, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Delaware, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/delaware?utm_source=github&utm_medium=cna-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Delaware](../states/delaware.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=DE&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 30 |
+| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 31 |
 | VITAS Healthcare | [Hospice Aide- CNA/HHA](https://nursingjobs.now/jobs/vitas-healthcare/hospice-aide-cna-hha?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 30 |
 | Maxim Healthcare Services | [CNA](https://nursingjobs.now/jobs/maxim-healthcare-services/cna?utm_source=github&utm_medium=cna-jobs-list) | $18 - $19 / per hour | Dec 28 |
 | Fresenius Medical Care | [Patient Care Technician-PCT- Training Provided - Newark, DE](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-training-provided-newark-de?utm_source=github&utm_medium=cna-jobs-list) | $17.00 - $27.00/hour | Dec 21 |

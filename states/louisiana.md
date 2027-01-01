@@ -1,29 +1,29 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Louisiana (2027)"
-description: "157 open CNA and patient care technician jobs in Louisiana, at Lake Charles Memorial Health System, Ochsner Health, FMOL Health and others, with the pay each posting states. Updated every day."
+description: "155 open CNA and patient care technician jobs in Louisiana, at FMOL Health, Lake Charles Memorial Health System, Ochsner Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Louisiana (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New CNA and patient care technician jobs in Louisiana by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=LA&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Shreveport](../cities/shreveport-la.md) (10), [New Orleans](../cities/new-orleans-la.md) (7), [Lake Charles](../cities/lake-charles-la.md) (6), [Baton Rouge](../cities/baton-rouge-la.md) (5), [Lafayette](../cities/lafayette-la.md) (5)
+By city: [Shreveport](../cities/shreveport-la.md) (9), [New Orleans](../cities/new-orleans-la.md) (7), [Lake Charles](../cities/lake-charles-la.md) (6), [Baton Rouge](../cities/baton-rouge-la.md) (5), [Lafayette](../cities/lafayette-la.md) (5)
 
 ## Certified nursing assistants
 
-Every open job by city area, with pay and employers: [Shreveport, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/shreveport-la?utm_source=github&utm_medium=cna-jobs-list) (18), [Baton Rouge, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/baton-rouge-la?utm_source=github&utm_medium=cna-jobs-list) (16), [Lafayette, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lafayette-la?utm_source=github&utm_medium=cna-jobs-list) (14), [New Orleans, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/new-orleans-la?utm_source=github&utm_medium=cna-jobs-list) (14), [Monroe, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/monroe-la?utm_source=github&utm_medium=cna-jobs-list) (13), [Lake Charles, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lake-charles-la?utm_source=github&utm_medium=cna-jobs-list) (10), [Slidell, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/slidell-la?utm_source=github&utm_medium=cna-jobs-list) (9), [Houma, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/houma-la?utm_source=github&utm_medium=cna-jobs-list) (8), [Alexandria, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/alexandria-la?utm_source=github&utm_medium=cna-jobs-list) (6).
+Every open job by city area, with pay and employers: [Shreveport, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/shreveport-la?utm_source=github&utm_medium=cna-jobs-list) (18), [Baton Rouge, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/baton-rouge-la?utm_source=github&utm_medium=cna-jobs-list) (16), [Lafayette, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lafayette-la?utm_source=github&utm_medium=cna-jobs-list) (14), [New Orleans, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/new-orleans-la?utm_source=github&utm_medium=cna-jobs-list) (14), [Monroe, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/monroe-la?utm_source=github&utm_medium=cna-jobs-list) (13), [Lake Charles, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lake-charles-la?utm_source=github&utm_medium=cna-jobs-list) (10), [Houma, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/houma-la?utm_source=github&utm_medium=cna-jobs-list) (8), [Slidell, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/slidell-la?utm_source=github&utm_medium=cna-jobs-list) (8), [Alexandria, LA](https://nursingjobs.now/occupations/certified-nursing-assistant/in/alexandria-la?utm_source=github&utm_medium=cna-jobs-list) (6).
 
-**117 open in Louisiana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $11.00 and $14.00, with $13.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/louisiana?utm_source=github&utm_medium=cna-jobs-list).
+**116 open in Louisiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $11.00 and $14.00, with $13.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/louisiana?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Pediatric Home Service | [Pediatric CNA](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-cna?utm_source=github&utm_medium=cna-jobs-list) | Metairie, LA |  | Dec 31 |
+| Pediatric Home Service | [Pediatric CNA](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-cna?utm_source=github&utm_medium=cna-jobs-list) | Metairie, LA |  | Jan 1 |
+| Brookdale Senior Living | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/brookdale-senior-living/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Bossier City and Lafayette, LA |  | Dec 31 |
 | CHRISTUS Health | [Certified Nursing Assistant - Acute MedSurgical A - Alexandria, LA](https://nursingjobs.now/jobs/christus-health/certified-nursing-assistant-acute-medsurgical-a-alexandria-la?utm_source=github&utm_medium=cna-jobs-list) | Alexandria, LA |  | Dec 31 |
-| Brookdale Senior Living | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/brookdale-senior-living/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Bossier City and Lafayette, LA |  | Dec 30 |
 | Encompass Health | [Nursing Assistant](https://nursingjobs.now/jobs/encompass-health/nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Shreveport, LA |  | Dec 30 |
 | Ochsner Health | [Certified Nursing Assistant (CNA) Pediatric Acute Care Unit - OMC, Jeff Hwy - FT - Days](https://nursingjobs.now/jobs/ochsner-health/certified-nursing-assistant-cna-pediatric-acute-care-unit-omc-jeff-hwy-ft-days?utm_source=github&utm_medium=cna-jobs-list) | New Orleans, LA |  | Dec 30 |
 | Ochsner Health | [Certified Nursing Assistant Med. Surg/Tele IMTA days](https://nursingjobs.now/jobs/ochsner-health/certified-nursing-assistant-med-surg-tele-imta-days?utm_source=github&utm_medium=cna-jobs-list) | New Orleans, LA |  | Dec 30 |
@@ -64,20 +64,19 @@ Every open job by city area, with pay and employers: [Shreveport, LA](https://nu
 
 ## Patient care technicians
 
-Every open job by city area, with pay and employers: [New Orleans, LA](https://nursingjobs.now/occupations/patient-care-technician/in/new-orleans-la?utm_source=github&utm_medium=cna-jobs-list) (12), [Lake Charles, LA](https://nursingjobs.now/occupations/patient-care-technician/in/lake-charles-la?utm_source=github&utm_medium=cna-jobs-list) (7), [Shreveport, LA](https://nursingjobs.now/occupations/patient-care-technician/in/shreveport-la?utm_source=github&utm_medium=cna-jobs-list) (7).
+Every open job by city area, with pay and employers: [New Orleans, LA](https://nursingjobs.now/occupations/patient-care-technician/in/new-orleans-la?utm_source=github&utm_medium=cna-jobs-list) (11), [Shreveport, LA](https://nursingjobs.now/occupations/patient-care-technician/in/shreveport-la?utm_source=github&utm_medium=cna-jobs-list) (7), [Lake Charles, LA](https://nursingjobs.now/occupations/patient-care-technician/in/lake-charles-la?utm_source=github&utm_medium=cna-jobs-list) (6).
 
-**40 open in Louisiana. Updated Dec 31, 2026.** The 25 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/louisiana?utm_source=github&utm_medium=cna-jobs-list).
+**39 open in Louisiana. Updated Jan 1, 2027.** The 26 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/louisiana?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Kenner, Terrytown and 1 more, LA |  | Jan 1 |
+| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Hammond, LA |  | Dec 31 |
+| AFNB Home Care | [PCA (Patient Care Assistant) - Own Transportation Required](https://nursingjobs.now/jobs/afnb-home-care/pca-patient-care-assistant-own-transportation-required?utm_source=github&utm_medium=cna-jobs-list) | Jonesboro, LA | $10.5/hr | Dec 31 |
 | FMOL Health | [Nurse Technician - Our Lady of the Angels](https://nursingjobs.now/jobs/fmol-health/nurse-technician-our-lady-of-the-angels?utm_source=github&utm_medium=cna-jobs-list) | Bogalusa, LA |  | Dec 30 |
-| Innovative Renal Care | [Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Hammond, LA |  | Dec 30 |
-| DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) | Terrytown and Shreveport, LA |  | Dec 30 |
 | LCMC Health | [Patient Care Technician Certified Float Pool Full-time](https://nursingjobs.now/jobs/lcmc-health/patient-care-technician-certified-float-pool-full-time?utm_source=github&utm_medium=cna-jobs-list) | New Orleans, LA |  | Dec 30 |
 | Ochsner Health | [Patient Care Technician -OMC -Jeff - Hwy- NPU -Nights](https://nursingjobs.now/jobs/ochsner-health/patient-care-technician-omc-jeff-hwy-npu-nights?utm_source=github&utm_medium=cna-jobs-list) | New Orleans, LA |  | Dec 30 |
-| LCMC Health | [PCT Spinal Cord Injury Rehab PRN](https://nursingjobs.now/jobs/lcmc-health/pct-spinal-cord-injury-rehab-prn?utm_source=github&utm_medium=cna-jobs-list) | New Orleans, LA |  | Dec 29 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Bossier City, LA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-bossier-city-la?utm_source=github&utm_medium=cna-jobs-list) | Bossier City, LA |  | Dec 28 |
-| Lake Charles Memorial Health System | [Unit Tech- Part Time](https://nursingjobs.now/jobs/lake-charles-memorial-health-system/unit-tech-part-time?utm_source=github&utm_medium=cna-jobs-list) | Lake Charles, LA |  | Dec 23 |
 | Fresenius Medical Care | [PCT - Denham Springs, LA](https://nursingjobs.now/jobs/fresenius-medical-care/pct-denham-springs-la?utm_source=github&utm_medium=cna-jobs-list) | Denham Springs, LA |  | Dec 23 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Delta, LA](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-delta-la?utm_source=github&utm_medium=cna-jobs-list) | Delta, LA |  | Dec 23 |
 | Lake Charles Memorial Health System | [Unit Tech- Full Time](https://nursingjobs.now/jobs/lake-charles-memorial-health-system/unit-tech-full-time?utm_source=github&utm_medium=cna-jobs-list) | Lake Charles, LA |  | Dec 22 |
@@ -85,8 +84,10 @@ Every open job by city area, with pay and employers: [New Orleans, LA](https://n
 | AFNB Home Care | [PCA (Patient Care Assistant))](https://nursingjobs.now/jobs/afnb-home-care/pca-patient-care-assistant?utm_source=github&utm_medium=cna-jobs-list) | Vinton, LA | $10.50-$11/hr | Dec 18 |
 | Thibodaux Regional Health System | [Patient Care Tech](https://nursingjobs.now/jobs/thibodaux-regional-health-system/patient-care-tech?utm_source=github&utm_medium=cna-jobs-list) | Thibodaux, LA |  | Dec 18 |
 | Lake Charles Memorial Health System | [Patient Care Tech- Full Time - 7p-7a](https://nursingjobs.now/jobs/lake-charles-memorial-health-system/patient-care-tech-full-time-7p-7a?utm_source=github&utm_medium=cna-jobs-list) | Lake Charles, LA |  | Dec 17 |
+| Lake Charles Memorial Health System | [Unit Tech](https://nursingjobs.now/jobs/lake-charles-memorial-health-system/unit-tech?utm_source=github&utm_medium=cna-jobs-list) | Lake Charles, LA |  | Dec 17 |
 | Fast Pace Health | [Clinical Tech. (Medical Assistant)](https://nursingjobs.now/jobs/fast-pace-health/clinical-tech-medical-assistant?utm_source=github&utm_medium=cna-jobs-list) | Morgan City, Ponchatoula and 2 more, LA |  | Dec 17 |
 | Terrebonne General Health System | [Patient Care Tech](https://nursingjobs.now/jobs/terrebonne-general-health-system/patient-care-tech?utm_source=github&utm_medium=cna-jobs-list) | Houma, LA |  | Dec 17 |
+| LCMC Health | [PCT Spinal Cord Injury Rehab FT Days](https://nursingjobs.now/jobs/lcmc-health/pct-spinal-cord-injury-rehab-ft-days?utm_source=github&utm_medium=cna-jobs-list) | New Orleans, LA |  | Dec 16 |
 | Willis-Knighton Health System | [Nurse Tech](https://nursingjobs.now/jobs/willis-knighton-health-system/nurse-tech?utm_source=github&utm_medium=cna-jobs-list) | Shreveport, LA |  | Dec 14 |
 | Vibra Healthcare | [Patient Care Technician Full Time](https://nursingjobs.now/jobs/vibra-healthcare/patient-care-technician-full-time?utm_source=github&utm_medium=cna-jobs-list) | Shreveport, LA |  | Dec 1 |
 | Fast Pace Health | [Clinical Tech. (Medical Assistant)-Float](https://nursingjobs.now/jobs/fast-pace-health/clinical-tech-medical-assistant-float?utm_source=github&utm_medium=cna-jobs-list) | Shreveport and Moss Bluff, LA |  | Nov 10 |

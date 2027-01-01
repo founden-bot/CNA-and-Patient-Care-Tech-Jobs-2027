@@ -1,20 +1,21 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Louisville, KY (2027)"
-description: "12 open CNA and patient care technician jobs in Louisville, Kentucky, with the pay each posting states. Updated every day."
+description: "13 open CNA and patient care technician jobs in Louisville, Kentucky, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Louisville, KY (2027)
 
-**12 open CNA and patient care technician jobs in Louisville, KY, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 63 certified nursing assistant jobs in the Louisville, KY area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/louisville-ky?utm_source=github&utm_medium=cna-jobs-list) and [all 12 patient care technician jobs in the Louisville, KY area](https://nursingjobs.now/occupations/patient-care-technician/in/louisville-ky?utm_source=github&utm_medium=cna-jobs-list).
+**13 open CNA and patient care technician jobs in Louisville, KY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 63 certified nursing assistant jobs in the Louisville, KY area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/louisville-ky?utm_source=github&utm_medium=cna-jobs-list) and [all 11 patient care technician jobs in the Louisville, KY area](https://nursingjobs.now/occupations/patient-care-technician/in/louisville-ky?utm_source=github&utm_medium=cna-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Kentucky](../states/kentucky.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=KY&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) |  | Jan 1 |
+| Health Advocates Network | [CNA - LTC](https://nursingjobs.now/jobs/health-advocates-network/cna-ltc?utm_source=github&utm_medium=cna-jobs-list) |  | Jan 1 |
 | Active Day | [PCA Aides - PCA](https://nursingjobs.now/jobs/active-day/pca-aides-pca?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 30 |
-| DaVita | [Patient Care Technician](https://nursingjobs.now/jobs/davita/patient-care-technician?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 30 |
 | LifePoint Health | [Certified Nurse Aide (CNA), PRN - Rehab](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna-prn-rehab?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 30 |
 | PACS Group | [Certified Nursing Assistant](https://nursingjobs.now/jobs/pacs-group/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 30 |
 | UofL Health | [Patient Care Assistant, UofL Hospital, Float Pool, 7p-7a - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/patient-care-assistant-uofl-hospital-float-pool-7p-7a-louisville-ky?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 24 |

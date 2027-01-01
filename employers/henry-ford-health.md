@@ -5,9 +5,9 @@ description: "Open CNA and patient care technician jobs at Henry Ford Health, wi
 
 # Henry Ford Health: CNA and patient care technician jobs (2027)
 
-**6 open CNA and patient care technician jobs at Henry Ford Health, from its own job site. Updated Dec 31, 2026.** [Henry Ford Health on NursingJobs.Now](https://nursingjobs.now/employers/henry-ford-health?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**6 open CNA and patient care technician jobs at Henry Ford Health, from its own job site. Updated Jan 1, 2027.** [Henry Ford Health on NursingJobs.Now](https://nursingjobs.now/employers/henry-ford-health?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All CNA and patient care technician jobs](../README.md)
 

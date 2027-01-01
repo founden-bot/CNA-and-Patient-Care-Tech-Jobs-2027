@@ -5,21 +5,20 @@ description: "Open CNA and patient care technician jobs at Pulse Healthcare Serv
 
 # Pulse Healthcare Services: CNA and patient care technician jobs (2027)
 
-**10 open CNA and patient care technician jobs at Pulse Healthcare Services, from its own job site. Updated Dec 31, 2026.** [Pulse Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/pulse-healthcare-services?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**9 open CNA and patient care technician jobs at Pulse Healthcare Services, from its own job site. Updated Jan 1, 2027.** [Pulse Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/pulse-healthcare-services?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All CNA and patient care technician jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Certified Nursing Assistant, Med/Surg](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-med-surg?utm_source=github&utm_medium=cna-jobs-list) | Fairbanks, AK |  | Dec 31 |
+| [Nursing Aide/Assistant, Nursing Aide/Assistant](https://nursingjobs.now/jobs/pulse-healthcare-services/nursing-aide-assistant-nursing-aide-assistant?utm_source=github&utm_medium=cna-jobs-list) | Claremont and Rochester, NH |  | Dec 31 |
 | [Certified Nursing Assistant, Long-Term Care](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-long-term-care?utm_source=github&utm_medium=cna-jobs-list) | Valdez and Wrangell, AK |  | Dec 30 |
 | [Certified Nursing Assistant, MS/TELE](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-ms-tele?utm_source=github&utm_medium=cna-jobs-list) | Salem, OR |  | Dec 30 |
 | [Certified Nursing Assistant, Asst.Living](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-asst-living?utm_source=github&utm_medium=cna-jobs-list) | Aspen, CO |  | Dec 29 |
 | [Certified Nursing Assistant, Rehab](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-rehab?utm_source=github&utm_medium=cna-jobs-list) | Elizabethtown, KY |  | Dec 29 |
 | [Certified Nursing Assistant, Geriatrics](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-geriatrics?utm_source=github&utm_medium=cna-jobs-list) | Fairbanks, AK |  | Dec 28 |
 | [Certified Nursing Assistant, Skilled Nursing](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-skilled-nursing?utm_source=github&utm_medium=cna-jobs-list) | Sells, AZ |  | Dec 28 |
-| [Nursing Aide/Assistant, Nursing Aide/Assistant](https://nursingjobs.now/jobs/pulse-healthcare-services/nursing-aide-assistant-nursing-aide-assistant?utm_source=github&utm_medium=cna-jobs-list) | Claremont and Rochester, NH |  | Dec 28 |
 | [Allied Technician, Patient Care Tech](https://nursingjobs.now/jobs/pulse-healthcare-services/allied-technician-patient-care-tech?utm_source=github&utm_medium=cna-jobs-list) | Pittsfield, MA |  | Dec 23 |
-| [Certified Nursing Assistant, ER/Trauma](https://nursingjobs.now/jobs/pulse-healthcare-services/certified-nursing-assistant-er-trauma?utm_source=github&utm_medium=cna-jobs-list) | Goodland, KS |  | Dec 22 |

@@ -5,9 +5,9 @@ description: "Open CNA and patient care technician jobs at Prime Time Healthcare
 
 # Prime Time Healthcare: CNA and patient care technician jobs (2027)
 
-**33 open CNA and patient care technician jobs at Prime Time Healthcare, from its own job site. Updated Dec 31, 2026.** [Prime Time Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/prime-time-healthcare?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**31 open CNA and patient care technician jobs at Prime Time Healthcare, from its own job site. Updated Jan 1, 2027.** [Prime Time Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/prime-time-healthcare?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All CNA and patient care technician jobs](../README.md)
 
@@ -31,7 +31,6 @@ description: "Open CNA and patient care technician jobs at Prime Time Healthcare
 | [Travel CNA Med Surg - Tulsa, OK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-med-surg-tulsa-ok?utm_source=github&utm_medium=cna-jobs-list) | Tulsa, OK | $1002.32-$1120.24/wk | Dec 31 |
 | [Travel CNA LTC - Waconia, MN](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-waconia-mn?utm_source=github&utm_medium=cna-jobs-list) | Waconia, MN | $998.45-$1115.91/wk | Dec 27 |
 | [Travel CNA LTC - Howard, SD](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-howard-sd?utm_source=github&utm_medium=cna-jobs-list) | Howard, SD | $956.76-$1069.32/wk | Dec 25 |
-| [Travel CNA LTC - Spring Grove, MN](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-spring-grove-mn?utm_source=github&utm_medium=cna-jobs-list) | Spring Grove, MN | $998.45-$1115.91/wk | Dec 25 |
 | [Travel CNA LTC - Syracuse, NE](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-syracuse-ne?utm_source=github&utm_medium=cna-jobs-list) | Syracuse, NE | $956.76-$1069.32/wk | Dec 25 |
 | [Travel CNA LTC - Aberdeen, SD](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-aberdeen-sd?utm_source=github&utm_medium=cna-jobs-list) | Aberdeen, SD | $1252.9-$1400.3/wk | Dec 23 |
 | [Travel CNA LTC - Charleston, WV](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-charleston-wv?utm_source=github&utm_medium=cna-jobs-list) | Charleston, WV | $820-$942/wk | Dec 23 |
@@ -44,5 +43,4 @@ description: "Open CNA and patient care technician jobs at Prime Time Healthcare
 | [Travel CNA LTC - Kenmare, ND](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-kenmare-nd?utm_source=github&utm_medium=cna-jobs-list) | Kenmare, ND | $1025.1-$1145.7/wk | Dec 20 |
 | [Travel CNA LTC - Mandan, ND](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-mandan-nd?utm_source=github&utm_medium=cna-jobs-list) | Mandan, ND | $956.76-$1069.32/wk | Dec 20 |
 | [Travel CNA LTC - Middlebury, VT](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-middlebury-vt?utm_source=github&utm_medium=cna-jobs-list) | Middlebury, VT | $1366.8-$1527.6/wk | Dec 20 |
-| [Travel CNA LTC - Portsmouth, NH](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-portsmouth-nh?utm_source=github&utm_medium=cna-jobs-list) | Portsmouth, NH | $1480.7-$1654.9/wk | Dec 20 |
 | [Travel CNA LTC - South Philippi, WV](https://nursingjobs.now/jobs/prime-time-healthcare/travel-cna-ltc-south-philippi-wv?utm_source=github&utm_medium=cna-jobs-list) | South Philippi, WV | $911.2-$1018.4/wk | Dec 20 |

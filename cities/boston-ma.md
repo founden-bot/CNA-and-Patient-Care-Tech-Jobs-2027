@@ -5,9 +5,9 @@ description: "13 open CNA and patient care technician jobs in Boston, Massachuse
 
 # CNA and Patient Care Tech Jobs in Boston, MA (2027)
 
-**13 open CNA and patient care technician jobs in Boston, MA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 372 certified nursing assistant jobs in the Boston, MA area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/boston-ma?utm_source=github&utm_medium=cna-jobs-list) and [all 204 patient care technician jobs in the Boston, MA area](https://nursingjobs.now/occupations/patient-care-technician/in/boston-ma?utm_source=github&utm_medium=cna-jobs-list).
+**13 open CNA and patient care technician jobs in Boston, MA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 376 certified nursing assistant jobs in the Boston, MA area](https://nursingjobs.now/occupations/certified-nursing-assistant/in/boston-ma?utm_source=github&utm_medium=cna-jobs-list) and [all 203 patient care technician jobs in the Boston, MA area](https://nursingjobs.now/occupations/patient-care-technician/in/boston-ma?utm_source=github&utm_medium=cna-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Massachusetts](../states/massachusetts.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=MA&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md)
 

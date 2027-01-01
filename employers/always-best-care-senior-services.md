@@ -5,9 +5,9 @@ description: "Open CNA and patient care technician jobs at Always Best Care Seni
 
 # Always Best Care Senior Services: CNA and patient care technician jobs (2027)
 
-**9 open CNA and patient care technician jobs at Always Best Care Senior Services, from its own job site. Updated Dec 31, 2026.** [Always Best Care Senior Services on NursingJobs.Now](https://nursingjobs.now/employers/always-best-care-senior-services?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**8 open CNA and patient care technician jobs at Always Best Care Senior Services, from its own job site. Updated Jan 1, 2027.** [Always Best Care Senior Services on NursingJobs.Now](https://nursingjobs.now/employers/always-best-care-senior-services?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All CNA and patient care technician jobs](../README.md)
 
@@ -20,5 +20,4 @@ description: "Open CNA and patient care technician jobs at Always Best Care Seni
 | [Certified Caregiver (HCA/CNA)](https://nursingjobs.now/jobs/always-best-care-senior-services/certified-caregiver-hca-cna?utm_source=github&utm_medium=cna-jobs-list) | Lynnwood, WA | $22-$25/hr | Dec 4 |
 | [Experienced Caregiver – HCA or CNA](https://nursingjobs.now/jobs/always-best-care-senior-services/experienced-caregiver-hca-or-cna?utm_source=github&utm_medium=cna-jobs-list) | Mukilteo, WA | $22-$25/hr | Dec 4 |
 | [HCA or CNA – In-Home Caregiver](https://nursingjobs.now/jobs/always-best-care-senior-services/hca-or-cna-in-home-caregiver?utm_source=github&utm_medium=cna-jobs-list) | Mountlake Terrace, WA | $22-$25/hr | Dec 4 |
-| [IMMEDIATE HIRE – CNAs WANTED! Highly Desirable 12-Hour Shifts / Mondays & Fridays / $17/Hour](https://nursingjobs.now/jobs/always-best-care-senior-services/immediate-hire-cnas-wanted-highly-desirable-12-hour-shifts-mondays-fridays-17-hour?utm_source=github&utm_medium=cna-jobs-list) | Albuquerque, NM | $17/hr | Nov 10 |
 | [NOW HIRING PCA AND CNA](https://nursingjobs.now/jobs/always-best-care-senior-services/now-hiring-pca-and-cna?utm_source=github&utm_medium=cna-jobs-list) | Ware Shoals and Abbeville, SC | $12-$17/hr | Oct 20, 2023 |

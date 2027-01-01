@@ -5,14 +5,16 @@ description: "Open CNA and patient care technician jobs at Allegro Senior Living
 
 # Allegro Senior Living: CNA and patient care technician jobs (2027)
 
-**14 open CNA and patient care technician jobs at Allegro Senior Living, from its own job site. Updated Dec 31, 2026.** [Allegro Senior Living on NursingJobs.Now](https://nursingjobs.now/employers/allegro-senior-living?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**16 open CNA and patient care technician jobs at Allegro Senior Living, from its own job site. Updated Jan 1, 2027.** [Allegro Senior Living on NursingJobs.Now](https://nursingjobs.now/employers/allegro-senior-living?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All CNA and patient care technician jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [CNA / CHHA / Caregiver – Assisted Living & Memory Care / Harrington Park, NJ](https://nursingjobs.now/jobs/allegro-senior-living/cna-chha-caregiver-assisted-living-memory-care-harrington-park-nj?utm_source=github&utm_medium=cna-jobs-list) | Harrington Park, Dumont and 4 more, NJ |  | Dec 31 |
+| [Medication Aide / Med Tech (Certified) – Assisted Living](https://nursingjobs.now/jobs/allegro-senior-living/medication-aide-med-tech-certified-assisted-living?utm_source=github&utm_medium=cna-jobs-list) | Harrington Park, Dumont and 4 more, NJ | $22.00/hr | Dec 31 |
 | [Resident Assistant /CNA.PCA](https://nursingjobs.now/jobs/allegro-senior-living/resident-assistant-cna-pca?utm_source=github&utm_medium=cna-jobs-list) | Wilson, NC | $15.63 - $18.91/hr | Dec 30 |
 | [Caregiver (Resident Assistant), CNA, PCA](https://nursingjobs.now/jobs/allegro-senior-living/caregiver-resident-assistant-cna-pca?utm_source=github&utm_medium=cna-jobs-list) | Vinton, IA |  | Dec 29 |
 | [Caregiver - CNA- Resident Assistant](https://nursingjobs.now/jobs/allegro-senior-living/caregiver-cna-resident-assistant?utm_source=github&utm_medium=cna-jobs-list) | Nevada, IA |  | Dec 29 |

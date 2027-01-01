@@ -5,9 +5,9 @@ description: "Open CNA and patient care technician jobs at CHRISTUS Health, with
 
 # CHRISTUS Health: CNA and patient care technician jobs (2027)
 
-**11 open CNA and patient care technician jobs at CHRISTUS Health, from its own job site. Updated Dec 31, 2026.** [CHRISTUS Health on NursingJobs.Now](https://nursingjobs.now/employers/christus-health?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**10 open CNA and patient care technician jobs at CHRISTUS Health, from its own job site. Updated Jan 1, 2027.** [CHRISTUS Health on NursingJobs.Now](https://nursingjobs.now/employers/christus-health?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All CNA and patient care technician jobs](../README.md)
 
@@ -16,7 +16,6 @@ description: "Open CNA and patient care technician jobs at CHRISTUS Health, with
 | [Certified Nursing Assistant - Acute MedSurgical A - Alexandria, LA](https://nursingjobs.now/jobs/christus-health/certified-nursing-assistant-acute-medsurgical-a-alexandria-la?utm_source=github&utm_medium=cna-jobs-list) | Alexandria, LA |  | Dec 31 |
 | [Patient Care Assistant I - Multi Specialty - Santa Fe, NM](https://nursingjobs.now/jobs/christus-health/patient-care-assistant-i-multi-specialty-santa-fe-nm?utm_source=github&utm_medium=cna-jobs-list) | Santa Fe, NM |  | Dec 30 |
 | [Patient Care Technician - Acute MedSurgical A - Beaumont, TX](https://nursingjobs.now/jobs/christus-health/patient-care-technician-acute-medsurgical-a-beaumont-tx?utm_source=github&utm_medium=cna-jobs-list) | Beaumont, TX |  | Dec 30 |
-| [Certified Nursing Assistant - Acute Physical Rehab - Texarkana, TX](https://nursingjobs.now/jobs/christus-health/certified-nursing-assistant-acute-physical-rehab-texarkana-tx?utm_source=github&utm_medium=cna-jobs-list) | Texarkana, TX |  | Dec 29 |
 | [Nursing Assistant - Acute MedSurgical A - Alamogordo, NM](https://nursingjobs.now/jobs/christus-health/nursing-assistant-acute-medsurgical-a-alamogordo-nm?utm_source=github&utm_medium=cna-jobs-list) | Alamogordo, NM |  | Dec 28 |
 | [Nursing Assistant - Acute MedSurgical B - Santa Fe, NM](https://nursingjobs.now/jobs/christus-health/nursing-assistant-acute-medsurgical-b-santa-fe-nm?utm_source=github&utm_medium=cna-jobs-list) | Santa Fe, NM |  | Dec 22 |
 | [Certified Nursing Assistant - Acute MedSurgical B - Santa Fe, NM](https://nursingjobs.now/jobs/christus-health/certified-nursing-assistant-acute-medsurgical-b-santa-fe-nm?utm_source=github&utm_medium=cna-jobs-list) | Santa Fe, NM |  | Dec 21 |

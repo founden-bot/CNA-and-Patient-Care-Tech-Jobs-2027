@@ -5,17 +5,17 @@ description: "Open CNA and patient care technician jobs at Cassia, with the pay 
 
 # Cassia: CNA and patient care technician jobs (2027)
 
-**6 open CNA and patient care technician jobs at Cassia, from its own job site. Updated Dec 31, 2026.** [Cassia on NursingJobs.Now](https://nursingjobs.now/employers/cassia?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**6 open CNA and patient care technician jobs at Cassia, from its own job site. Updated Jan 1, 2027.** [Cassia on NursingJobs.Now](https://nursingjobs.now/employers/cassia?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All CNA and patient care technician jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Caregiver (CNA/ HHA/ PCA)](https://nursingjobs.now/jobs/cassia/caregiver-cna-hha-pca?utm_source=github&utm_medium=cna-jobs-list) | Clive and Johnston, IA |  | Jan 1 |
+| [Certified Medication Aide CMA](https://nursingjobs.now/jobs/cassia/certified-medication-aide-cma?utm_source=github&utm_medium=cna-jobs-list) | Boone, IA |  | Jan 1 |
 | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/cassia/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Newton, IA |  | Dec 30 |
-| [Caregiver (CNA, HHA, PCA)](https://nursingjobs.now/jobs/cassia/caregiver-cna-hha-pca?utm_source=github&utm_medium=cna-jobs-list) | Clive and Johnston, IA |  | Dec 29 |
-| [Certified Nurse Assistant CNA](https://nursingjobs.now/jobs/cassia/certified-nurse-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | Eagle, CO | $25-$31/hr | Dec 28 |
 | [Certified Nursing Assistant CNA PT 5000 Bonus](https://nursingjobs.now/jobs/cassia/certified-nursing-assistant-cna-pt-5000-bonus?utm_source=github&utm_medium=cna-jobs-list) | Bismarck, ND | $22.33/hr | Dec 18 |
 | [Paid Nursing Assistant Training](https://nursingjobs.now/jobs/cassia/paid-nursing-assistant-training?utm_source=github&utm_medium=cna-jobs-list) | Bismarck, ND |  | Dec 10 |
 | [Medication Assistant CMA Level II PT Evening 1500 Bonus](https://nursingjobs.now/jobs/cassia/medication-assistant-cma-level-ii-pt-evening-1500-bonus?utm_source=github&utm_medium=cna-jobs-list) | Bismarck, ND | $23.08/hr | Dec 9 |

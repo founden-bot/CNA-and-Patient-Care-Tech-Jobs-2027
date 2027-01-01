@@ -5,9 +5,9 @@ description: "Open CNA and patient care technician jobs at Tact Medical Staffing
 
 # Tact Medical Staffing: CNA and patient care technician jobs (2027)
 
-**9 open CNA and patient care technician jobs at Tact Medical Staffing, from its own job site. Updated Dec 31, 2026.** [Tact Medical Staffing on NursingJobs.Now](https://nursingjobs.now/employers/tact-medical-staffing?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
+**9 open CNA and patient care technician jobs at Tact Medical Staffing, from its own job site. Updated Jan 1, 2027.** [Tact Medical Staffing on NursingJobs.Now](https://nursingjobs.now/employers/tact-medical-staffing?utm_source=github&utm_medium=cna-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All CNA and patient care technician jobs](../README.md)
 
