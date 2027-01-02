@@ -21,7 +21,6 @@ Every open job by city area, with pay and employers: [Las Vegas, NV](https://nur
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sevita | [Certified Nursing Assistant](https://nursingjobs.now/jobs/sevita/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Las Vegas, NV |  | Dec 23 |
 | Oakmont Senior Living | [Medication Technician](https://nursingjobs.now/jobs/oakmont-senior-living/medication-technician?utm_source=github&utm_medium=cna-jobs-list) | Las Vegas, NV |  | Jan 1 |
 | Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) | Yerington, NV |  | Jan 1 |
 | Brookdale Senior Living | [Medication Technician](https://nursingjobs.now/jobs/brookdale-senior-living/medication-technician?utm_source=github&utm_medium=cna-jobs-list) | Sparks, Reno and 1 more, NV |  | Dec 31 |
@@ -45,6 +44,7 @@ Every open job by city area, with pay and employers: [Las Vegas, NV](https://nur
 | Life Care Centers of America | [Certified Nursing Assistant (CNA) CNA](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna-cna?utm_source=github&utm_medium=cna-jobs-list) | Las Vegas, NV |  | Dec 24 |
 | BAYADA Home Health Care | [CNA/Personal Care Attendant (PCA) / Caregiver](https://nursingjobs.now/jobs/bayada/cna-personal-care-attendant-pca-caregiver?utm_source=github&utm_medium=cna-jobs-list) | Las Vegas, NV |  | Dec 24 |
 | Supplemental Health Care | [Travel Certified Nursing Assistant (CNA) - Skilled Nursing Or Assisted Living Facility Setting - Hanover, NH](https://nursingjobs.now/jobs/supplemental-healthcare/travel-certified-nursing-assistant-cna-skilled-nursing-or-assisted-living-facility?utm_source=github&utm_medium=cna-jobs-list) | Carson City, NV | $523-$1,134/wk | Dec 23 |
+| Sevita | [Certified Nursing Assistant](https://nursingjobs.now/jobs/sevita/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Las Vegas, NV |  | Dec 23 |
 | Carson Tahoe Health | [Certified Nursing Assistant I](https://nursingjobs.now/jobs/carson-tahoe-health/certified-nursing-assistant-i?utm_source=github&utm_medium=cna-jobs-list) | Carson City, NV |  | Dec 22 |
 | Carson Tahoe Health | [Certified Nursing Assistant II](https://nursingjobs.now/jobs/carson-tahoe-health/certified-nursing-assistant-ii?utm_source=github&utm_medium=cna-jobs-list) | Carson City, NV |  | Dec 22 |
 | Chapters Health System | [Per Diem CNA - Inpatient Unit- Nights Nathan Adelson Hospice](https://nursingjobs.now/jobs/chapters-health-system/per-diem-cna-inpatient-unit-nights-nathan-adelson-hospice?utm_source=github&utm_medium=cna-jobs-list) | Las Vegas, NV |  | Dec 22 |

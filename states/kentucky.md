@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Kentucky (2027)"
-description: "209 open CNA and patient care technician jobs in Kentucky, at Baptist Health (Kentucky), Charter Senior Living, Ephraim McDowell Health and others, with the pay each posting states. Updated every day."
+description: "209 open CNA and patient care technician jobs in Kentucky, at Baptist Health (Kentucky), Ephraim McDowell Health, LifePoint Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Kentucky (2027)
@@ -11,18 +11,16 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New CNA and patient care technician jobs in Kentucky by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=KY&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Louisville](../cities/louisville-ky.md) (13), [Lexington](../cities/lexington-ky.md) (9), [Elizabethtown](../cities/elizabethtown-ky.md) (8), [Paducah](../cities/paducah-ky.md) (7)
+By city: [Louisville](../cities/louisville-ky.md) (13), [Lexington](../cities/lexington-ky.md) (9), [Elizabethtown](../cities/elizabethtown-ky.md) (8), [Paducah](../cities/paducah-ky.md) (6)
 
 ## Certified nursing assistants
 
 Every open job by city area, with pay and employers: [Cincinnati, OH](https://nursingjobs.now/occupations/certified-nursing-assistant/in/cincinnati-oh?utm_source=github&utm_medium=cna-jobs-list) (71), [Louisville, KY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/louisville-ky?utm_source=github&utm_medium=cna-jobs-list) (63), [Lexington, KY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/lexington-ky?utm_source=github&utm_medium=cna-jobs-list) (26), [Huntington, WV](https://nursingjobs.now/occupations/certified-nursing-assistant/in/huntington-wv?utm_source=github&utm_medium=cna-jobs-list) (21), [Owensboro, KY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/owensboro-ky?utm_source=github&utm_medium=cna-jobs-list) (17), [Clarksville, TN](https://nursingjobs.now/occupations/certified-nursing-assistant/in/clarksville-tn?utm_source=github&utm_medium=cna-jobs-list) (13), [Elizabethtown, KY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/elizabethtown-ky?utm_source=github&utm_medium=cna-jobs-list) (12), [Bowling Green, KY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/bowling-green-ky?utm_source=github&utm_medium=cna-jobs-list) (11), [Paducah, KY](https://nursingjobs.now/occupations/certified-nursing-assistant/in/paducah-ky?utm_source=github&utm_medium=cna-jobs-list) (11).
 
-**146 open in Kentucky. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.00 and $19.13, with $17.00 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/kentucky?utm_source=github&utm_medium=cna-jobs-list).
+**146 open in Kentucky. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.00 and $19.13, with $17.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/certified-nursing-assistant/kentucky?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Charter Senior Living | [Certified Kentucky Medication Aide KMA CMA](https://nursingjobs.now/jobs/charter-senior-living/certified-kentucky-medication-aide-kma-cma?utm_source=github&utm_medium=cna-jobs-list) | Paducah, KY | $18-$22/hr | Dec 15 |
-| Charter Senior Living | [Registered KY Medication Aide (KMA or CMA)](https://nursingjobs.now/jobs/charter-senior-living/registered-ky-medication-aide-kma-or-cma?utm_source=github&utm_medium=cna-jobs-list) | Hopkinsville, KY | $17-$17.5/hr | Dec 3 |
 | Health Advocates Network | [CNA - LTC](https://nursingjobs.now/jobs/health-advocates-network/cna-ltc?utm_source=github&utm_medium=cna-jobs-list) | Fort Thomas, Louisville and 1 more, KY |  | Jan 1 |
 | LifePoint Health | [Certified Nurse Aide (CNA), PRN - Med Surg](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna-prn-med-surg?utm_source=github&utm_medium=cna-jobs-list) | Maysville, KY |  | Dec 31 |
 | Life Care Centers of America | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | La Center and Paducah, KY |  | Dec 31 |

@@ -13,8 +13,8 @@ description: "5 open CNA and patient care technician jobs in Butte, Montana, wit
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Intermountain Health | [Certified Nursing Assistant Med Surg Telemetry](https://nursingjobs.now/jobs/intermountain-health/certified-nursing-assistant-med-surg-telemetry?utm_source=github&utm_medium=cna-jobs-list) | $17.50-$26.81/hr | Dec 18 |
 | Stillwater Hospice | [Hospice CNA](https://nursingjobs.now/jobs/stillwater-hospice/hospice-cna?utm_source=github&utm_medium=cna-jobs-list) | $18-$25/hr | Dec 29 |
 | Addus HomeCare | [Certified Nurse Aide](https://nursingjobs.now/jobs/addus-homecare/certified-nurse-aide?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 24 |
+| Intermountain Health | [Certified Nursing Assistant Med Surg Telemetry](https://nursingjobs.now/jobs/intermountain-health/certified-nursing-assistant-med-surg-telemetry?utm_source=github&utm_medium=cna-jobs-list) | $17.50-$26.81/hr | Dec 18 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Butte, MT](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-butte-mt?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 16 |
 | Continental Care and Rehabilitation | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/continental-care-and-rehabilitation/certified-nursing-assistant-cna?utm_source=github&utm_medium=cna-jobs-list) | $21-$25/hr | Dec 8 |

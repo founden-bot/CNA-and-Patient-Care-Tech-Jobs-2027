@@ -1,6 +1,6 @@
 ---
 title: "CNA and Patient Care Tech Jobs in Montana (2027)"
-description: "126 open CNA and patient care technician jobs in Montana, at Intermountain Health, Bitterroot Health, Benefis Health System and others, with the pay each posting states. Updated every day."
+description: "126 open CNA and patient care technician jobs in Montana, at Bitterroot Health, Benefis Health System, Intermountain Health and others, with the pay each posting states. Updated every day."
 ---
 
 # CNA and Patient Care Tech Jobs in Montana (2027)
@@ -11,7 +11,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New CNA and patient care technician jobs in Montana by email, three times a week](https://nursingjobs.now/job-alerts?kind=nursing-assistants&state=MT&utm_source=github&utm_medium=cna-jobs-list) · [All CNA and patient care technician jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Bozeman](../cities/bozeman-mt.md) (8), [Great Falls](../cities/great-falls-mt.md) (8), [Kalispell](../cities/kalispell-mt.md) (8), [Billings](../cities/billings-mt.md) (7), [Butte](../cities/butte-mt.md) (5), [Hamilton](../cities/hamilton-mt.md) (5), [Helena](../cities/helena-mt.md) (5), [Missoula](../cities/missoula-mt.md) (5)
+By city: [Bozeman](../cities/bozeman-mt.md) (8), [Great Falls](../cities/great-falls-mt.md) (8), [Kalispell](../cities/kalispell-mt.md) (8), [Billings](../cities/billings-mt.md) (5), [Butte](../cities/butte-mt.md) (5), [Hamilton](../cities/hamilton-mt.md) (5), [Helena](../cities/helena-mt.md) (5), [Missoula](../cities/missoula-mt.md) (5)
 
 ## Certified nursing assistants
 
@@ -22,7 +22,6 @@ Every open job by city area, with pay and employers: [Helena, MT](https://nursin
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Providence | [CNA - Assisted Living](https://nursingjobs.now/jobs/providence/cna-assisted-living?utm_source=github&utm_medium=cna-jobs-list) | Polson, MT | $17.03-$26.06/hr | Dec 31 |
-| Intermountain Health | [Certified Nursing Assistant Med Surg Telemetry](https://nursingjobs.now/jobs/intermountain-health/certified-nursing-assistant-med-surg-telemetry?utm_source=github&utm_medium=cna-jobs-list) | Butte, MT | $17.50-$26.81/hr | Dec 18 |
 | Concentric Healthcare Solutions | [CNA - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/cna-medsurg?utm_source=github&utm_medium=cna-jobs-list) | Billings, MT |  | Jan 1 |
 | Converdia Health Staffing | [Travel CNA - LTC](https://nursingjobs.now/jobs/converdia-health-staffing/travel-cna-ltc?utm_source=github&utm_medium=cna-jobs-list) | Kalispell, MT | $536-$1,358/wk | Jan 1 |
 | Malone Healthcare | [LTC/SNF - CNA](https://nursingjobs.now/jobs/malone-healthcare/ltc-snf-cna?utm_source=github&utm_medium=cna-jobs-list) | Livingston, MT |  | Jan 1 |
@@ -47,6 +46,7 @@ Every open job by city area, with pay and employers: [Helena, MT](https://nursin
 | Triage Staffing | [Travel Certified Nursing Assistant CNA - Roundup, MT](https://nursingjobs.now/jobs/triage-staffing/travel-certified-nursing-assistant-cna-roundup-mt?utm_source=github&utm_medium=cna-jobs-list) | Roundup, MT | $1217/wk | Dec 20 |
 | Bitterroot Health | [Certified Nurse's Aide - Med/Surg (121826.3) FULL TIME](https://nursingjobs.now/jobs/bitterroot-health/certified-nurse-s-aide-med-surg-121826-3-full-time?utm_source=github&utm_medium=cna-jobs-list) | Hamilton, MT |  | Dec 18 |
 | AMN Healthcare | [Certified Nursing Assistant](https://nursingjobs.now/jobs/amn-healthcare/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) | Kalispell, MT | $1,191-$1,802/wk | Dec 18 |
+| Intermountain Health | [Certified Nursing Assistant Med Surg Telemetry](https://nursingjobs.now/jobs/intermountain-health/certified-nursing-assistant-med-surg-telemetry?utm_source=github&utm_medium=cna-jobs-list) | Butte, MT | $17.50-$26.81/hr | Dec 18 |
 | PACS Group | [Part time CNA](https://nursingjobs.now/jobs/pacs-group/part-time-cna?utm_source=github&utm_medium=cna-jobs-list) | Clancy, MT |  | Dec 18 |
 | Pioneer Care and Rehabilitation | [Certified Medication Aide CMA](https://nursingjobs.now/jobs/pioneer-care-and-rehabilitation/certified-medication-aide-cma?utm_source=github&utm_medium=cna-jobs-list) | Dillon, MT | $26-$29/hr | Dec 17 |
 | The Goodman Group | [CNA Paid Training Class Provided with Position](https://nursingjobs.now/jobs/the-goodman-group/cna-paid-training-class-provided-with-position?utm_source=github&utm_medium=cna-jobs-list) | Missoula, MT | $16/hour | Dec 17 |
@@ -66,13 +66,10 @@ Every open job by city area, with pay and employers: [Helena, MT](https://nursin
 
 Every open job by city area, with pay and employers: [Bozeman, MT](https://nursingjobs.now/occupations/patient-care-technician/in/bozeman-mt?utm_source=github&utm_medium=cna-jobs-list) (22), [Billings, MT](https://nursingjobs.now/occupations/patient-care-technician/in/billings-mt?utm_source=github&utm_medium=cna-jobs-list) (7).
 
-**39 open in Montana. Updated Jan 1, 2027.** The 18 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/montana?utm_source=github&utm_medium=cna-jobs-list).
+**39 open in Montana. Updated Jan 1, 2027.** The 16 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/patient-care-technician/montana?utm_source=github&utm_medium=cna-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Intermountain Health | [Patient Care Tech CNA Orthopedics](https://nursingjobs.now/jobs/intermountain-health/patient-care-tech-cna-orthopedics?utm_source=github&utm_medium=cna-jobs-list) | Billings, MT | $18.40 - $23.92/hour | Dec 23 |
-| Intermountain Health | [Patient Care Tech CNA Medical Oncology](https://nursingjobs.now/jobs/intermountain-health/patient-care-tech-cna-medical-oncology?utm_source=github&utm_medium=cna-jobs-list) | Billings, MT | $18.40 - $23.92/hour | Dec 16 |
-| Intermountain Health | [Patient Care Tech CNA Telemetry](https://nursingjobs.now/jobs/intermountain-health/patient-care-tech-cna-telemetry?utm_source=github&utm_medium=cna-jobs-list) | Billings, MT | $18.40 - $23.92/hour | Dec 16 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Bozeman, MT](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-bozeman-mt?utm_source=github&utm_medium=cna-jobs-list) | Bozeman, MT |  | Dec 31 |
 | PACS Group | [PCA (Full-Time)](https://nursingjobs.now/jobs/pacs-group/pca-full-time?utm_source=github&utm_medium=cna-jobs-list) | Kalispell, MT |  | Dec 31 |
 | PACS Group | [PCA (Part-Time)](https://nursingjobs.now/jobs/pacs-group/pca-part-time?utm_source=github&utm_medium=cna-jobs-list) | Kalispell, MT |  | Dec 31 |
@@ -82,6 +79,7 @@ Every open job by city area, with pay and employers: [Bozeman, MT](https://nursi
 | Bozeman Health | [Patient Care Tech- OR (FT- 1.0 FTE, Variable Shift)](https://nursingjobs.now/jobs/bozeman-health/patient-care-tech-or-ft-1-0-fte-variable-shift?utm_source=github&utm_medium=cna-jobs-list) | Bozeman, MT |  | Dec 28 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Great Falls, MT](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-great-falls-mt?utm_source=github&utm_medium=cna-jobs-list) | Great Falls, MT |  | Dec 24 |
 | Benefis Health System | [Patient Care Technician 24/7, PCVU (Full Time)](https://nursingjobs.now/jobs/benefis-health-system/patient-care-technician-24-7-pcvu-full-time?utm_source=github&utm_medium=cna-jobs-list) | Great Falls, MT |  | Dec 23 |
+| Intermountain Health | [Patient Care Tech CNA Orthopedics](https://nursingjobs.now/jobs/intermountain-health/patient-care-tech-cna-orthopedics?utm_source=github&utm_medium=cna-jobs-list) | Billings, MT | $18.40 - $23.92/hour | Dec 23 |
 | Bozeman Health | [Patient Care Tech- Medical Floor (FT- 0.9 FTE, Night Shift)](https://nursingjobs.now/jobs/bozeman-health/patient-care-tech-medical-floor-ft-0-9-fte-night-shift?utm_source=github&utm_medium=cna-jobs-list) | Bozeman, MT |  | Dec 17 |
 | Right at Home Billings, MT | [Night Shift PCA](https://nursingjobs.now/jobs/right-at-home-billings-mt/night-shift-pca?utm_source=github&utm_medium=cna-jobs-list) | Billings, MT |  | Dec 17 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Butte, MT](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-butte-mt?utm_source=github&utm_medium=cna-jobs-list) | Butte, MT |  | Dec 16 |

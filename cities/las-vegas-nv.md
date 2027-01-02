@@ -13,7 +13,6 @@ description: "26 open CNA and patient care technician jobs in Las Vegas, Nevada,
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Sevita | [Certified Nursing Assistant](https://nursingjobs.now/jobs/sevita/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 23 |
 | Oakmont Senior Living | [Medication Technician](https://nursingjobs.now/jobs/oakmont-senior-living/medication-technician?utm_source=github&utm_medium=cna-jobs-list) |  | Jan 1 |
 | Chapters Health System | [CNA- Field Visits Nathan Adelson Hospice](https://nursingjobs.now/jobs/chapters-health-system/cna-field-visits-nathan-adelson-hospice?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 31 |
 | Fresenius Medical Care | [Patient Care Technician - PCT - Las Vegas, NV](https://nursingjobs.now/jobs/fresenius-medical-care/patient-care-technician-pct-las-vegas-nv?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 31 |
@@ -29,6 +28,7 @@ description: "26 open CNA and patient care technician jobs in Las Vegas, Nevada,
 | ScionHealth | [Certified Nursing Assistant CNA Per Diem Days](https://nursingjobs.now/jobs/scionhealth/certified-nursing-assistant-cna-per-diem-days?utm_source=github&utm_medium=cna-jobs-list) | $16.88-$30.17/hr | Dec 28 |
 | BAYADA Home Health Care | [CNA/Personal Care Attendant (PCA) / Caregiver](https://nursingjobs.now/jobs/bayada/cna-personal-care-attendant-pca-caregiver?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 24 |
 | Life Care Centers of America | [Certified Nursing Assistant (CNA) CNA](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna-cna?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 24 |
+| Sevita | [Certified Nursing Assistant](https://nursingjobs.now/jobs/sevita/certified-nursing-assistant?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 23 |
 | Chapters Health System | [Per Diem CNA - Inpatient Unit- Nights Nathan Adelson Hospice](https://nursingjobs.now/jobs/chapters-health-system/per-diem-cna-inpatient-unit-nights-nathan-adelson-hospice?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 22 |
 | Chapters Health System | [Per Diem Certified Nursing Assistant - Home Care](https://nursingjobs.now/jobs/chapters-health-system/per-diem-certified-nursing-assistant-home-care?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 18 |
 | Marquis Companies | [CNA](https://nursingjobs.now/jobs/marquis-companies/cna?utm_source=github&utm_medium=cna-jobs-list) |  | Dec 16 |

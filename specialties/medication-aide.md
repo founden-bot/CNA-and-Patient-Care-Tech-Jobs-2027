@@ -1,11 +1,11 @@
 ---
 title: "Med Aide Jobs (2027)"
-description: "134 open jobs whose title says Med aide, with the place and the pay each posting states. Updated every day."
+description: "131 open jobs whose title says Med aide, with the place and the pay each posting states. Updated every day."
 ---
 
 # Med Aide Jobs (2027)
 
-**134 open jobs whose title names this work, in 41 states. Updated Jan 1, 2027.**
+**131 open jobs whose title names this work, in 41 states. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -17,10 +17,7 @@ Every open job by city area, with pay and employers: [Indianapolis, IN](https://
 |---|---|---|---|---|
 | Liberty Healthcare Management | [Medication Technician (CNA) - The Kempton](https://nursingjobs.now/jobs/liberty-healthcare-management/medication-technician-cna-the-kempton?utm_source=github&utm_medium=cna-jobs-list) | Wilmington, NC |  | Dec 31 |
 | Liberty Healthcare Management | [Medication Technician (CNA) - Templeton of Cary](https://nursingjobs.now/jobs/liberty-healthcare-management/medication-technician-cna-templeton-of-cary?utm_source=github&utm_medium=cna-jobs-list) | Cary, NC |  | Dec 30 |
-| Charter Senior Living | [Certified Kentucky Medication Aide KMA CMA](https://nursingjobs.now/jobs/charter-senior-living/certified-kentucky-medication-aide-kma-cma?utm_source=github&utm_medium=cna-jobs-list) | Paducah, KY | $18-$22/hr | Dec 15 |
 | Sanford Health | [CMA - Certified Medication Assistant - PT Days](https://nursingjobs.now/jobs/sanford-health/cma-certified-medication-assistant-pt-days?utm_source=github&utm_medium=cna-jobs-list) | Bloomfield and Auburn, NE | $18.50-$28/hr | Dec 15 |
-| Charter Senior Living | [Certified Medication Aide](https://nursingjobs.now/jobs/charter-senior-living/certified-medication-aide?utm_source=github&utm_medium=cna-jobs-list) | Sioux City, IA | $17-$19/hr | Dec 3 |
-| Charter Senior Living | [Registered KY Medication Aide (KMA or CMA)](https://nursingjobs.now/jobs/charter-senior-living/registered-ky-medication-aide-kma-or-cma?utm_source=github&utm_medium=cna-jobs-list) | Hopkinsville, KY | $17-$17.5/hr | Dec 3 |
 | Sanford Health | [Medication Assistant, Certified - CMA - Local Traveler](https://nursingjobs.now/jobs/sanford-health/medication-assistant-certified-cma-local-traveler?utm_source=github&utm_medium=cna-jobs-list) | Velva, Bismarck and 4 more, ND | $18-$28/hr | Sep 2 |
 | Sidney Regional Medical Center | [Medication Aide - RHC](https://nursingjobs.now/jobs/sidney-regional-medical-center/medication-aide-rhc?utm_source=github&utm_medium=cna-jobs-list) | Sidney, NE |  | Jun 11 |
 | Brickyard Healthcare | [Staffing Scheduler (QMA)](https://nursingjobs.now/jobs/brickyard-healthcare/staffing-scheduler-qma?utm_source=github&utm_medium=cna-jobs-list) | Mishawaka, Tell City and 1 more, IN |  | Jan 1 |
